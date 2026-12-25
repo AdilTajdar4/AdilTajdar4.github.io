@@ -2,10 +2,52 @@
   "days": [
     {
       "date": "2026-12-25",
-      "tasks_completed": 41,
-      "active_agents": 173,
-      "live_free_api_providers": 5,
+      "tasks_completed": 47,
+      "active_agents": 153,
+      "live_free_api_providers": 4,
       "deliverables": [
+        {
+          "time": "2026-12-25T15:56:45.985197+05:00",
+          "title": "Generated MD file",
+          "department": "qa-cross-verification",
+          "agent": "",
+          "url": null
+        },
+        {
+          "time": "2026-12-25T15:56:35.521220+05:00",
+          "title": "Generated MD file",
+          "department": "legal-publicity",
+          "agent": "",
+          "url": null
+        },
+        {
+          "time": "2026-12-25T15:56:28.861234+05:00",
+          "title": "Generated MD file",
+          "department": "apps-ai-software",
+          "agent": "",
+          "url": null
+        },
+        {
+          "time": "2026-12-25T15:56:21.377251+05:00",
+          "title": "Generated MD file",
+          "department": "websites-management",
+          "agent": "",
+          "url": null
+        },
+        {
+          "time": "2026-12-25T15:56:12.389270+05:00",
+          "title": "Generated MD file",
+          "department": "kaggle-division",
+          "agent": "",
+          "url": null
+        },
+        {
+          "time": "2026-12-25T15:55:55.773307+05:00",
+          "title": "Generated MD file",
+          "department": "agent-hunter",
+          "agent": "",
+          "url": null
+        },
         {
           "time": "2026-12-25T15:54:51.861452+05:00",
           "title": "Generated MD file",
