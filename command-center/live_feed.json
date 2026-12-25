@@ -1,20 +1,25 @@
 {
-  "at": 1798236164,
+  "at": 1798236792,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798221502
+      1798221980
     ],
     [
       "Claude Code",
       "Novartis",
-      1798235437
+      1798235916
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798236103
+      1798236582
+    ],
+    [
+      "Claude Code",
+      "Coding session",
+      1798236742
     ]
   ],
   "metrics": {
@@ -29,12 +34,16 @@
   },
   "events": [
     [
-      1798236159,
-      "Published · Make agent-consent-check installable with a command"
+      1798236742,
+      "Claude Code · Started · Coding session"
     ],
     [
-      1798236103,
+      1798236582,
       "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798236159,
+      "Published · Pull request (open): Make agent-consent-check installable with a command"
     ],
     [
       1798236099,
@@ -45,16 +54,16 @@
       "Local draft · Exam question audit: conflicting keys and repeated options"
     ],
     [
+      1798235916,
+      "Claude Code · Started · Novartis"
+    ],
+    [
       1798235800,
       "Fleet · 13/22 passed in 241s"
     ],
     [
       1798235529,
       "Fleet · 9/21 passed in 270s"
-    ],
-    [
-      1798235437,
-      "Claude Code · Started · Novartis"
     ],
     [
       1798235219,
@@ -101,12 +110,12 @@
       "Fleet · 10/15 passed in 306s"
     ],
     [
-      1798221601,
-      "Fleet · 10/15 passed in 221s"
+      1798221980,
+      "ctx-vault · Started · Context service"
     ],
     [
-      1798221502,
-      "ctx-vault · Started · Context service"
+      1798221601,
+      "Fleet · 10/15 passed in 221s"
     ],
     [
       1798218792,
@@ -183,10 +192,6 @@
     [
       1798209738,
       "Repository factory · Report updated"
-    ],
-    [
-      1798209512,
-      "Usage optimizer · Report updated"
     ]
   ],
   "missing": []
