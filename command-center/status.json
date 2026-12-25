@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T16:58:09.843164+05:00",
+  "generated_at": "2026-12-25T16:59:09.629380+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 63,
+    "tasks_completed_today": 78,
     "live_free_api_providers": 5
   },
   "departments": [
     {
       "id": "kaggle-division",
       "name": "Kaggle Division",
-      "focus": "8 local drafts today.",
+      "focus": "11 local drafts today.",
       "agents": 36,
       "working": 36,
-      "tasks_today": 8
+      "tasks_today": 11
     },
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
-      "focus": "5 local drafts today.",
+      "focus": "6 local drafts today.",
       "agents": 9,
       "working": 9,
-      "tasks_today": 5
+      "tasks_today": 6
     },
     {
       "id": "cybersecurity-privacy",
@@ -34,18 +34,18 @@
     {
       "id": "websites-management",
       "name": "Websites Management",
-      "focus": "9 local drafts today.",
+      "focus": "10 local drafts today.",
       "agents": 8,
       "working": 8,
-      "tasks_today": 9
+      "tasks_today": 10
     },
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
-      "focus": "8 local drafts today.",
+      "focus": "10 local drafts today.",
       "agents": 10,
       "working": 10,
-      "tasks_today": 8
+      "tasks_today": 10
     },
     {
       "id": "trend-radar",
@@ -58,18 +58,18 @@
     {
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
-      "focus": "5 local drafts today.",
+      "focus": "6 local drafts today.",
       "agents": 5,
       "working": 5,
-      "tasks_today": 5
+      "tasks_today": 6
     },
     {
       "id": "shorts-movies-studio",
       "name": "AI Shorts & Movies Studio (5 Langs)",
-      "focus": "4 local drafts today.",
+      "focus": "7 local drafts today.",
       "agents": 40,
       "working": 40,
-      "tasks_today": 4
+      "tasks_today": 7
     },
     {
       "id": "urgency-work-auditor",
@@ -82,19 +82,19 @@
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "10 runs today. Active.",
+      "focus": "12 runs today. Active.",
       "agents": 26,
       "working": 26,
-      "tasks_today": 10,
+      "tasks_today": 12,
       "target": 500
     },
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "5 runs today. Active.",
+      "focus": "7 runs today. Active.",
       "agents": 26,
       "working": 26,
-      "tasks_today": 5
+      "tasks_today": 7
     },
     {
       "id": "task-dispatcher",
@@ -272,7 +272,7 @@
       "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 022",
@@ -280,7 +280,7 @@
       "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 023",
@@ -336,7 +336,7 @@
       "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 030",
@@ -344,7 +344,7 @@
       "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 031",
@@ -712,7 +712,7 @@
       "department": "shorts-movies-studio",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 077",
@@ -776,7 +776,7 @@
       "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 085",
@@ -816,7 +816,7 @@
       "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 090",
@@ -872,7 +872,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 097",
@@ -1072,7 +1072,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 122",
@@ -1096,7 +1096,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 125",
@@ -1152,7 +1152,7 @@
       "department": "apps-ai-software",
       "duty": "Coder",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 132",
@@ -1168,7 +1168,7 @@
       "department": "apps-ai-software",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 134",
@@ -1280,7 +1280,7 @@
       "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 148",
@@ -1312,7 +1312,7 @@
       "department": "websites-management",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 152",
@@ -1368,7 +1368,7 @@
       "department": "qa-cross-verification",
       "duty": "Vision/OCR",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 159",
@@ -1492,6 +1492,111 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-25T16:59:09.568483+05:00",
+      "title": "Generated MD file",
+      "department": "shorts-movies-studio",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:52.240556+05:00",
+      "title": "Generated MD file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:26.668666+05:00",
+      "title": "Generated MD file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:25.980669+05:00",
+      "title": "Generated MD file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:23.080681+05:00",
+      "title": "Generated MD file",
+      "department": "shorts-movies-studio",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:22.092685+05:00",
+      "title": "Generated MD file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:22.064686+05:00",
+      "title": "Generated MD file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:20.456693+05:00",
+      "title": "Generated MD file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:19.740696+05:00",
+      "title": "Generated MD file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:18.252702+05:00",
+      "title": "Generated MD file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:17.008708+05:00",
+      "title": "Generated MD file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:16.752709+05:00",
+      "title": "Generated MD file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:15.620713+05:00",
+      "title": "Generated MD file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:15.268715+05:00",
+      "title": "Generated MD file",
+      "department": "shorts-movies-studio",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T16:58:13.620722+05:00",
+      "title": "Generated MD file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-25T16:58:09.784739+05:00",
       "title": "Generated MD file",
