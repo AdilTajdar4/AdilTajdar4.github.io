@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T15:06:43.751810+05:00",
+  "generated_at": "2026-12-25T15:15:43.178609+05:00",
   "kpis": {
     "total_active_agents": 86,
-    "active_departments": 9,
-    "tasks_completed_today": 11,
+    "active_departments": 10,
+    "tasks_completed_today": 12,
     "live_free_api_providers": 4
   },
   "departments": [
     {
       "id": "kaggle-division",
       "name": "Kaggle Division",
-      "focus": "2 outputs today.",
+      "focus": "2 local drafts today.",
       "agents": 11,
       "working": 11,
       "tasks_today": 2
@@ -18,7 +18,7 @@
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
-      "focus": "1 outputs today.",
+      "focus": "1 local drafts today.",
       "agents": 12,
       "working": 12,
       "tasks_today": 1
@@ -26,7 +26,7 @@
     {
       "id": "cybersecurity-privacy",
       "name": "Cybersecurity & Privacy",
-      "focus": "1 outputs today.",
+      "focus": "1 local drafts today.",
       "agents": 5,
       "working": 5,
       "tasks_today": 1
@@ -34,7 +34,7 @@
     {
       "id": "websites-management",
       "name": "Websites Management",
-      "focus": "2 outputs today.",
+      "focus": "2 local drafts today.",
       "agents": 8,
       "working": 8,
       "tasks_today": 2
@@ -42,7 +42,7 @@
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
-      "focus": "3 outputs today.",
+      "focus": "3 local drafts today.",
       "agents": 11,
       "working": 11,
       "tasks_today": 3
@@ -50,7 +50,7 @@
     {
       "id": "trend-radar",
       "name": "Public-Interest Trend Radar",
-      "focus": "1 outputs today.",
+      "focus": "1 local drafts today.",
       "agents": 5,
       "working": 5,
       "tasks_today": 1
@@ -58,9 +58,17 @@
     {
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
-      "focus": "1 outputs today.",
-      "agents": 8,
-      "working": 8,
+      "focus": "1 local drafts today.",
+      "agents": 4,
+      "working": 4,
+      "tasks_today": 1
+    },
+    {
+      "id": "urgency-work-auditor",
+      "name": "Urgency & Work Auditor",
+      "focus": "1 urgency audits today.",
+      "agents": 4,
+      "working": 4,
       "tasks_today": 1
     },
     {
@@ -637,32 +645,32 @@
     {
       "name": "Agent 069",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
-      "duty": "Reviewer",
+      "department": "urgency-work-auditor",
+      "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 070",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
-      "duty": "Writer",
+      "department": "urgency-work-auditor",
+      "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 071",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
-      "duty": "Writer",
+      "department": "urgency-work-auditor",
+      "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 072",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
-      "duty": "Researcher",
+      "department": "urgency-work-auditor",
+      "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
     },
@@ -780,6 +788,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-25T15:15:09.348492+05:00",
+      "title": "Generated MD file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-25T14:45:07.088192+05:00",
       "title": "Generated MD file",
