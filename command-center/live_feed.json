@@ -1,25 +1,20 @@
 {
-  "at": 1798236099,
+  "at": 1798236164,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798221501
-    ],
-    [
-      "Fleet Daemon",
-      "Five-minute analysis waves",
-      1798233761
+      1798221502
     ],
     [
       "Claude Code",
       "Novartis",
-      1798235436
+      1798235437
     ],
     [
-      "Codex CLI",
-      "Coding session",
-      1798236086
+      "Fleet Daemon",
+      "Five-minute analysis waves",
+      1798236103
     ]
   ],
   "metrics": {
@@ -34,12 +29,20 @@
   },
   "events": [
     [
-      1798236096,
-      "Fleet · 10/22 passed in 235s"
+      1798236159,
+      "Published · Make agent-consent-check installable with a command"
     ],
     [
-      1798236086,
-      "Codex CLI · Started · Coding session"
+      1798236103,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798236099,
+      "Fleet · 10/22 passed in 240s"
+    ],
+    [
+      1798236081,
+      "Local draft · Exam question audit: conflicting keys and repeated options"
     ],
     [
       1798235800,
@@ -50,7 +53,7 @@
       "Fleet · 9/21 passed in 270s"
     ],
     [
-      1798235436,
+      1798235437,
       "Claude Code · Started · Novartis"
     ],
     [
@@ -64,10 +67,6 @@
     [
       1798234936,
       "Fleet · 10/20 passed in 277s"
-    ],
-    [
-      1798233761,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798231240,
@@ -106,7 +105,7 @@
       "Fleet · 10/15 passed in 221s"
     ],
     [
-      1798221501,
+      1798221502,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -188,10 +187,6 @@
     [
       1798209512,
       "Usage optimizer · Report updated"
-    ],
-    [
-      1798209459,
-      "Fleet · 14 deliverables"
     ]
   ],
   "missing": []
