@@ -1,66 +1,69 @@
 {
-  "at": 1798227073,
+  "at": 1798230958,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798214566
+      1798218143
     ],
     [
       "Claude Code",
       "Santa 2026",
-      1798221569
+      1798225146
     ],
     [
       "Overnight Orchestrator",
       "Coordinating workers",
-      1798223797
-    ],
-    [
-      "Claude Code",
-      "Live operations feed",
-      1798225014
+      1798227375
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798226825
+      1798230403
     ]
   ],
   "metrics": {
     "Datasets": 9,
-    "Upvotes": 5,
-    "Downloads": 62,
+    "Upvotes": 7,
+    "Downloads": 63,
     "Public repos": 11,
     "Santa 2026": 123784,
     "Name That LLM": 0.519,
-    "Novartis": 0.68,
-    "Fleet tasks today": 26
+    "Novartis": 0.7,
+    "Fleet tasks today": 44
   },
   "events": [
     [
-      1798227070,
-      "Fleet · 26/34 passed in 245s"
+      1798230954,
+      "Fleet · 18/28 passed in 252s"
     ],
     [
-      1798226841,
+      1798230403,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798227375,
+      "Overnight Orchestrator · Started · Coordinating workers"
+    ],
+    [
+      1798227078,
       "Operations · Report updated"
+    ],
+    [
+      1798227073,
+      "Fleet · 26/34 passed in 250s"
     ],
     [
       1798226833,
       "Kaggle · Santa 2026 submission · LB 123,788 → 123,784"
     ],
     [
-      1798226825,
-      "Fleet Daemon · Started · Five-minute analysis waves"
+      1798226814,
+      "Kaggle · Novartis submission · LB 0.68 → 0.7"
     ],
     [
-      1798225014,
-      "Claude Code · Started · Live operations feed"
-    ],
-    [
-      1798223797,
-      "Overnight Orchestrator · Started · Coordinating workers"
+      1798225146,
+      "Claude Code · Started · Santa 2026"
     ],
     [
       1798223403,
@@ -75,10 +78,6 @@
       "Fleet · 10/15 passed in 221s"
     ],
     [
-      1798221569,
-      "Claude Code · Started · Santa 2026"
-    ],
-    [
       1798218792,
       "Command Center · Report updated"
     ],
@@ -89,6 +88,10 @@
     [
       1798218405,
       "Fleet · 38/38 passed in 248s"
+    ],
+    [
+      1798218143,
+      "ctx-vault · Started · Context service"
     ],
     [
       1798218063,
@@ -117,10 +120,6 @@
     [
       1798217209,
       "Fleet · 22/38 passed in 253s"
-    ],
-    [
-      1798214566,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798212910,
@@ -193,10 +192,6 @@
     [
       1798205220,
       "Codex CLI · Elections · Report updated"
-    ],
-    [
-      1798204714,
-      "Fleet · 14 deliverables"
     ]
   ],
   "missing": []
