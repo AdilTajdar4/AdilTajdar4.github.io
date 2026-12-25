@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:50:12.991840+05:00",
+  "generated_at": "2026-12-25T14:54:56.054159+05:00",
   "kpis": {
     "total_active_agents": 46,
     "active_departments": 9,
@@ -11,40 +11,40 @@
       "id": "kaggle-division",
       "name": "Kaggle Division",
       "focus": "2 outputs today.",
-      "agents": 10,
-      "working": 10,
+      "agents": 8,
+      "working": 8,
       "tasks_today": 2
     },
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
       "focus": "1 outputs today.",
-      "agents": 2,
-      "working": 2,
+      "agents": 10,
+      "working": 10,
       "tasks_today": 1
     },
     {
       "id": "cybersecurity-privacy",
       "name": "Cybersecurity & Privacy",
       "focus": "1 outputs today.",
-      "agents": 3,
-      "working": 3,
+      "agents": 1,
+      "working": 1,
       "tasks_today": 1
     },
     {
       "id": "websites-management",
       "name": "Websites Management",
       "focus": "2 outputs today.",
-      "agents": 4,
-      "working": 4,
+      "agents": 6,
+      "working": 6,
       "tasks_today": 2
     },
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
       "focus": "3 outputs today.",
-      "agents": 10,
-      "working": 10,
+      "agents": 8,
+      "working": 8,
       "tasks_today": 3
     },
     {
@@ -67,8 +67,8 @@
       "id": "agent-hunter",
       "name": "Agent Hunter",
       "focus": "Active.",
-      "agents": 5,
-      "working": 5,
+      "agents": 3,
+      "working": 3,
       "tasks_today": 0,
       "target": 500
     },
@@ -76,8 +76,8 @@
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
       "focus": "Active.",
-      "agents": 5,
-      "working": 5,
+      "agents": 3,
+      "working": 3,
       "tasks_today": 0
     },
     {
@@ -93,7 +93,7 @@
     {
       "name": "Agent 001",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -101,7 +101,7 @@
     {
       "name": "Agent 002",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -109,7 +109,7 @@
     {
       "name": "Agent 003",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -117,7 +117,7 @@
     {
       "name": "Agent 004",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -125,7 +125,7 @@
     {
       "name": "Agent 005",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -133,7 +133,7 @@
     {
       "name": "Agent 006",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -141,7 +141,7 @@
     {
       "name": "Agent 007",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -149,7 +149,7 @@
     {
       "name": "Agent 008",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -157,7 +157,7 @@
     {
       "name": "Agent 009",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -165,7 +165,7 @@
     {
       "name": "Agent 010",
       "provider": "OpenRouter",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -173,7 +173,7 @@
     {
       "name": "Agent 011",
       "provider": "OpenRouter",
-      "department": "apps-ai-software",
+      "department": "websites-management",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -181,7 +181,7 @@
     {
       "name": "Agent 012",
       "provider": "OpenRouter",
-      "department": "apps-ai-software",
+      "department": "websites-management",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -189,7 +189,7 @@
     {
       "name": "Agent 013",
       "provider": "OpenRouter",
-      "department": "apps-ai-software",
+      "department": "websites-management",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -197,7 +197,7 @@
     {
       "name": "Agent 014",
       "provider": "OpenRouter",
-      "department": "apps-ai-software",
+      "department": "websites-management",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -205,7 +205,7 @@
     {
       "name": "Agent 015",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "websites-management",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -213,7 +213,7 @@
     {
       "name": "Agent 016",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "websites-management",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -221,7 +221,7 @@
     {
       "name": "Agent 017",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -229,7 +229,7 @@
     {
       "name": "Agent 018",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -237,7 +237,7 @@
     {
       "name": "Agent 019",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -245,7 +245,7 @@
     {
       "name": "Agent 020",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -253,7 +253,7 @@
     {
       "name": "Agent 021",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "kaggle-division",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -261,7 +261,7 @@
     {
       "name": "Agent 022",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "kaggle-division",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -269,7 +269,7 @@
     {
       "name": "Agent 023",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "kaggle-division",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -277,7 +277,7 @@
     {
       "name": "Agent 024",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "kaggle-division",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -285,7 +285,7 @@
     {
       "name": "Agent 025",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "apps-ai-software",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -293,7 +293,7 @@
     {
       "name": "Agent 026",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "apps-ai-software",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -301,7 +301,7 @@
     {
       "name": "Agent 027",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "apps-ai-software",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -309,7 +309,7 @@
     {
       "name": "Agent 028",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "apps-ai-software",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -317,7 +317,7 @@
     {
       "name": "Agent 029",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "apps-ai-software",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -325,7 +325,7 @@
     {
       "name": "Agent 030",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "apps-ai-software",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -333,7 +333,7 @@
     {
       "name": "Agent 031",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "apps-ai-software",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -341,7 +341,7 @@
     {
       "name": "Agent 032",
       "provider": "Gemini",
-      "department": "agent-hunter",
+      "department": "apps-ai-software",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -349,7 +349,7 @@
     {
       "name": "Agent 033",
       "provider": "Gemini",
-      "department": "agent-hunter",
+      "department": "qa-cross-verification",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -357,7 +357,7 @@
     {
       "name": "Agent 034",
       "provider": "Gemini",
-      "department": "agent-hunter",
+      "department": "qa-cross-verification",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -365,7 +365,7 @@
     {
       "name": "Agent 035",
       "provider": "Gemini",
-      "department": "agent-hunter",
+      "department": "qa-cross-verification",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -373,7 +373,7 @@
     {
       "name": "Agent 036",
       "provider": "Gemini",
-      "department": "agent-hunter",
+      "department": "qa-cross-verification",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -381,7 +381,7 @@
     {
       "name": "Agent 037",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "qa-cross-verification",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -389,7 +389,7 @@
     {
       "name": "Agent 038",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "qa-cross-verification",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -397,7 +397,7 @@
     {
       "name": "Agent 039",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "api-auto-healer",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -405,7 +405,7 @@
     {
       "name": "Agent 040",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "api-auto-healer",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -413,7 +413,7 @@
     {
       "name": "Agent 041",
       "provider": "Gemini",
-      "department": "cybersecurity-privacy",
+      "department": "api-auto-healer",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -421,7 +421,7 @@
     {
       "name": "Agent 042",
       "provider": "Gemini",
-      "department": "cybersecurity-privacy",
+      "department": "agent-hunter",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -429,7 +429,7 @@
     {
       "name": "Agent 043",
       "provider": "Gemini",
-      "department": "cybersecurity-privacy",
+      "department": "agent-hunter",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -437,7 +437,7 @@
     {
       "name": "Agent 044",
       "provider": "Gemini",
-      "department": "legal-publicity",
+      "department": "agent-hunter",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -445,7 +445,7 @@
     {
       "name": "Agent 045",
       "provider": "Gemini",
-      "department": "legal-publicity",
+      "department": "cybersecurity-privacy",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
