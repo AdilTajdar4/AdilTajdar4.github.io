@@ -1,6 +1,11 @@
 {
-  "at": 1798221601,
+  "at": 1798223162,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798222983
+    ],
     [
       "Kaggle kernel",
       "Santa 2026",
@@ -24,28 +29,28 @@
     [
       "ctx-vault",
       "Context service",
-      1798210127
+      1798211237
     ],
     [
       "Claude Code",
       "Santa 2026",
-      1798217131
+      1798218241
     ],
     [
       "Overnight Orchestrator",
       "Coordinating workers",
-      1798219359
+      1798220469
     ],
     [
       "Claude Code",
       "Live operations feed",
-      1798220576
+      1798221686
     ]
   ],
   "metrics": {
-    "Datasets": 8,
+    "Datasets": 9,
     "Upvotes": 5,
-    "Downloads": 61,
+    "Downloads": 62,
     "Public repos": 11,
     "Santa 2026": 123788,
     "Name That LLM": 0.519,
@@ -54,15 +59,19 @@
   },
   "events": [
     [
-      1798221598,
-      "Fleet · 10/15 passed in 215s"
+      1798223159,
+      "Fleet · 10/15 passed in 301s"
     ],
     [
-      1798220576,
+      1798222983,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
+      1798221686,
       "Claude Code · Started · Live operations feed"
     ],
     [
-      1798219359,
+      1798220469,
       "Overnight Orchestrator · Started · Coordinating workers"
     ],
     [
@@ -76,6 +85,10 @@
     [
       1798218405,
       "Fleet · 38/38 passed in 248s"
+    ],
+    [
+      1798218241,
+      "Claude Code · Started · Santa 2026"
     ],
     [
       1798218063,
@@ -104,10 +117,6 @@
     [
       1798217209,
       "Fleet · 22/38 passed in 253s"
-    ],
-    [
-      1798217131,
-      "Claude Code · Started · Santa 2026"
     ],
     [
       1798212910,
@@ -142,6 +151,10 @@
       "Kaggle kernel · Started · Santa 2026"
     ],
     [
+      1798211237,
+      "ctx-vault · Started · Context service"
+    ],
+    [
       1798211155,
       "Kaggle · Santa 2026 submission · LB 144,018 → 123,790"
     ],
@@ -152,10 +165,6 @@
     [
       1798211050,
       "Kaggle · Name That LLM submission · LB 0.438 → 0.519"
-    ],
-    [
-      1798210127,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798209867,
@@ -207,10 +216,6 @@
     ],
     [
       1798204056,
-      "Fleet · 14 deliverables"
-    ],
-    [
-      1798203205,
       "Fleet · 14 deliverables"
     ]
   ],

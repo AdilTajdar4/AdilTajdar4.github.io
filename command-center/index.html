@@ -827,7 +827,7 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     const g = a.agents, clock = v => pktClock.format(new Date(v)) + " PKT";
     $("auditNote").textContent = `Counts new outputs that passed a local check, since ${clock(a.counting_since)}. ` +
       `Audited ${clock(a.updated_at)}. In the last 2 waves ${fmt(g.producing)} AI models produced this work, ` +
-      `${fmt(g.zero_output)} connected models produced nothing, and ${fmt(g.no_live_route)} registered agents have no working connection.`;
+      `${fmt(g.zero_output)} connected models produced nothing, and ${fmt(g.no_live_route)} registry entries are not connected to a working model.`;
   }
 
   function render() {
