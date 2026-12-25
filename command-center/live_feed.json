@@ -1,5 +1,5 @@
 {
-  "at": 1798236890,
+  "at": 1798237090,
   "workers": [
     [
       "ctx-vault",
@@ -14,7 +14,7 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798236583
+      1798236582
     ],
     [
       "Claude Code",
@@ -24,7 +24,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798236861
+      1798237057
     ]
   ],
   "metrics": {
@@ -33,25 +33,29 @@
     "Downloads": 67,
     "Public repos": 11,
     "Santa 2026": 123784,
-    "Name That LLM": 0.519,
+    "Name That LLM": 0.774,
     "Novartis": 0.7,
     "Fleet tasks today": 121
   },
   "events": [
     [
-      1798236887,
-      "Fleet · 6/15 passed in 247s"
+      1798237059,
+      "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
     ],
     [
-      1798236861,
+      1798237057,
       "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798236890,
+      "Fleet · 6/15 passed in 252s"
     ],
     [
       1798236742,
       "Claude Code · Started · Coding session"
     ],
     [
-      1798236583,
+      1798236582,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -167,6 +171,10 @@
       "Overnight Orchestrator · Report updated"
     ],
     [
+      1798217277,
+      "Kaggle · Name That LLM submission · LB 0.519 → 0.774"
+    ],
+    [
       1798217209,
       "Fleet · 22/38 passed in 253s"
     ],
@@ -189,14 +197,6 @@
     [
       1798211155,
       "Kaggle · Santa 2026 submission · LB 144,018 → 123,790"
-    ],
-    [
-      1798211134,
-      "Fleet · 14 deliverables"
-    ],
-    [
-      1798211050,
-      "Kaggle · Name That LLM submission · LB 0.438 → 0.519"
     ]
   ],
   "missing": []
