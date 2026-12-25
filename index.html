@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adil Tajdar — n8n AI Agents, LLM Engineering &amp; Data Science</title>
+<meta name="description" content="Explore Adil Tajdar’s open-source n8n and MCP tools, Kaggle work and services. Based in Lahore, Pakistan and available for remote contracts worldwide.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232453ff'/%3E%3Cpath fill='white' d='M5 25 14 7h4l9 18h-5l-6-13-6 13Z'/%3E%3C/svg%3E">
+<script>
+try {
+  document.documentElement.dataset.theme = localStorage.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+} catch {}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#fafbfd;--paper:white;--ink:#101727;--muted:#505e73;--blue:#2658ed;--edge:#dce2ed;--grid:#4262a00c;--line:#98b2fc;--green:#08754e;--mint:#e8faf2;--chip:#eff4ff}
+[data-theme=dark]{color-scheme:dark;--bg:#0b101b;--paper:#111a2a;--ink:#eff4ff;--muted:#b0bdd4;--blue:#86aaff;--edge:#28354c;--grid:#86aaff0b;--line:#4466af;--mint:#103229;--green:#70ebbb;--chip:#1b2c4a}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+.wrap{width:min(1120px,89%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--blue)}
+svg{width:20px;height:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sprite{position:absolute;width:0;height:0}
+header{background:var(--paper);border-bottom:1px solid var(--edge)}
+nav,.brand,.actions,.row,.button,.location,.links,footer{display:flex;align-items:center}
+nav{height:78px;gap:34px;font-size:15px;font-weight:550}
+.brand{margin-right:auto;font-size:21px;font-weight:750;letter-spacing:-.8px;gap:10px}
+.brand svg{width:35px;height:38px;color:var(--blue)}
+button,.button{background:var(--paper);color:inherit;border:1px solid var(--edge);border-radius:10px;cursor:pointer}
+button{width:40px;height:40px;display:grid;place-items:center}
+button:hover,.button:hover,article:hover{border-color:var(--blue)}
+[data-theme=dark] .moon,html:not([data-theme=dark]) .sun{display:none}
+.hero{background:linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),radial-gradient(ellipse at 76% 60%,#5289ff10,transparent 55%);background-size:48px 48px,48px 48px,auto;border-bottom:1px solid var(--edge)}
+.intro{display:grid;grid-template-columns:52% 48%;align-items:center;padding:56px 0;min-height:555px}
+.status{display:inline-flex;align-items:center;gap:10px;background:var(--mint);border:1px solid #22ad7738;color:var(--green);font-size:13px;font-weight:600;padding:5px 13px;border-radius:40px}
+.status:before{content:'';width:8px;height:8px;background:#13b77c;box-shadow:0 0 0 4px #16bd831a;border-radius:50%}
+h1,h2,h3,h4,p{margin:0}
+h1{font-size:clamp(64px,7.45vw,98px);line-height:1.08;letter-spacing:-.062em;margin:20px 0 14px}
+span.accent,.links a,.eyebrow{color:var(--blue)}
+.role{font-weight:550;font-size:clamp(23px,2.35vw,32px);line-height:1.33;letter-spacing:-.035em}
+.location{color:var(--muted);gap:7px;margin:18px 0 30px}
+.location svg{width:18px}
+.actions,.links{gap:14px;flex-wrap:wrap}
+.button{padding:12px 21px;gap:10px;font-size:15px;font-weight:650;box-shadow:0 2px 4px #0e234309}
+.primary{background:#2454e9;color:white;border-color:transparent;box-shadow:0 4px 12px #164de02b}
+.primary:hover{background:#1643c9;color:white}
+.art{width:100%;height:auto;stroke:none;overflow:visible}
+section.wrap{padding:60px 0}
+.eyebrow{font:600 13px monospace;letter-spacing:1.5px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:'';width:26px;height:2px;background:currentColor}
+h2{font-size:clamp(32px,3.3vw,43px);line-height:1.2;letter-spacing:-.05em;margin:10px 0 28px}
+.cards,.three{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+article{background:var(--paper);border:1px solid var(--edge);border-radius:18px;padding:28px;box-shadow:0 4px 12px #233c6905;transition:border-color .2s}
+.row{gap:15px}
+.row>svg{width:46px;height:46px;padding:9px;border-radius:12px;background:#ffebe7;color:#e94e36;flex-shrink:0}
+.row>svg.purple{background:#f0ebff;color:#7246e7}
+h3{font-size:23px;letter-spacing:-.04em;line-height:1.25}
+.tag{margin-left:auto;color:var(--blue);background:var(--chip);padding:4px 10px;border-radius:6px;font:600 12px monospace}
+article p,.three p,#contact p{color:var(--muted);margin:16px 0}
+strong{color:var(--ink)}
+.links{margin-top:20px;gap:22px;font-weight:600;font-size:15px}
+.links svg{width:16px}
+.links a:hover{text-decoration:underline}
+.wide{grid-column:1/-1}
+.three{grid-template-columns:repeat(3,1fr);gap:32px;margin-top:24px}
+h4,#services h3{font-size:20px;line-height:1.35;letter-spacing:-.03em}
+.three p{margin:10px 0}
+#services,footer{border-top:1px solid var(--edge)}
+#services h3:before{content:attr(data-id);display:block;color:var(--blue);font:600 15px monospace;margin-bottom:12px}
+#contact{padding:48px 0;background:var(--paper);border-top:1px solid var(--edge)}
+#contact h2{margin-bottom:12px}
+footer{justify-content:space-between;padding:24px 0;color:var(--muted);font-size:14px}
+@media(max-width:940px){
+.row{flex-wrap:wrap}.tag{margin-left:0}.three{gap:18px}.intro{min-height:0}.cards{gap:14px}article{padding:20px}}
+@media(max-width:760px){
+nav{gap:16px;font-size:14px;height:68px}.brand{font-size:18px;gap:5px}.brand svg{width:28px}
+.intro,.cards,.three{grid-template-columns:1fr}.intro{padding:46px 0 14px}.art{max-width:420px;margin:10px auto 0}
+h1{font-size:clamp(48px,14vw,80px)}.role{font-size:clamp(20px,5.4vw,28px)}
+section.wrap{padding:42px 0}.button{padding:12px 15px}.status{font-size:12px}.three{gap:22px}
+}
+@media(max-width:520px){.brand span{display:none}nav{gap:5vw}.row{gap:10px}h3{font-size:20px}.actions{gap:10px}.button{font-size:14px}.wrap{width:90%}}
+</style>
+</head>
+<body id="top">
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1A11 11 0 0 0 8.5 22.44c.55.1.75-.24.75-.53v-2.06c-3.06.67-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.19 3.2.91.1-.71.38-1.19.7-1.46-2.44-.28-5-1.22-5-5.44 0-1.2.42-2.18 1.13-2.95-.12-.28-.49-1.4.1-2.91 0 0 .93-.3 3.03 1.13a10.5 10.5 0 0 1 5.5 0c2.1-1.43 3.03-1.13 3.03-1.13.59 1.51.22 2.63.11 2.91a4.25 4.25 0 0 1 1.13 2.95c0 4.23-2.57 5.16-5.02 5.43.4.34.75 1.01.75 2.04v3.02c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></symbol>
+</svg>
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="#top" aria-label="Adil Tajdar home"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 32 15 4h7L7 32Zm12 0 12-22 12 22h-8l-4-8-4 8Z"/></svg><span>Adil Tajdar</span></a>
+<a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a>
+<button type="button" aria-label="Dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+</nav></header>
+<main>
+<div class="hero"><div class="wrap intro">
+<div>
+<div class="status">Available for remote contracts worldwide</div>
+<h1>Adil Tajdar<span class="accent">.</span></h1>
+<p class="role"><span class="accent">n8n AI Agents</span>, LLM Engineering<br>&amp; Data Science</p>
+<p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Lahore, Pakistan</p>
+<div class="actions"><a class="button primary" href="mailto:adiltajdar04@gmail.com"><svg><use href="#mail"/></svg>Get in touch</a><a class="button" href="https://github.com/AdilTajdar4"><svg><use href="#github"/></svg>GitHub <svg><use href="#arrow"/></svg></a></div>
+</div>
+<svg class="art" viewBox="0 0 540 450" aria-hidden="true">
+<defs>
+<linearGradient id="surface" x2=".85" y2="1"><stop stop-color="#9dccff"/><stop offset=".44" stop-color="#518aff"/><stop offset="1" stop-color="#1645fa"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#2261ff"/><stop offset=".43" stop-color="#0d37db"/><stop offset=".51" stop-color="#488aff"/><stop offset=".59" stop-color="#1040ef"/><stop offset="1" stop-color="#0523b3"/></linearGradient>
+<linearGradient id="glass" x2=".45" y2="1"><stop stop-color="#8dbdff"/><stop offset=".7" stop-color="#e1f0ff"/><stop offset="1" stop-color="#a4caff"/></linearGradient>
+<path id="tile" d="M-156-12 -22-86Q0-98 22-86L156-12Q178 0 156 12L22 86Q0 98-22 86L-156 12Q-178 0-156-12Z"/>
+<path id="edge" d="M-167 0H167V17Q167 23 156 29L22 103Q0 115-22 103L-156 29Q-167 23-167 17Z"/>
+<g id="plate"><use href="#edge" fill="url(#side)"/><use href="#tile" fill="url(#surface)" stroke="#b9dcff" stroke-width="2"/><use href="#tile" transform="scale(.94)" stroke="#fff" stroke-opacity=".45"/></g>
+<g id="port" fill="#346bff" stroke="#fff" stroke-width="2"><circle r="6"/><circle r="11" fill="none" stroke="#5386fc" stroke-width="1"/></g>
+<g id="wire" stroke="var(--line)" stroke-width="1.4"><path d="M-80 0h-66l-70-40v-48M-100 24h-72l-66 38v45M-90 42l-91 53v36l-32 18M-112-42l-49-28v-52l-35-20M-150 8h-60l-46-27" /><use href="#port" x="-216" y="-88"/><use href="#port" x="-238" y="107"/><use href="#port" x="-196" y="-142"/><circle cx="-213" cy="149" r="4" fill="#6091ff"/><circle cx="-256" cy="-19" r="4" fill="#6091ff"/></g>
+<radialGradient id="shadow"><stop stop-color="#234bde" stop-opacity=".42"/><stop offset="1" stop-color="#5787ff" stop-opacity="0"/></radialGradient>
+</defs>
+<g transform="translate(275 216)">
+<use href="#wire"/><use href="#wire" transform="rotate(180)"/>
+<ellipse cy="135" rx="207" ry="100" fill="url(#shadow)"/>
+<g stroke="var(--line)" stroke-width="1.4" stroke-dasharray="4 6"><path d="M-167-121v231M167-121v231M0-209v419"/><use href="#tile" transform="translate(0 114) scale(1.18)"/></g>
+<use href="#plate" y="92"/>
+<g stroke="white" stroke-width="3"><path d="m-137 118 4 2m6 3 4 2m6 3 4 2m200 15 47-26"/></g>
+<g stroke="#6398ff" stroke-width="2"><use href="#edge" fill="url(#glass)"/><use href="#tile" fill="url(#glass)" stroke="white"/><use href="#tile" transform="scale(.92)"/>
+<path d="m-123 11 64 36 61-35 46 25 70-39M-96 0l39 22L0-10l79 44M-32 39 5 59l18-10" stroke="#fff" stroke-width="3"/></g>
+<g fill="#fff" stroke="#538eff" stroke-width="2"><circle cx="-59" cy="47" r="6"/><circle cx="5" cy="59" r="6"/><circle cx="79" cy="34" r="6"/></g>
+<use href="#plate" y="-92"/>
+<g transform="translate(0 -92) matrix(.86 .48 -.86 .48 0 0)" stroke="white" stroke-width="9">
+<path d="M-48 0h31M17 0h7q12 0 12-14v-9q0-14 14-14h5M23 0q13 0 13 14v9q0 14 14 14h5"/>
+<circle cx="-64" r="15"/><circle r="16"/><circle cx="70" cy="-37" r="15"/><circle cx="70" cy="37" r="15"/>
+</g>
+<g stroke="#fff" stroke-width="3"><path d="m-137-66 4 2m6 3 4 2m6 3 4 2"/></g>
+</g>
+</svg>
+</div></div>
+<section class="wrap" id="work">
+<div class="eyebrow">Portfolio</div><h2>Selected work</h2>
+<div class="cards">
+<article>
+<div class="row"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="4" cy="14" r="3"/><circle cx="14" cy="14" r="3"/><circle cx="24" cy="6" r="3"/><circle cx="24" cy="22" r="3"/><path d="M7 14h4m6 0c4 0 0-8 4-8m-4 8c4 0 0 8 4 8"/></svg><h3>n8n Flow Audit</h3><span class="tag">Browser tool</span></div>
+<p>Strip credentials, webhook URLs and tokens before sharing an n8n workflow. Estimate LLM API costs and generate Mermaid architecture diagrams for free, entirely in your browser.</p>
+<strong>11/11 automated tests passing</strong>
+<div class="links"><a href="https://adiltajdar4.github.io/n8n-flow-audit/">Open app <svg><use href="#arrow"/></svg></a><a href="https://github.com/AdilTajdar4/n8n-flow-audit">Source code <svg><use href="#arrow"/></svg></a></div>
+</article>
+<article>
+<div class="row"><svg class="purple" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 5 7 7-7 7m8-1h8"/></svg><h3>mcp-probe</h3><span class="tag">Python CLI</span></div>
+<p>Audit Model Context Protocol (MCP) server schemas for token bloat with <code>--tiktoken</code>. Flag vague tool descriptions and catch regressions in CI.</p>
+<strong>4,968 tokens audited on an 18-tool fixture</strong>
+<div class="links"><a href="https://github.com/AdilTajdar4/mcp-probe">Source code <svg><use href="#arrow"/></svg></a></div>
+</article>
+<article class="wide"><h3>Kaggle · Competitive data science &amp; optimization</h3>
+<div class="three">
+<div><h4>Santa 2026</h4><p>My multi-worker C/Python solver lowered the score from 190,781 to <strong>153,986</strong>. Strict verification passed for 1,000/1,000 with 0 regressions. Rank #5,650.</p></div>
+<div><h4>Name That LLM</h4><p>Fine-tuned Qwen2.5-7B with QLoRA and explored ensembles with DeBERTa-v3-large and TF-IDF stylometry on two Kaggle T4 GPUs.</p><div class="links"><a href="https://www.kaggle.com/competitions/name-that-llm/discussion/772389">Kaggle discussion <svg><use href="#arrow"/></svg></a></div></div>
+<div><h4>Novartis Breast Cancer</h4><p>Tabular machine learning and clinical feature modeling for the Novartis Breast Cancer competition.</p><div class="links"><a href="https://www.kaggle.com/competitions/novartis-breastcancer/discussion/772391">Kaggle discussion <svg><use href="#arrow"/></svg></a></div></div>
+</div></article></div>
+</section>
+<section class="wrap" id="services">
+<div class="eyebrow">Services</div><h2>Clear scope, fast turnaround</h2>
+<div class="three">
+<div><h3 data-id="01">Production n8n + LLM workflow agents</h3><p>Automate invoice and PDF processing, enrich leads and route work across your CRM, Slack and WhatsApp. Add error handling and cost guardrails.</p></div>
+<div><h3 data-id="02">RAG &amp; AI agent audits and fixes</h3><p>Evaluate accuracy against a golden set, fix retrieval and chunking issues and optimize MCP tool schemas.</p></div>
+<div><h3 data-id="03">Data science, forecasting &amp; custom Python/C solvers</h3><p>Build tabular ML models, NLP classifiers, forecasts, optimization engines and automated Excel and BI trackers.</p></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<div class="eyebrow">Contact</div><h2>Let’s work together</h2>
+<p>Available for remote contracts worldwide from Lahore, Pakistan.</p>
+<div class="actions"><a class="button primary" href="mailto:adiltajdar04@gmail.com"><svg><use href="#mail"/></svg>adiltajdar04@gmail.com</a><a class="button" href="https://www.linkedin.com/feed/update/urn:li:activity:7542086291224420352/">LinkedIn post <svg><use href="#arrow"/></svg></a></div>
+</div></section>
+</main>
+<footer class="wrap">Adil Tajdar<a href="#top">Back to top ↑</a></footer>
+<script>
+const toggle = document.querySelector('button')
+const root = document.documentElement
+function syncTheme() {
+  toggle.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'))
+}
+syncTheme()
+toggle.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'
+  syncTheme()
+  try { localStorage.theme = root.dataset.theme } catch {}
+})
+</script>
+</body>
+</html>
