@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:05:14.943806+05:00",
+  "generated_at": "2026-12-25T15:06:43.751810+05:00",
   "kpis": {
     "total_active_agents": 86,
     "active_departments": 9,
@@ -11,16 +11,16 @@
       "id": "kaggle-division",
       "name": "Kaggle Division",
       "focus": "2 outputs today.",
-      "agents": 13,
-      "working": 13,
+      "agents": 11,
+      "working": 11,
       "tasks_today": 2
     },
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
       "focus": "1 outputs today.",
-      "agents": 14,
-      "working": 14,
+      "agents": 12,
+      "working": 12,
       "tasks_today": 1
     },
     {
@@ -35,16 +35,16 @@
       "id": "websites-management",
       "name": "Websites Management",
       "focus": "2 outputs today.",
-      "agents": 11,
-      "working": 11,
+      "agents": 8,
+      "working": 8,
       "tasks_today": 2
     },
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
       "focus": "3 outputs today.",
-      "agents": 13,
-      "working": 13,
+      "agents": 11,
+      "working": 11,
       "tasks_today": 3
     },
     {
@@ -59,16 +59,16 @@
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
       "focus": "1 outputs today.",
-      "agents": 11,
-      "working": 11,
+      "agents": 8,
+      "working": 8,
       "tasks_today": 1
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
       "focus": "Active.",
-      "agents": 7,
-      "working": 7,
+      "agents": 13,
+      "working": 13,
       "tasks_today": 0,
       "target": 500
     },
@@ -76,8 +76,8 @@
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
       "focus": "Active.",
-      "agents": 7,
-      "working": 7,
+      "agents": 13,
+      "working": 13,
       "tasks_today": 0
     },
     {
@@ -93,63 +93,63 @@
     {
       "name": "Agent 001",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
+      "department": "agent-hunter",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 002",
-      "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Coder",
+      "provider": "Gemini",
+      "department": "agent-hunter",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 003",
-      "provider": "OpenRouter",
-      "department": "legal-publicity",
+      "provider": "Cohere",
+      "department": "agent-hunter",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 004",
-      "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "provider": "Mistral",
+      "department": "agent-hunter",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 005",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "agent-hunter",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 006",
-      "provider": "OpenRouter",
-      "department": "legal-publicity",
+      "provider": "Gemini",
+      "department": "agent-hunter",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 007",
-      "provider": "OpenRouter",
-      "department": "legal-publicity",
+      "provider": "Cohere",
+      "department": "agent-hunter",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 008",
-      "provider": "OpenRouter",
-      "department": "legal-publicity",
+      "provider": "Mistral",
+      "department": "agent-hunter",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -157,31 +157,31 @@
     {
       "name": "Agent 009",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "agent-hunter",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 010",
-      "provider": "OpenRouter",
-      "department": "legal-publicity",
+      "provider": "Gemini",
+      "department": "agent-hunter",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 011",
-      "provider": "OpenRouter",
-      "department": "websites-management",
+      "provider": "Cohere",
+      "department": "agent-hunter",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 012",
-      "provider": "OpenRouter",
-      "department": "websites-management",
+      "provider": "Mistral",
+      "department": "agent-hunter",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -189,199 +189,199 @@
     {
       "name": "Agent 013",
       "provider": "OpenRouter",
-      "department": "websites-management",
-      "duty": "Reviewer",
+      "department": "agent-hunter",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 014",
-      "provider": "OpenRouter",
-      "department": "websites-management",
+      "provider": "Gemini",
+      "department": "api-auto-healer",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 015",
-      "provider": "Gemini",
-      "department": "websites-management",
-      "duty": "Researcher",
+      "provider": "Cohere",
+      "department": "api-auto-healer",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 016",
-      "provider": "Gemini",
-      "department": "websites-management",
-      "duty": "Researcher",
+      "provider": "Mistral",
+      "department": "api-auto-healer",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 017",
-      "provider": "Gemini",
-      "department": "kaggle-division",
-      "duty": "Reviewer",
+      "provider": "OpenRouter",
+      "department": "api-auto-healer",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 018",
       "provider": "Gemini",
-      "department": "kaggle-division",
-      "duty": "Writer",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 019",
-      "provider": "Gemini",
-      "department": "kaggle-division",
+      "department": "api-auto-healer",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
+      "name": "Agent 019",
+      "provider": "Cohere",
+      "department": "api-auto-healer",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
       "name": "Agent 020",
-      "provider": "Gemini",
-      "department": "kaggle-division",
+      "provider": "Mistral",
+      "department": "api-auto-healer",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 021",
-      "provider": "Gemini",
-      "department": "kaggle-division",
-      "duty": "Reviewer",
+      "provider": "OpenRouter",
+      "department": "api-auto-healer",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 022",
       "provider": "Gemini",
-      "department": "kaggle-division",
-      "duty": "Writer",
+      "department": "api-auto-healer",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 023",
-      "provider": "Gemini",
-      "department": "kaggle-division",
+      "provider": "Cohere",
+      "department": "api-auto-healer",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 024",
-      "provider": "Gemini",
-      "department": "kaggle-division",
-      "duty": "Coder",
+      "provider": "Mistral",
+      "department": "api-auto-healer",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 025",
-      "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Reviewer",
+      "provider": "OpenRouter",
+      "department": "api-auto-healer",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 026",
       "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Writer",
+      "department": "api-auto-healer",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 027",
-      "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Researcher",
+      "provider": "Cohere",
+      "department": "legal-publicity",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 028",
-      "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Coder",
+      "provider": "Mistral",
+      "department": "legal-publicity",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 029",
-      "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Reviewer",
+      "provider": "OpenRouter",
+      "department": "legal-publicity",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 030",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "legal-publicity",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 031",
-      "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Researcher",
+      "provider": "Cohere",
+      "department": "legal-publicity",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 032",
-      "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Coder",
+      "provider": "Mistral",
+      "department": "legal-publicity",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 033",
-      "provider": "Gemini",
-      "department": "qa-cross-verification",
-      "duty": "Reviewer",
+      "provider": "OpenRouter",
+      "department": "legal-publicity",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 034",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
-      "duty": "Writer",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 035",
-      "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
+      "name": "Agent 035",
+      "provider": "Cohere",
+      "department": "legal-publicity",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
       "name": "Agent 036",
-      "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "provider": "Mistral",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 037",
-      "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "provider": "OpenRouter",
+      "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -389,31 +389,31 @@
     {
       "name": "Agent 038",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
-      "duty": "Writer",
+      "department": "legal-publicity",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 039",
-      "provider": "Gemini",
-      "department": "api-auto-healer",
+      "provider": "Cohere",
+      "department": "kaggle-division",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 040",
-      "provider": "Gemini",
-      "department": "api-auto-healer",
-      "duty": "Coder",
+      "provider": "Mistral",
+      "department": "kaggle-division",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 041",
-      "provider": "Gemini",
-      "department": "api-auto-healer",
+      "provider": "OpenRouter",
+      "department": "kaggle-division",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -421,31 +421,31 @@
     {
       "name": "Agent 042",
       "provider": "Gemini",
-      "department": "agent-hunter",
-      "duty": "Writer",
+      "department": "kaggle-division",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 043",
-      "provider": "Gemini",
-      "department": "agent-hunter",
-      "duty": "Researcher",
+      "provider": "Cohere",
+      "department": "kaggle-division",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 044",
-      "provider": "Gemini",
-      "department": "agent-hunter",
-      "duty": "Coder",
+      "provider": "Mistral",
+      "department": "kaggle-division",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 045",
-      "provider": "Gemini",
-      "department": "cybersecurity-privacy",
+      "provider": "OpenRouter",
+      "department": "kaggle-division",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -453,7 +453,7 @@
     {
       "name": "Agent 046",
       "provider": "Gemini",
-      "department": "trend-radar",
+      "department": "kaggle-division",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -462,12 +462,68 @@
       "name": "Agent 047",
       "provider": "Cohere",
       "department": "kaggle-division",
-      "duty": "Coder",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 048",
+      "provider": "Mistral",
+      "department": "kaggle-division",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 049",
+      "provider": "OpenRouter",
+      "department": "kaggle-division",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 050",
+      "provider": "Gemini",
+      "department": "apps-ai-software",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 051",
+      "provider": "Cohere",
+      "department": "apps-ai-software",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 052",
+      "provider": "Mistral",
+      "department": "apps-ai-software",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 053",
+      "provider": "OpenRouter",
+      "department": "apps-ai-software",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 054",
+      "provider": "Gemini",
+      "department": "apps-ai-software",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 055",
       "provider": "Cohere",
       "department": "apps-ai-software",
       "duty": "Researcher",
@@ -475,72 +531,16 @@
       "tasks_today": 0
     },
     {
-      "name": "Agent 049",
-      "provider": "Cohere",
-      "department": "websites-management",
-      "duty": "Reviewer",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 050",
-      "provider": "Cohere",
-      "department": "qa-cross-verification",
-      "duty": "Writer",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 051",
-      "provider": "Cohere",
-      "department": "cybersecurity-privacy",
-      "duty": "Coder",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 052",
-      "provider": "Cohere",
-      "department": "trend-radar",
-      "duty": "Researcher",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 053",
-      "provider": "Cohere",
-      "department": "agent-hunter",
-      "duty": "Reviewer",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 054",
-      "provider": "Cohere",
-      "department": "api-auto-healer",
-      "duty": "Writer",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 055",
-      "provider": "Cohere",
-      "department": "legal-publicity",
-      "duty": "Coder",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
       "name": "Agent 056",
-      "provider": "Cohere",
-      "department": "kaggle-division",
+      "provider": "Mistral",
+      "department": "apps-ai-software",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 057",
-      "provider": "Cohere",
+      "provider": "Gemini",
       "department": "apps-ai-software",
       "duty": "Reviewer",
       "status": "working",
@@ -549,55 +549,55 @@
     {
       "name": "Agent 058",
       "provider": "Cohere",
-      "department": "websites-management",
-      "duty": "Writer",
+      "department": "apps-ai-software",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 059",
-      "provider": "Cohere",
-      "department": "qa-cross-verification",
-      "duty": "Coder",
+      "provider": "Mistral",
+      "department": "apps-ai-software",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 060",
-      "provider": "Cohere",
-      "department": "cybersecurity-privacy",
-      "duty": "Researcher",
+      "provider": "Gemini",
+      "department": "apps-ai-software",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 061",
       "provider": "Cohere",
-      "department": "trend-radar",
-      "duty": "Reviewer",
+      "department": "websites-management",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 062",
-      "provider": "Cohere",
-      "department": "agent-hunter",
+      "provider": "Mistral",
+      "department": "websites-management",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 063",
-      "provider": "Cohere",
-      "department": "api-auto-healer",
-      "duty": "Coder",
+      "provider": "Gemini",
+      "department": "websites-management",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 064",
-      "provider": "Mistral",
-      "department": "legal-publicity",
+      "provider": "Cohere",
+      "department": "websites-management",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -605,16 +605,16 @@
     {
       "name": "Agent 065",
       "provider": "Mistral",
-      "department": "kaggle-division",
-      "duty": "Researcher",
+      "department": "websites-management",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 066",
-      "provider": "Mistral",
-      "department": "apps-ai-software",
-      "duty": "Reviewer",
+      "provider": "Gemini",
+      "department": "websites-management",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
@@ -622,159 +622,159 @@
       "name": "Agent 067",
       "provider": "Mistral",
       "department": "websites-management",
-      "duty": "Writer",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 068",
-      "provider": "Mistral",
-      "department": "qa-cross-verification",
-      "duty": "Coder",
+      "provider": "Gemini",
+      "department": "websites-management",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 069",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
-      "duty": "Researcher",
+      "department": "qa-cross-verification",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 070",
-      "provider": "Mistral",
-      "department": "trend-radar",
-      "duty": "Reviewer",
+      "provider": "Gemini",
+      "department": "qa-cross-verification",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 071",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "qa-cross-verification",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 072",
-      "provider": "Mistral",
-      "department": "api-auto-healer",
-      "duty": "Coder",
+      "provider": "Gemini",
+      "department": "qa-cross-verification",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 073",
       "provider": "Mistral",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "qa-cross-verification",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 074",
-      "provider": "Mistral",
-      "department": "kaggle-division",
-      "duty": "Reviewer",
+      "provider": "Gemini",
+      "department": "qa-cross-verification",
+      "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 075",
       "provider": "Mistral",
-      "department": "apps-ai-software",
-      "duty": "Writer",
+      "department": "qa-cross-verification",
+      "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 076",
-      "provider": "Mistral",
-      "department": "websites-management",
-      "duty": "Coder",
+      "provider": "Gemini",
+      "department": "qa-cross-verification",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 077",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
-      "duty": "Researcher",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 078",
-      "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "trend-radar",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
-      "name": "Agent 079",
-      "provider": "Mistral",
+      "name": "Agent 078",
+      "provider": "Gemini",
       "department": "trend-radar",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
+      "name": "Agent 079",
+      "provider": "Gemini",
+      "department": "trend-radar",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
       "name": "Agent 080",
-      "provider": "Mistral",
-      "department": "agent-hunter",
+      "provider": "Gemini",
+      "department": "trend-radar",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 081",
-      "provider": "Mistral",
-      "department": "api-auto-healer",
-      "duty": "Researcher",
-      "status": "working",
-      "tasks_today": 0
-    },
-    {
-      "name": "Agent 082",
-      "provider": "Mistral",
-      "department": "legal-publicity",
+      "provider": "Gemini",
+      "department": "trend-radar",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
-      "name": "Agent 083",
-      "provider": "Mistral",
-      "department": "kaggle-division",
+      "name": "Agent 082",
+      "provider": "Gemini",
+      "department": "cybersecurity-privacy",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     },
     {
+      "name": "Agent 083",
+      "provider": "Gemini",
+      "department": "cybersecurity-privacy",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
       "name": "Agent 084",
-      "provider": "Mistral",
-      "department": "apps-ai-software",
+      "provider": "Gemini",
+      "department": "cybersecurity-privacy",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 085",
-      "provider": "Mistral",
-      "department": "websites-management",
-      "duty": "Researcher",
+      "provider": "Gemini",
+      "department": "cybersecurity-privacy",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 086",
-      "provider": "Mistral",
-      "department": "qa-cross-verification",
-      "duty": "Reviewer",
+      "provider": "Gemini",
+      "department": "cybersecurity-privacy",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     }
