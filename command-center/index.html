@@ -338,6 +338,14 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
       <h3>Activity timeline · PKT</h3>
       <div id="stream" tabindex="0" aria-label="Recent activity"></div>
     </section>
+    <section id="work" aria-labelledby="workTitle" hidden>
+      <h2 id="workTitle">Verified work</h2>
+      <p id="workNote" role="status"></p>
+      <div class="opgrid">
+        <div><h3>Published</h3><div id="workLive"></div></div>
+        <div><h3>Local drafts, not published</h3><div id="workDrafts"></div></div>
+      </div>
+    </section>
     <section id="audit" aria-labelledby="auditTitle" hidden>
       <h2 id="auditTitle">Department accountability</h2>
       <p id="auditAlert" role="status"></p>
@@ -646,7 +654,8 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
       tasks: count(k.tasks_completed_today) ?? sum(agents),
       providers: count(k.live_free_api_providers),
       activity: normaliseOutputs(raw.activity),
-      audit: raw.accountability || null
+      audit: raw.accountability || null,
+      work: raw.supervisor || null
     };
   }
 
@@ -808,6 +817,28 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     if (key) document.querySelector(`[data-key="${CSS.escape(key)}"]`)?.focus({ preventScroll: true });
   }
 
+  function renderWork() {
+    const w = data.work;
+    $("work").hidden = !w;
+    if (!w) return;
+    const clock = v => pktClock.format(new Date(v)) + " PKT";
+    const row = r => {
+      const link = publicLink(r.url);
+      const checks = `${clock(r.time)} · ${r.stream} · ${fmt(r.checks_passed)} checks passed`;
+      return el("div", { class: "entry" }, el("span", {}, link ? el("a", { href: link.href, rel: "noopener" }, r.title) : r.title,
+        el("br", {}), el("small", {}, checks)));
+    };
+    const fill = (id, rows, empty) => $(id).replaceChildren(...(rows.length ? rows.map(row) : [el("p", {}, empty)]));
+    fill("workLive", w.published, "Nothing published yet.");
+    fill("workDrafts", w.drafts, "No drafts yet.");
+    const states = Object.entries(w.providers).map(([k, v]) => `${k} ${v}`).join(", ");
+    $("workNote").textContent = `Updated ${clock(w.updated_at)}. ` +
+      (w.current_task ? `Working on: ${w.current_task}. ` : "No task running. ") +
+      `Queue: ${fmt(w.queue.queued)} waiting, ${fmt(w.queue.done)} done, ${fmt(w.queue.rejected)} rejected by QA. ` +
+      (states ? `Free models: ${states}. ` : "") +
+      (w.host_paused_minutes_24h ? `The host machine was paused for ${fmt(w.host_paused_minutes_24h)} minutes in the last 24 hours.` : "");
+  }
+
   function renderAudit() {
     const a = data.audit;
     $("audit").hidden = !a;
@@ -831,7 +862,7 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
   }
 
   function render() {
-    keepFocus(() => { renderKpis(); renderAudit(); renderDepts(); renderDeptOptions(); renderRows(); renderFeed(); });
+    keepFocus(() => { renderKpis(); renderWork(); renderAudit(); renderDepts(); renderDeptOptions(); renderRows(); renderFeed(); });
   }
 
   /* ---------- render: history ---------- */
@@ -1024,7 +1055,7 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     const stamp = t => pktClock.format(t*1000) + " PKT";
     const now = Date.now()/1000;
     const age = t => Math.max(0,Math.floor((now-t)/60));
-    const stale = now-feed.at > 600;
+    const stale = now-feed.at > 1200;
     const el = (tag,value) => {
       const node = document.createElement(tag);
       node.textContent = value;
@@ -1038,7 +1069,7 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     }
     $("asof").classList.toggle("warn",stale || feed.missing.length>0);
     $("asof").textContent = (stale?"Stale snapshot · ":"Updated ") + stamp(feed.at) +
-      " · Every 5 min" + (feed.missing.length?" · Unavailable: "+feed.missing.join(", "):"");
+      " · Every 5 to 10 min" + (feed.missing.length?" · Unavailable: "+feed.missing.join(", "):"");
     $("running").textContent = (stale?"Running at snapshot":"Currently running") + " · " + feed.workers.length;
     $("workers").replaceChildren(...feed.workers.map(([name,job,start])=>{
       const label = el("span",name);

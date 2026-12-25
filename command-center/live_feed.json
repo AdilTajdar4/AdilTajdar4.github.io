@@ -1,25 +1,25 @@
 {
-  "at": 1798235800,
+  "at": 1798236099,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798221502
-    ],
-    [
-      "Overnight Orchestrator",
-      "Coordinating workers",
-      1798230734
+      1798221501
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798233762
+      1798233761
     ],
     [
       "Claude Code",
       "Novartis",
-      1798235437
+      1798235436
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798236086
     ]
   ],
   "metrics": {
@@ -30,19 +30,27 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.519,
     "Novartis": 0.7,
-    "Fleet tasks today": 105
+    "Fleet tasks today": 115
   },
   "events": [
     [
-      1798235796,
-      "Fleet · 13/22 passed in 235s"
+      1798236096,
+      "Fleet · 10/22 passed in 235s"
+    ],
+    [
+      1798236086,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798235800,
+      "Fleet · 13/22 passed in 241s"
     ],
     [
       1798235529,
       "Fleet · 9/21 passed in 270s"
     ],
     [
-      1798235437,
+      1798235436,
       "Claude Code · Started · Novartis"
     ],
     [
@@ -58,7 +66,7 @@
       "Fleet · 10/20 passed in 277s"
     ],
     [
-      1798233762,
+      1798233761,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -68,10 +76,6 @@
     [
       1798230958,
       "Fleet · 18/28 passed in 257s"
-    ],
-    [
-      1798230734,
-      "Overnight Orchestrator · Started · Coordinating workers"
     ],
     [
       1798227078,
@@ -102,7 +106,7 @@
       "Fleet · 10/15 passed in 221s"
     ],
     [
-      1798221502,
+      1798221501,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -187,10 +191,6 @@
     ],
     [
       1798209459,
-      "Fleet · 14 deliverables"
-    ],
-    [
-      1798208753,
       "Fleet · 14 deliverables"
     ]
   ],
