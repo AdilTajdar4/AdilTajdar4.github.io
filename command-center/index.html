@@ -10,7 +10,7 @@
 <title>AI Company Command Center</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2315243a'/%3E%3Cpath d='M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3z' fill='%2352c7a5'/%3E%3Cpath d='M9.5 9.5h3v3h-3z' fill='none' stroke='%238fa6c2'/%3E%3C/svg%3E">
 <!--
-  DATA CONTRACT. The page reads two files from its own folder every 60 seconds.
+  DATA CONTRACT. The page reads three files from its own folder every 60 seconds.
   Both are public: never put keys, emails, phone numbers, IPs or private paths in them.
   Fields are optional. Missing totals are derived from `agents` where possible and
   otherwise shown as a dash. Timestamps without an offset are read as PKT.
@@ -284,6 +284,21 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
 @media (forced-colors: active) {
   .meter i, .slots .w, .key .w, .cols i { background: Highlight; forced-color-adjust: none; }
 }
+#ops{background:var(--panel);padding:clamp(12px,2vw,24px);border-radius:14px;border-top:3px solid var(--working);margin-bottom:24px}
+#ops h2{margin:0;font-size:clamp(1.25rem,3vw,1.7rem)}
+#ops h3{font-size:1rem;margin:18px 0 8px}
+#ops small,#asof,#ops time{color:var(--muted);font-size:.82rem}
+#ops .opgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+#ops .entry{display:flex;justify-content:space-between;align-items:center;gap:4px 12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.9rem;flex-wrap:wrap}
+#ops b{color:var(--working);font-variant-numeric:tabular-nums}
+#counts{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:8px}
+#counts div{background:var(--raised);padding:8px;border-radius:7px;font-size:.83rem}
+#counts b{display:block;font-size:1.2rem}
+#stream,#workers{max-height:19rem;overflow:auto}
+#stream .entry{justify-content:flex-start}
+#stream time{min-width:14rem}
+#ops .warn{color:var(--caution)}
+@media(max-width:760px){#ops .opgrid{grid-template-columns:1fr}#workers{max-height:13rem}#stream time{width:100%}}
 </style>
 </head>
 <body>
@@ -300,6 +315,17 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
   </header>
 
   <main>
+    <section id="ops" aria-labelledby="opsTitle">
+      <h2 id="opsTitle">Live Operations &amp; Activity Feed</h2>
+      <div id="asof" role="status">Checking latest snapshot…</div>
+      <div class="opgrid">
+        <div><h3 id="running">Currently running</h3><div id="workers"></div></div>
+        <div><h3>Done so far</h3><div id="counts"></div>
+        <small>Best public submission scores · Fleet day resets at midnight PKT</small></div>
+      </div>
+      <h3>Activity timeline · PKT</h3>
+      <div id="stream" tabindex="0" aria-label="Recent activity"></div>
+    </section>
     <div class="notice" id="notice" role="status" hidden></div>
     <p class="sr" id="announce" role="status"></p>
 
@@ -946,6 +972,54 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     return changed || before !== historyFailure;
   }
 
+  const pktClock = new Intl.DateTimeFormat("en-US", {
+    timeZone:"Asia/Karachi", month:"short", day:"numeric", hour:"numeric", minute:"2-digit"
+  });
+  function showOps(feed) {
+    const stamp = t => pktClock.format(t*1000) + " PKT";
+    const now = Date.now()/1000;
+    const age = t => Math.max(0,Math.floor((now-t)/60));
+    const stale = now-feed.at > 600;
+    const el = (tag,value) => {
+      const node = document.createElement(tag);
+      node.textContent = value;
+      return node;
+    };
+    function entry(...children) {
+      const line = el("div","");
+      line.className = "entry";
+      line.append(...children);
+      return line;
+    }
+    $("asof").classList.toggle("warn",stale || feed.missing.length>0);
+    $("asof").textContent = (stale?"Stale snapshot · ":"Updated ") + stamp(feed.at) +
+      " · Every 5 min" + (feed.missing.length?" · Unavailable: "+feed.missing.join(", "):"");
+    $("running").textContent = (stale?"Running at snapshot":"Currently running") + " · " + feed.workers.length;
+    $("workers").replaceChildren(...feed.workers.map(([name,job,start])=>{
+      const label = el("span",name);
+      label.append(el("br",""),el("small",job));
+      const mins = stale?Math.floor((feed.at-start)/60):age(start);
+      return entry(label,el("b",(mins>=60?Math.floor(mins/60)+"h ":"")+mins%60+"m"));
+    }));
+    $("counts").replaceChildren(...Object.entries(feed.metrics).map(([name,value])=>{
+      const item=el("div",name);
+      item.append(el("b",value==null?"Unavailable":value.toLocaleString("en-US",{maximumFractionDigits:10})));
+      return item;
+    }));
+    $("stream").replaceChildren(...feed.events.map(([t,msg])=>
+      entry(el("time",stamp(t)+" ("+age(t)+"m ago)"),el("span",msg))));
+  }
+  async function loadOps() {
+    try {
+      const res=await fetch("live_feed.json?t="+Date.now(),{cache:"no-store"});
+      if(!res.ok) throw Error();
+      showOps(await res.json());
+    } catch {
+      $("asof").textContent="Live snapshot unavailable";
+      $("running").textContent="Running status unavailable";
+      for(const id of ["workers","counts","stream"]) $(id).replaceChildren();
+    }
+  }
   async function load(manual) {
     if (busy) return;
     busy = true;
@@ -953,7 +1027,7 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     btn.setAttribute("aria-disabled", "true");
     btn.textContent = "Refreshing";
     try {
-      const [, historyChanged] = await Promise.all([loadStatus(), loadHistory()]);
+      const [, historyChanged] = await Promise.all([loadStatus(), loadHistory(), loadOps()]);
       // Sample history accompanies sample status only; it never sits beside live data.
       let swap = false;
       if (data.isSample && !history) { history = normaliseHistory(sampleHistory(), true); swap = true; }

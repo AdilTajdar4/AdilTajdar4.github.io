@@ -1,0 +1,233 @@
+{
+  "at": 1798218612,
+  "workers": [
+    [
+      "Kaggle",
+      "Kernel execution",
+      1798217824
+    ],
+    [
+      "Kaggle",
+      "Kernel execution",
+      1798211580
+    ],
+    [
+      "Kaggle",
+      "Kernel execution",
+      1798211581
+    ],
+    [
+      "Kaggle",
+      "Kernel execution",
+      1798211580
+    ],
+    [
+      "Kaggle",
+      "Kernel execution",
+      1798211581
+    ],
+    [
+      "ctx-vault",
+      "Context service",
+      1798208048
+    ],
+    [
+      "Claude Code",
+      "Santa 2026",
+      1798215051
+    ],
+    [
+      "Fleet Daemon",
+      "Five-minute analysis waves",
+      1798216603
+    ],
+    [
+      "Overnight Orchestrator",
+      "Coordinating workers",
+      1798217280
+    ],
+    [
+      "Codex CLI",
+      "Live operations feed",
+      1798218411
+    ],
+    [
+      "Claude Code",
+      "Live operations feed",
+      1798218497
+    ]
+  ],
+  "metrics": {
+    "Datasets": 8,
+    "Upvotes": 5,
+    "Downloads": 61,
+    "Public repos": 11,
+    "Santa 2026": 123788,
+    "Name That LLM": 0.519,
+    "Novartis": 0.68,
+    "Fleet tasks today": 365
+  },
+  "events": [
+    [
+      1798218497,
+      "Claude Code · Started · Live operations feed"
+    ],
+    [
+      1798218411,
+      "Codex CLI · Started · Live operations feed"
+    ],
+    [
+      1798218405,
+      "Fleet · 38/38 passed in 248s"
+    ],
+    [
+      1798218063,
+      "Fleet · 38/38 passed in 207s"
+    ],
+    [
+      1798217824,
+      "Kaggle · Started · Kernel execution"
+    ],
+    [
+      1798217817,
+      "Fleet · 33/38 passed in 261s"
+    ],
+    [
+      1798217784,
+      "Operations · Report updated"
+    ],
+    [
+      1798217434,
+      "Fleet · 38/38 passed in 177s"
+    ],
+    [
+      1798217337,
+      "Kaggle · Santa 2026 submission · LB 123,790 → 123,788"
+    ],
+    [
+      1798217280,
+      "Overnight Orchestrator · Started · Coordinating workers"
+    ],
+    [
+      1798217279,
+      "Overnight Orchestrator · Report updated"
+    ],
+    [
+      1798217209,
+      "Fleet · 22/38 passed in 253s"
+    ],
+    [
+      1798216603,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798215051,
+      "Claude Code · Started · Santa 2026"
+    ],
+    [
+      1798212910,
+      "Fleet · 28/38 passed in 286s"
+    ],
+    [
+      1798212583,
+      "Fleet upgrade · Report updated"
+    ],
+    [
+      1798211851,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798211786,
+      "Kaggle competitions · Report updated"
+    ],
+    [
+      1798211581,
+      "Kaggle · Started · Kernel execution"
+    ],
+    [
+      1798211581,
+      "Kaggle · Started · Kernel execution"
+    ],
+    [
+      1798211580,
+      "Kaggle · Started · Kernel execution"
+    ],
+    [
+      1798211580,
+      "Kaggle · Started · Kernel execution"
+    ],
+    [
+      1798211155,
+      "Kaggle · Santa 2026 submission · LB 144,018 → 123,790"
+    ],
+    [
+      1798211134,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798211050,
+      "Kaggle · Name That LLM submission · LB 0.438 → 0.519"
+    ],
+    [
+      1798209867,
+      "Kaggle datasets · Report updated"
+    ],
+    [
+      1798209738,
+      "Repository factory · Report updated"
+    ],
+    [
+      1798209512,
+      "Usage optimizer · Report updated"
+    ],
+    [
+      1798209459,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798208753,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798208048,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798207926,
+      "Codex CLI · Video · Report updated"
+    ],
+    [
+      1798207549,
+      "Claude Code · Kaggle · Report updated"
+    ],
+    [
+      1798207416,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798205649,
+      "Kaggle · Santa 2026 submission · LB 145,252 → 144,018"
+    ],
+    [
+      1798205323,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798205220,
+      "Codex CLI · Elections · Report updated"
+    ],
+    [
+      1798204714,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798204056,
+      "Fleet · 14 deliverables"
+    ],
+    [
+      1798203205,
+      "Fleet · 14 deliverables"
+    ]
+  ],
+  "missing": []
+}
