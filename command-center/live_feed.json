@@ -1,5 +1,5 @@
 {
-  "at": 1798237090,
+  "at": 1798237179,
   "workers": [
     [
       "ctx-vault",
@@ -7,24 +7,19 @@
       1798221981
     ],
     [
-      "Claude Code",
-      "Novartis",
-      1798235916
-    ],
-    [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798236582
+      1798236583
     ],
     [
       "Claude Code",
       "Coding session",
-      1798236742
+      1798236743
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798237057
+      1798237058
     ]
   ],
   "metrics": {
@@ -35,15 +30,23 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 121
+    "Fleet tasks today": 129
   },
   "events": [
+    [
+      1798237175,
+      "Fleet · 8/17 passed in 235s"
+    ],
+    [
+      1798237161,
+      "Operations · Report updated"
+    ],
     [
       1798237059,
       "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
     ],
     [
-      1798237057,
+      1798237058,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -51,11 +54,11 @@
       "Fleet · 6/15 passed in 252s"
     ],
     [
-      1798236742,
+      1798236743,
       "Claude Code · Started · Coding session"
     ],
     [
-      1798236582,
+      1798236583,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -69,10 +72,6 @@
     [
       1798236081,
       "Local draft · Exam question audit: conflicting keys and repeated options"
-    ],
-    [
-      1798235916,
-      "Claude Code · Started · Novartis"
     ],
     [
       1798235800,
@@ -193,10 +192,6 @@
     [
       1798211786,
       "Kaggle competitions · Report updated"
-    ],
-    [
-      1798211155,
-      "Kaggle · Santa 2026 submission · LB 144,018 → 123,790"
     ]
   ],
   "missing": []
