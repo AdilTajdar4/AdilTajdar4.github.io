@@ -1,50 +1,45 @@
 {
-  "at": 1798218612,
+  "at": 1798218723,
   "workers": [
     [
-      "Kaggle",
+      "Kaggle kernel",
       "Kernel execution",
       1798217824
     ],
     [
-      "Kaggle",
-      "Kernel execution",
+      "Kaggle kernel",
+      "Santa 2026",
       1798211580
     ],
     [
-      "Kaggle",
-      "Kernel execution",
+      "Kaggle kernel",
+      "Santa 2026",
       1798211581
     ],
     [
-      "Kaggle",
-      "Kernel execution",
+      "Kaggle kernel",
+      "Santa 2026",
       1798211580
     ],
     [
-      "Kaggle",
-      "Kernel execution",
+      "Kaggle kernel",
+      "Santa 2026",
       1798211581
     ],
     [
       "ctx-vault",
       "Context service",
-      1798208048
+      1798208047
     ],
     [
       "Claude Code",
       "Santa 2026",
-      1798215051
-    ],
-    [
-      "Fleet Daemon",
-      "Five-minute analysis waves",
-      1798216603
+      1798215050
     ],
     [
       "Overnight Orchestrator",
       "Coordinating workers",
-      1798217280
+      1798217279
     ],
     [
       "Codex CLI",
@@ -54,7 +49,12 @@
     [
       "Claude Code",
       "Live operations feed",
-      1798218497
+      1798218496
+    ],
+    [
+      "Fleet Daemon",
+      "Five-minute analysis waves",
+      1798218703
     ]
   ],
   "metrics": {
@@ -65,11 +65,19 @@
     "Santa 2026": 123788,
     "Name That LLM": 0.519,
     "Novartis": 0.68,
-    "Fleet tasks today": 365
+    "Fleet tasks today": 403
   },
   "events": [
     [
-      1798218497,
+      1798218703,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798218701,
+      "Fleet · 38/38 passed in 245s"
+    ],
+    [
+      1798218496,
       "Claude Code · Started · Live operations feed"
     ],
     [
@@ -86,7 +94,7 @@
     ],
     [
       1798217824,
-      "Kaggle · Started · Kernel execution"
+      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798217817,
@@ -105,7 +113,7 @@
       "Kaggle · Santa 2026 submission · LB 123,790 → 123,788"
     ],
     [
-      1798217280,
+      1798217279,
       "Overnight Orchestrator · Started · Coordinating workers"
     ],
     [
@@ -117,11 +125,7 @@
       "Fleet · 22/38 passed in 253s"
     ],
     [
-      1798216603,
-      "Fleet Daemon · Started · Five-minute analysis waves"
-    ],
-    [
-      1798215051,
+      1798215050,
       "Claude Code · Started · Santa 2026"
     ],
     [
@@ -142,19 +146,19 @@
     ],
     [
       1798211581,
-      "Kaggle · Started · Kernel execution"
+      "Kaggle kernel · Started · Santa 2026"
     ],
     [
       1798211581,
-      "Kaggle · Started · Kernel execution"
+      "Kaggle kernel · Started · Santa 2026"
     ],
     [
       1798211580,
-      "Kaggle · Started · Kernel execution"
+      "Kaggle kernel · Started · Santa 2026"
     ],
     [
       1798211580,
-      "Kaggle · Started · Kernel execution"
+      "Kaggle kernel · Started · Santa 2026"
     ],
     [
       1798211155,
@@ -189,7 +193,7 @@
       "Fleet · 14 deliverables"
     ],
     [
-      1798208048,
+      1798208047,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -222,10 +226,6 @@
     ],
     [
       1798204056,
-      "Fleet · 14 deliverables"
-    ],
-    [
-      1798203205,
       "Fleet · 14 deliverables"
     ]
   ],
