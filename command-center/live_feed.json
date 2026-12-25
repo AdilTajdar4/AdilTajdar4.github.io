@@ -1,50 +1,30 @@
 {
-  "at": 1798223403,
+  "at": 1798227073,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798222983
-    ],
-    [
-      "Kaggle kernel",
-      "Santa 2026",
-      1798211580
-    ],
-    [
-      "Kaggle kernel",
-      "Santa 2026",
-      1798211581
-    ],
-    [
-      "Kaggle kernel",
-      "Santa 2026",
-      1798211580
-    ],
-    [
-      "Kaggle kernel",
-      "Santa 2026",
-      1798211581
-    ],
     [
       "ctx-vault",
       "Context service",
-      1798211238
+      1798214566
     ],
     [
       "Claude Code",
       "Santa 2026",
-      1798218241
+      1798221569
     ],
     [
       "Overnight Orchestrator",
       "Coordinating workers",
-      1798220469
+      1798223797
     ],
     [
       "Claude Code",
       "Live operations feed",
-      1798221686
+      1798225014
+    ],
+    [
+      "Fleet Daemon",
+      "Five-minute analysis waves",
+      1798226825
     ]
   ],
   "metrics": {
@@ -52,27 +32,51 @@
     "Upvotes": 5,
     "Downloads": 62,
     "Public repos": 11,
-    "Santa 2026": 123788,
+    "Santa 2026": 123784,
     "Name That LLM": 0.519,
     "Novartis": 0.68,
-    "Fleet tasks today": 422
+    "Fleet tasks today": 26
   },
   "events": [
     [
-      1798223399,
-      "Fleet · 19/28 passed in 235s"
+      1798227070,
+      "Fleet · 26/34 passed in 245s"
     ],
     [
-      1798222983,
-      "Kaggle kernel · Started · Kernel execution"
+      1798226841,
+      "Operations · Report updated"
     ],
     [
-      1798221686,
+      1798226833,
+      "Kaggle · Santa 2026 submission · LB 123,788 → 123,784"
+    ],
+    [
+      1798226825,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798225014,
       "Claude Code · Started · Live operations feed"
     ],
     [
-      1798220469,
+      1798223797,
       "Overnight Orchestrator · Started · Coordinating workers"
+    ],
+    [
+      1798223403,
+      "Fleet · 19/28 passed in 241s"
+    ],
+    [
+      1798223162,
+      "Fleet · 10/15 passed in 306s"
+    ],
+    [
+      1798221601,
+      "Fleet · 10/15 passed in 221s"
+    ],
+    [
+      1798221569,
+      "Claude Code · Started · Santa 2026"
     ],
     [
       1798218792,
@@ -85,10 +89,6 @@
     [
       1798218405,
       "Fleet · 38/38 passed in 248s"
-    ],
-    [
-      1798218241,
-      "Claude Code · Started · Santa 2026"
     ],
     [
       1798218063,
@@ -119,6 +119,10 @@
       "Fleet · 22/38 passed in 253s"
     ],
     [
+      1798214566,
+      "ctx-vault · Started · Context service"
+    ],
+    [
       1798212910,
       "Fleet · 28/38 passed in 286s"
     ],
@@ -133,26 +137,6 @@
     [
       1798211786,
       "Kaggle competitions · Report updated"
-    ],
-    [
-      1798211581,
-      "Kaggle kernel · Started · Santa 2026"
-    ],
-    [
-      1798211581,
-      "Kaggle kernel · Started · Santa 2026"
-    ],
-    [
-      1798211580,
-      "Kaggle kernel · Started · Santa 2026"
-    ],
-    [
-      1798211580,
-      "Kaggle kernel · Started · Santa 2026"
-    ],
-    [
-      1798211238,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798211155,
@@ -212,10 +196,6 @@
     ],
     [
       1798204714,
-      "Fleet · 14 deliverables"
-    ],
-    [
-      1798204056,
       "Fleet · 14 deliverables"
     ]
   ],
