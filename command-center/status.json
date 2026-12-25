@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-25T14:54:56.054159+05:00",
+  "generated_at": "2026-12-25T15:03:30.278901+05:00",
   "kpis": {
-    "total_active_agents": 46,
+    "total_active_agents": 86,
     "active_departments": 9,
     "tasks_completed_today": 11,
-    "live_free_api_providers": 2
+    "live_free_api_providers": 4
   },
   "departments": [
     {
       "id": "kaggle-division",
       "name": "Kaggle Division",
       "focus": "2 outputs today.",
-      "agents": 8,
-      "working": 8,
+      "agents": 13,
+      "working": 13,
       "tasks_today": 2
     },
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
       "focus": "1 outputs today.",
-      "agents": 10,
-      "working": 10,
+      "agents": 14,
+      "working": 14,
       "tasks_today": 1
     },
     {
       "id": "cybersecurity-privacy",
       "name": "Cybersecurity & Privacy",
       "focus": "1 outputs today.",
-      "agents": 1,
-      "working": 1,
+      "agents": 5,
+      "working": 5,
       "tasks_today": 1
     },
     {
       "id": "websites-management",
       "name": "Websites Management",
       "focus": "2 outputs today.",
-      "agents": 6,
-      "working": 6,
+      "agents": 11,
+      "working": 11,
       "tasks_today": 2
     },
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
       "focus": "3 outputs today.",
-      "agents": 8,
-      "working": 8,
+      "agents": 13,
+      "working": 13,
       "tasks_today": 3
     },
     {
       "id": "trend-radar",
       "name": "Public-Interest Trend Radar",
       "focus": "1 outputs today.",
-      "agents": 1,
-      "working": 1,
+      "agents": 5,
+      "working": 5,
       "tasks_today": 1
     },
     {
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
       "focus": "1 outputs today.",
-      "agents": 6,
-      "working": 6,
+      "agents": 11,
+      "working": 11,
       "tasks_today": 1
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
       "focus": "Active.",
-      "agents": 3,
-      "working": 3,
+      "agents": 7,
+      "working": 7,
       "tasks_today": 0,
       "target": 500
     },
@@ -76,8 +76,8 @@
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
       "focus": "Active.",
-      "agents": 3,
-      "working": 3,
+      "agents": 7,
+      "working": 7,
       "tasks_today": 0
     },
     {
@@ -455,6 +455,326 @@
       "provider": "Gemini",
       "department": "trend-radar",
       "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 047",
+      "provider": "Cohere",
+      "department": "kaggle-division",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 048",
+      "provider": "Cohere",
+      "department": "apps-ai-software",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 049",
+      "provider": "Cohere",
+      "department": "websites-management",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 050",
+      "provider": "Cohere",
+      "department": "qa-cross-verification",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 051",
+      "provider": "Cohere",
+      "department": "cybersecurity-privacy",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 052",
+      "provider": "Cohere",
+      "department": "trend-radar",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 053",
+      "provider": "Cohere",
+      "department": "agent-hunter",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 054",
+      "provider": "Cohere",
+      "department": "api-auto-healer",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 055",
+      "provider": "Cohere",
+      "department": "legal-publicity",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 056",
+      "provider": "Cohere",
+      "department": "kaggle-division",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 057",
+      "provider": "Cohere",
+      "department": "apps-ai-software",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 058",
+      "provider": "Cohere",
+      "department": "websites-management",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 059",
+      "provider": "Cohere",
+      "department": "qa-cross-verification",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 060",
+      "provider": "Cohere",
+      "department": "cybersecurity-privacy",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 061",
+      "provider": "Cohere",
+      "department": "trend-radar",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 062",
+      "provider": "Cohere",
+      "department": "agent-hunter",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 063",
+      "provider": "Cohere",
+      "department": "api-auto-healer",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 064",
+      "provider": "Mistral",
+      "department": "legal-publicity",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 065",
+      "provider": "Mistral",
+      "department": "kaggle-division",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 066",
+      "provider": "Mistral",
+      "department": "apps-ai-software",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 067",
+      "provider": "Mistral",
+      "department": "websites-management",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 068",
+      "provider": "Mistral",
+      "department": "qa-cross-verification",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 069",
+      "provider": "Mistral",
+      "department": "cybersecurity-privacy",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 070",
+      "provider": "Mistral",
+      "department": "trend-radar",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 071",
+      "provider": "Mistral",
+      "department": "agent-hunter",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 072",
+      "provider": "Mistral",
+      "department": "api-auto-healer",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 073",
+      "provider": "Mistral",
+      "department": "legal-publicity",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 074",
+      "provider": "Mistral",
+      "department": "kaggle-division",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 075",
+      "provider": "Mistral",
+      "department": "apps-ai-software",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 076",
+      "provider": "Mistral",
+      "department": "websites-management",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 077",
+      "provider": "Mistral",
+      "department": "qa-cross-verification",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 078",
+      "provider": "Mistral",
+      "department": "cybersecurity-privacy",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 079",
+      "provider": "Mistral",
+      "department": "trend-radar",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 080",
+      "provider": "Mistral",
+      "department": "agent-hunter",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 081",
+      "provider": "Mistral",
+      "department": "api-auto-healer",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 082",
+      "provider": "Mistral",
+      "department": "legal-publicity",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 083",
+      "provider": "Mistral",
+      "department": "kaggle-division",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 084",
+      "provider": "Mistral",
+      "department": "apps-ai-software",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 085",
+      "provider": "Mistral",
+      "department": "websites-management",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 086",
+      "provider": "Mistral",
+      "department": "qa-cross-verification",
+      "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
     }
