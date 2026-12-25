@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:20:23.450339+05:00",
+  "generated_at": "2026-12-25T16:35:25.329639+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -11,56 +11,56 @@
       "id": "kaggle-division",
       "name": "Kaggle Division",
       "focus": "5 local drafts today.",
-      "agents": 18,
-      "working": 18,
+      "agents": 36,
+      "working": 36,
       "tasks_today": 5
     },
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
       "focus": "4 local drafts today.",
-      "agents": 15,
-      "working": 15,
+      "agents": 9,
+      "working": 9,
       "tasks_today": 4
     },
     {
       "id": "cybersecurity-privacy",
       "name": "Cybersecurity & Privacy",
       "focus": "3 local drafts today.",
-      "agents": 5,
-      "working": 5,
+      "agents": 4,
+      "working": 4,
       "tasks_today": 3
     },
     {
       "id": "websites-management",
       "name": "Websites Management",
       "focus": "8 local drafts today.",
-      "agents": 11,
-      "working": 11,
+      "agents": 8,
+      "working": 8,
       "tasks_today": 8
     },
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
       "focus": "6 local drafts today.",
-      "agents": 15,
-      "working": 15,
+      "agents": 10,
+      "working": 10,
       "tasks_today": 6
     },
     {
       "id": "trend-radar",
       "name": "Public-Interest Trend Radar",
       "focus": "3 local drafts today.",
-      "agents": 6,
-      "working": 6,
+      "agents": 5,
+      "working": 5,
       "tasks_today": 3
     },
     {
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
       "focus": "4 local drafts today.",
-      "agents": 6,
-      "working": 6,
+      "agents": 5,
+      "working": 5,
       "tasks_today": 4
     },
     {
@@ -75,8 +75,8 @@
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
       "focus": "3 urgency audits today.",
-      "agents": 5,
-      "working": 5,
+      "agents": 4,
+      "working": 4,
       "tasks_today": 3
     },
     {
@@ -109,7 +109,7 @@
     {
       "name": "Agent 001",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -117,7 +117,7 @@
     {
       "name": "Agent 002",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -125,7 +125,7 @@
     {
       "name": "Agent 003",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -133,7 +133,7 @@
     {
       "name": "Agent 004",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -141,7 +141,7 @@
     {
       "name": "Agent 005",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -149,7 +149,7 @@
     {
       "name": "Agent 006",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -157,7 +157,7 @@
     {
       "name": "Agent 007",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -165,7 +165,7 @@
     {
       "name": "Agent 008",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -173,7 +173,7 @@
     {
       "name": "Agent 009",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -181,7 +181,7 @@
     {
       "name": "Agent 010",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -189,7 +189,7 @@
     {
       "name": "Agent 011",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -197,7 +197,7 @@
     {
       "name": "Agent 012",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -205,7 +205,7 @@
     {
       "name": "Agent 013",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -213,7 +213,7 @@
     {
       "name": "Agent 014",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -221,7 +221,7 @@
     {
       "name": "Agent 015",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -229,7 +229,7 @@
     {
       "name": "Agent 016",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -237,7 +237,7 @@
     {
       "name": "Agent 017",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -245,7 +245,7 @@
     {
       "name": "Agent 018",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -253,7 +253,7 @@
     {
       "name": "Agent 019",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -261,7 +261,7 @@
     {
       "name": "Agent 020",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -269,7 +269,7 @@
     {
       "name": "Agent 021",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -277,7 +277,7 @@
     {
       "name": "Agent 022",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -285,7 +285,7 @@
     {
       "name": "Agent 023",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -293,7 +293,7 @@
     {
       "name": "Agent 024",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -301,7 +301,7 @@
     {
       "name": "Agent 025",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -309,7 +309,7 @@
     {
       "name": "Agent 026",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -317,7 +317,7 @@
     {
       "name": "Agent 027",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -325,7 +325,7 @@
     {
       "name": "Agent 028",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -333,7 +333,7 @@
     {
       "name": "Agent 029",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -341,7 +341,7 @@
     {
       "name": "Agent 030",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -349,7 +349,7 @@
     {
       "name": "Agent 031",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -357,7 +357,7 @@
     {
       "name": "Agent 032",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -365,7 +365,7 @@
     {
       "name": "Agent 033",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -373,7 +373,7 @@
     {
       "name": "Agent 034",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -381,7 +381,7 @@
     {
       "name": "Agent 035",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -389,7 +389,7 @@
     {
       "name": "Agent 036",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -397,7 +397,7 @@
     {
       "name": "Agent 037",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -405,7 +405,7 @@
     {
       "name": "Agent 038",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -413,7 +413,7 @@
     {
       "name": "Agent 039",
       "provider": "Gemini",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -421,7 +421,7 @@
     {
       "name": "Agent 040",
       "provider": "Mistral",
-      "department": "shorts-movies-studio",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -429,7 +429,7 @@
     {
       "name": "Agent 041",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -437,7 +437,7 @@
     {
       "name": "Agent 042",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -445,7 +445,7 @@
     {
       "name": "Agent 043",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -453,7 +453,7 @@
     {
       "name": "Agent 044",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -461,7 +461,7 @@
     {
       "name": "Agent 045",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -469,7 +469,7 @@
     {
       "name": "Agent 046",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -477,7 +477,7 @@
     {
       "name": "Agent 047",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -485,7 +485,7 @@
     {
       "name": "Agent 048",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -493,7 +493,7 @@
     {
       "name": "Agent 049",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -501,7 +501,7 @@
     {
       "name": "Agent 050",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -509,7 +509,7 @@
     {
       "name": "Agent 051",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -517,7 +517,7 @@
     {
       "name": "Agent 052",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "api-auto-healer",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -525,7 +525,7 @@
     {
       "name": "Agent 053",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -533,7 +533,7 @@
     {
       "name": "Agent 054",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -541,7 +541,7 @@
     {
       "name": "Agent 055",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -549,7 +549,7 @@
     {
       "name": "Agent 056",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -557,7 +557,7 @@
     {
       "name": "Agent 057",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -565,7 +565,7 @@
     {
       "name": "Agent 058",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -573,7 +573,7 @@
     {
       "name": "Agent 059",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -581,7 +581,7 @@
     {
       "name": "Agent 060",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -589,7 +589,7 @@
     {
       "name": "Agent 061",
       "provider": "Mistral",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -597,7 +597,7 @@
     {
       "name": "Agent 062",
       "provider": "Kilo Code",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -605,7 +605,7 @@
     {
       "name": "Agent 063",
       "provider": "Kilo Code",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -613,7 +613,7 @@
     {
       "name": "Agent 064",
       "provider": "Kilo Code",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -621,7 +621,7 @@
     {
       "name": "Agent 065",
       "provider": "Kilo Code",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -629,7 +629,7 @@
     {
       "name": "Agent 066",
       "provider": "Kilo Code",
-      "department": "agent-hunter",
+      "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -637,7 +637,7 @@
     {
       "name": "Agent 067",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -645,7 +645,7 @@
     {
       "name": "Agent 068",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -653,7 +653,7 @@
     {
       "name": "Agent 069",
       "provider": "Cohere",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -661,7 +661,7 @@
     {
       "name": "Agent 070",
       "provider": "Mistral",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -669,7 +669,7 @@
     {
       "name": "Agent 071",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -677,7 +677,7 @@
     {
       "name": "Agent 072",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -685,7 +685,7 @@
     {
       "name": "Agent 073",
       "provider": "Cohere",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -693,7 +693,7 @@
     {
       "name": "Agent 074",
       "provider": "Mistral",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -701,7 +701,7 @@
     {
       "name": "Agent 075",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -709,7 +709,7 @@
     {
       "name": "Agent 076",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -717,7 +717,7 @@
     {
       "name": "Agent 077",
       "provider": "Cohere",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -725,7 +725,7 @@
     {
       "name": "Agent 078",
       "provider": "Mistral",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -733,7 +733,7 @@
     {
       "name": "Agent 079",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -741,7 +741,7 @@
     {
       "name": "Agent 080",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -749,7 +749,7 @@
     {
       "name": "Agent 081",
       "provider": "Cohere",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -757,7 +757,7 @@
     {
       "name": "Agent 082",
       "provider": "Mistral",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -765,7 +765,7 @@
     {
       "name": "Agent 083",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -773,7 +773,7 @@
     {
       "name": "Agent 084",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -781,7 +781,7 @@
     {
       "name": "Agent 085",
       "provider": "Cohere",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -789,7 +789,7 @@
     {
       "name": "Agent 086",
       "provider": "Mistral",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -797,7 +797,7 @@
     {
       "name": "Agent 087",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -805,7 +805,7 @@
     {
       "name": "Agent 088",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -813,7 +813,7 @@
     {
       "name": "Agent 089",
       "provider": "Cohere",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -821,7 +821,7 @@
     {
       "name": "Agent 090",
       "provider": "Mistral",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -829,7 +829,7 @@
     {
       "name": "Agent 091",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -837,7 +837,7 @@
     {
       "name": "Agent 092",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "shorts-movies-studio",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -845,120 +845,120 @@
     {
       "name": "Agent 093",
       "provider": "Cohere",
-      "department": "legal-publicity",
-      "duty": "Reviewer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 094",
       "provider": "Mistral",
-      "department": "legal-publicity",
-      "duty": "Reviewer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 095",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 096",
       "provider": "Gemini",
-      "department": "legal-publicity",
-      "duty": "Writer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 097",
       "provider": "Cohere",
-      "department": "legal-publicity",
-      "duty": "Writer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 098",
       "provider": "Mistral",
-      "department": "legal-publicity",
-      "duty": "Writer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 099",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 100",
       "provider": "Gemini",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 101",
       "provider": "Cohere",
-      "department": "legal-publicity",
-      "duty": "Coder",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 102",
       "provider": "Mistral",
-      "department": "legal-publicity",
-      "duty": "Coder",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 103",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Reviewer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 104",
       "provider": "Gemini",
-      "department": "legal-publicity",
-      "duty": "Coder",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 105",
       "provider": "Cohere",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 106",
       "provider": "Mistral",
-      "department": "legal-publicity",
-      "duty": "Researcher",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 107",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
-      "duty": "Reviewer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -966,7 +966,7 @@
       "name": "Agent 108",
       "provider": "Gemini",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -974,7 +974,7 @@
       "name": "Agent 109",
       "provider": "Cohere",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -982,7 +982,7 @@
       "name": "Agent 110",
       "provider": "Mistral",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -990,7 +990,7 @@
       "name": "Agent 111",
       "provider": "OpenRouter",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -998,7 +998,7 @@
       "name": "Agent 112",
       "provider": "Gemini",
       "department": "kaggle-division",
-      "duty": "Writer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1006,7 +1006,7 @@
       "name": "Agent 113",
       "provider": "Cohere",
       "department": "kaggle-division",
-      "duty": "Writer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1014,7 +1014,7 @@
       "name": "Agent 114",
       "provider": "Mistral",
       "department": "kaggle-division",
-      "duty": "Writer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1022,7 +1022,7 @@
       "name": "Agent 115",
       "provider": "OpenRouter",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1030,7 +1030,7 @@
       "name": "Agent 116",
       "provider": "Gemini",
       "department": "kaggle-division",
-      "duty": "Researcher",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1038,7 +1038,7 @@
       "name": "Agent 117",
       "provider": "Cohere",
       "department": "kaggle-division",
-      "duty": "Coder",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1046,7 +1046,7 @@
       "name": "Agent 118",
       "provider": "Mistral",
       "department": "kaggle-division",
-      "duty": "Coder",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1054,7 +1054,7 @@
       "name": "Agent 119",
       "provider": "OpenRouter",
       "department": "kaggle-division",
-      "duty": "Writer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1062,7 +1062,7 @@
       "name": "Agent 120",
       "provider": "Gemini",
       "department": "kaggle-division",
-      "duty": "Coder",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1070,7 +1070,7 @@
       "name": "Agent 121",
       "provider": "Cohere",
       "department": "kaggle-division",
-      "duty": "Researcher",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1078,7 +1078,7 @@
       "name": "Agent 122",
       "provider": "Mistral",
       "department": "kaggle-division",
-      "duty": "Researcher",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1086,7 +1086,7 @@
       "name": "Agent 123",
       "provider": "Gemini",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1094,7 +1094,7 @@
       "name": "Agent 124",
       "provider": "Cohere",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1102,31 +1102,31 @@
       "name": "Agent 125",
       "provider": "Mistral",
       "department": "kaggle-division",
-      "duty": "Reviewer",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 126",
       "provider": "Gemini",
-      "department": "apps-ai-software",
-      "duty": "Writer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 127",
       "provider": "Cohere",
-      "department": "apps-ai-software",
-      "duty": "Writer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
     {
       "name": "Agent 128",
       "provider": "Mistral",
-      "department": "apps-ai-software",
-      "duty": "Writer",
+      "department": "kaggle-division",
+      "duty": "Free agent",
       "status": "working",
       "tasks_today": 0
     },
@@ -1213,7 +1213,7 @@
     {
       "name": "Agent 139",
       "provider": "Mistral",
-      "department": "apps-ai-software",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -1221,7 +1221,7 @@
     {
       "name": "Agent 140",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -1229,7 +1229,7 @@
     {
       "name": "Agent 141",
       "provider": "Mistral",
-      "department": "websites-management",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -1237,7 +1237,7 @@
     {
       "name": "Agent 142",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -1245,7 +1245,7 @@
     {
       "name": "Agent 143",
       "provider": "Mistral",
-      "department": "websites-management",
+      "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -1253,7 +1253,7 @@
     {
       "name": "Agent 144",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "legal-publicity",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -1261,7 +1261,7 @@
     {
       "name": "Agent 145",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -1269,7 +1269,7 @@
     {
       "name": "Agent 146",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -1277,7 +1277,7 @@
     {
       "name": "Agent 147",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -1317,7 +1317,7 @@
     {
       "name": "Agent 152",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -1325,7 +1325,7 @@
     {
       "name": "Agent 153",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1333,7 +1333,7 @@
     {
       "name": "Agent 154",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1341,7 +1341,7 @@
     {
       "name": "Agent 155",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1365,7 +1365,7 @@
     {
       "name": "Agent 158",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "qa-cross-verification",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1373,7 +1373,7 @@
     {
       "name": "Agent 159",
       "provider": "Kilo Code",
-      "department": "urgency-work-auditor",
+      "department": "qa-cross-verification",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -1381,7 +1381,7 @@
     {
       "name": "Agent 160",
       "provider": "Kilo Code",
-      "department": "urgency-work-auditor",
+      "department": "qa-cross-verification",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -1389,7 +1389,7 @@
     {
       "name": "Agent 161",
       "provider": "Kilo Code",
-      "department": "urgency-work-auditor",
+      "department": "trend-radar",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -1397,7 +1397,7 @@
     {
       "name": "Agent 162",
       "provider": "Kilo Code",
-      "department": "urgency-work-auditor",
+      "department": "trend-radar",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -1429,7 +1429,7 @@
     {
       "name": "Agent 166",
       "provider": "Kilo Code",
-      "department": "trend-radar",
+      "department": "urgency-work-auditor",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -1437,7 +1437,7 @@
     {
       "name": "Agent 167",
       "provider": "Kilo Code",
-      "department": "trend-radar",
+      "department": "urgency-work-auditor",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -1445,7 +1445,7 @@
     {
       "name": "Agent 168",
       "provider": "Kilo Code",
-      "department": "trend-radar",
+      "department": "urgency-work-auditor",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -1453,7 +1453,7 @@
     {
       "name": "Agent 169",
       "provider": "Kilo Code",
-      "department": "cybersecurity-privacy",
+      "department": "urgency-work-auditor",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
