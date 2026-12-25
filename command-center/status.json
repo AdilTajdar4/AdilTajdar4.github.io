@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T00:31:10.239283+05:00",
+  "generated_at": "2026-12-26T01:34:53.547219+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 27,
+    "tasks_completed_today": 44,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -13,7 +13,7 @@
       "focus": "4 verified outputs in the last wave, 4 today.",
       "agents": 66,
       "working": 4,
-      "tasks_today": 4
+      "tasks_today": 5
     },
     {
       "id": "legal-publicity",
@@ -21,7 +21,7 @@
       "focus": "3 verified outputs in the last wave, 3 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 3
+      "tasks_today": 6
     },
     {
       "id": "cybersecurity-privacy",
@@ -29,7 +29,7 @@
       "focus": "2 verified outputs in the last wave, 2 today.",
       "agents": 2,
       "working": 0,
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "id": "websites-management",
@@ -37,7 +37,7 @@
       "focus": "2 verified outputs in the last wave, 2 today.",
       "agents": 5,
       "working": 0,
-      "tasks_today": 2
+      "tasks_today": 5
     },
     {
       "id": "apps-ai-software",
@@ -45,7 +45,7 @@
       "focus": "4 verified outputs in the last wave, 4 today.",
       "agents": 7,
       "working": 0,
-      "tasks_today": 4
+      "tasks_today": 5
     },
     {
       "id": "github-tools",
@@ -53,7 +53,7 @@
       "focus": "4 verified outputs in the last wave, 4 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 4
+      "tasks_today": 6
     },
     {
       "id": "trend-radar",
@@ -61,7 +61,7 @@
       "focus": "4 verified outputs in the last wave, 4 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 4
+      "tasks_today": 6
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "1 verified outputs in the last wave, 1 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 1
+      "tasks_today": 3
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 1 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 1,
+      "tasks_today": 2,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 1 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 1
+      "tasks_today": 2
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,125 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T00:33:22.616174+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:33:22.192148+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:33:18.867942+05:00",
+      "title": "Generated JSON file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:33:11.091463+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:33:05.147100+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:55.490516+05:00",
+      "title": "Generated JSON file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:50.238203+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:47.334031+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:39.341562+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:36.245383+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:33.145205+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:30.865074+05:00",
+      "title": "Generated JSON file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:23.032633+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:20.404487+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:15.120197+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:05.963707+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T00:32:05.963707+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T00:31:10.197237+05:00",
       "title": "Generated JSON file",
