@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T04:29:33.056865+05:00",
+  "generated_at": "2026-12-26T04:30:09.499155+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 142,
+    "tasks_completed_today": 145,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 15 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 15
+      "tasks_today": 16
     },
     {
       "id": "cybersecurity-privacy",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 16 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 16
+      "tasks_today": 17
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "1 verified outputs in the last wave, 14 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 14
+      "tasks_today": 15
     },
     {
       "id": "shorts-movies-studio",
@@ -1501,6 +1501,27 @@
   ],
   "activity": [
     {
+      "time": "2026-12-26T04:30:03.713566+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T04:29:56.079769+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T04:29:45.348216+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-26T04:29:31.720438+05:00",
       "title": "Generated JSON file",
       "department": "cybersecurity-privacy",
@@ -2615,8 +2636,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T04:29:33+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-26T04:30:09+05:00",
+    "current_task": "Show missed questions at the end of practice",
     "published": [
       {
         "time": "2026-12-26T03:02:39+05:00",
@@ -2643,8 +2664,8 @@
       }
     ],
     "queue": {
-      "queued": 6,
-      "running": 0,
+      "queued": 5,
+      "running": 1,
       "done": 1,
       "rejected": 0,
       "blocked": 0
