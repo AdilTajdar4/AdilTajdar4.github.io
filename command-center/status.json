@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-25T21:38:16.072164+05:00",
+  "generated_at": "2026-12-25T21:46:49.255929+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 326,
+    "tasks_completed_today": 348,
     "live_free_api_providers": 2
   },
   "departments": [
     {
       "id": "kaggle-division",
       "name": "Kaggle Division",
-      "focus": "116 local drafts today.",
+      "focus": "138 local drafts today.",
       "agents": 66,
-      "working": 27,
-      "tasks_today": 116
+      "working": 15,
+      "tasks_today": 138
     },
     {
       "id": "legal-publicity",
@@ -84,7 +84,7 @@
       "name": "Agent Hunter",
       "focus": "38 runs today. Active.",
       "agents": 26,
-      "working": 2,
+      "working": 3,
       "tasks_today": 38,
       "target": 500
     },
@@ -93,7 +93,7 @@
       "name": "API Auto-Healer",
       "focus": "33 runs today. Active.",
       "agents": 26,
-      "working": 0,
+      "working": 5,
       "tasks_today": 33
     },
     {
@@ -151,7 +151,7 @@
       "provider": "Gemini",
       "department": "agent-hunter",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 3
     },
     {
@@ -247,7 +247,7 @@
       "provider": "Gemini",
       "department": "agent-hunter",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 3
     },
     {
@@ -255,8 +255,8 @@
       "provider": "Gemini",
       "department": "agent-hunter",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 020",
@@ -271,16 +271,16 @@
       "provider": "Gemini",
       "department": "agent-hunter",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 022",
       "provider": "Gemini",
       "department": "agent-hunter",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 023",
@@ -327,8 +327,8 @@
       "provider": "Gemini",
       "department": "api-auto-healer",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 029",
@@ -343,8 +343,8 @@
       "provider": "Gemini",
       "department": "api-auto-healer",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 031",
@@ -367,8 +367,8 @@
       "provider": "Gemini",
       "department": "api-auto-healer",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 034",
@@ -407,16 +407,16 @@
       "provider": "Gemini",
       "department": "api-auto-healer",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 039",
       "provider": "Gemini",
       "department": "api-auto-healer",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 040",
@@ -655,8 +655,8 @@
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 2
+      "status": "working",
+      "tasks_today": 3
     },
     {
       "name": "Agent 070",
@@ -664,7 +664,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 071",
@@ -680,15 +680,15 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 073",
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 1
+      "status": "working",
+      "tasks_today": 2
     },
     {
       "name": "Agent 074",
@@ -696,7 +696,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 075",
@@ -711,7 +711,7 @@
       "provider": "Gemini",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -719,16 +719,16 @@
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 1
+      "status": "working",
+      "tasks_today": 2
     },
     {
       "name": "Agent 078",
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 1
+      "status": "working",
+      "tasks_today": 2
     },
     {
       "name": "Agent 079",
@@ -744,7 +744,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 081",
@@ -808,7 +808,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 089",
@@ -816,7 +816,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 090",
@@ -824,7 +824,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 091",
@@ -840,14 +840,14 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 093",
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -855,7 +855,7 @@
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -871,7 +871,7 @@
       "provider": "Gemini",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -880,14 +880,14 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "name": "Agent 098",
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -903,7 +903,7 @@
       "provider": "Gemini",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -919,7 +919,7 @@
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -935,15 +935,15 @@
       "provider": "Gemini",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "idle",
-      "tasks_today": 1
+      "status": "working",
+      "tasks_today": 2
     },
     {
       "name": "Agent 105",
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -951,7 +951,7 @@
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -967,7 +967,7 @@
       "provider": "Gemini",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -975,7 +975,7 @@
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -983,7 +983,7 @@
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -1007,7 +1007,7 @@
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -1015,7 +1015,7 @@
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -1031,7 +1031,7 @@
       "provider": "Gemini",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -1039,7 +1039,7 @@
       "provider": "Cohere",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -1047,7 +1047,7 @@
       "provider": "Mistral",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 2
     },
     {
@@ -1492,6 +1492,160 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-25T21:46:49.221484+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.221484+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.221484+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.221484+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.221484+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T21:46:49.217488+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-25T20:35:10.335854+05:00",
       "title": "Generated JSON file",
@@ -3777,7 +3931,7 @@
   ],
   "fleet_wave": {
     "assigned": 38,
-    "passed": 28,
+    "passed": 22,
     "providers": 2,
     "models": 4
   }
