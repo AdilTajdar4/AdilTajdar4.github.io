@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T15:15:43.178609+05:00",
+  "generated_at": "2026-12-25T15:20:16.751023+05:00",
   "kpis": {
     "total_active_agents": 86,
     "active_departments": 10,
-    "tasks_completed_today": 12,
+    "tasks_completed_today": 15,
     "live_free_api_providers": 4
   },
   "departments": [
@@ -34,10 +34,10 @@
     {
       "id": "websites-management",
       "name": "Websites Management",
-      "focus": "2 local drafts today.",
+      "focus": "5 local drafts today.",
       "agents": 8,
       "working": 8,
-      "tasks_today": 2
+      "tasks_today": 5
     },
     {
       "id": "apps-ai-software",
@@ -788,6 +788,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-25T15:18:03.887155+05:00",
+      "title": "Generated HTML file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T15:18:03.887155+05:00",
+      "title": "Generated HTML file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T15:17:53.619223+05:00",
+      "title": "Generated HTML file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-25T15:15:09.348492+05:00",
       "title": "Generated MD file",
