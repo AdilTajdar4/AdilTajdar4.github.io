@@ -1,10 +1,10 @@
 {
-  "at": 1798235219,
+  "at": 1798235529,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798221501
+      1798221502
     ],
     [
       "Overnight Orchestrator",
@@ -15,6 +15,11 @@
       "Fleet Daemon",
       "Five-minute analysis waves",
       1798233761
+    ],
+    [
+      "Claude Code",
+      "Novartis",
+      1798235437
     ]
   ],
   "metrics": {
@@ -25,12 +30,20 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.519,
     "Novartis": 0.7,
-    "Fleet tasks today": 83
+    "Fleet tasks today": 92
   },
   "events": [
     [
-      1798235216,
-      "Fleet · 11/24 passed in 255s"
+      1798235525,
+      "Fleet · 9/21 passed in 265s"
+    ],
+    [
+      1798235437,
+      "Claude Code · Started · Novartis"
+    ],
+    [
+      1798235219,
+      "Fleet · 11/24 passed in 260s"
     ],
     [
       1798234940,
@@ -85,7 +98,7 @@
       "Fleet · 10/15 passed in 221s"
     ],
     [
-      1798221501,
+      1798221502,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -179,14 +192,6 @@
     [
       1798207926,
       "Codex CLI · Video · Report updated"
-    ],
-    [
-      1798207549,
-      "Claude Code · Kaggle · Report updated"
-    ],
-    [
-      1798207416,
-      "Fleet · 14 deliverables"
     ]
   ],
   "missing": []
