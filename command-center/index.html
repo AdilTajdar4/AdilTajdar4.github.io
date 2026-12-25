@@ -297,6 +297,18 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
 #stream,#workers{max-height:19rem;overflow:auto}
 #stream .entry{justify-content:flex-start}
 #stream time{min-width:14rem}
+#audit{margin-bottom:24px}
+#audit table{display:table;width:100%;font-size:.9rem}
+#audit thead{display:table-header-group;position:static;clip-path:none}
+#audit tbody{display:table-row-group}
+#audit tr{display:table-row}
+#audit th,#audit td{display:table-cell;padding:9px 8px 9px 0;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+#audit th:first-child,#audit td:first-child{text-align:left;font-weight:400}
+#audit td::before{content:none}
+#audit .on{color:var(--working)}
+#audit .off,#auditAlert.off{color:var(--caution)}
+#auditAlert{margin:6px 0 10px}
+@media(max-width:480px){#audit table{font-size:.8rem}#audit .wide{display:none}}
 #ops .warn{color:var(--caution)}
 @media(max-width:760px){#ops .opgrid{grid-template-columns:1fr}#workers{max-height:13rem}#stream time{width:100%}}
 </style>
@@ -325,6 +337,15 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
       </div>
       <h3>Activity timeline · PKT</h3>
       <div id="stream" tabindex="0" aria-label="Recent activity"></div>
+    </section>
+    <section id="audit" aria-labelledby="auditTitle" hidden>
+      <h2 id="auditTitle">Department accountability</h2>
+      <p id="auditAlert" role="status"></p>
+      <table aria-labelledby="auditTitle">
+        <thead><tr><th scope="col">Department</th><th scope="col">Last wave</th><th scope="col" class="wide">Last 2 waves</th><th scope="col">Today</th><th scope="col">Status</th></tr></thead>
+        <tbody id="auditRows"></tbody>
+      </table>
+      <p class="small muted" id="auditNote"></p>
     </section>
     <div class="notice" id="notice" role="status" hidden></div>
     <p class="sr" id="announce" role="status"></p>
@@ -440,6 +461,7 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     { id: "cybersecurity-privacy", name: "Cybersecurity & Privacy", aliases: ["cybersecurity"], focus: "Checks for leaks and unsafe settings." },
     { id: "websites-management", name: "Websites Management", aliases: ["websites", "website-management"], focus: "Keeps public sites current and online." },
     { id: "apps-ai-software", name: "Apps & AI Software", aliases: ["apps", "apps-software"], focus: "Builds and ships apps, tools and notebooks." },
+    { id: "github-tools", name: "GitHub & Tools", focus: "Tests the published tools." },
     { id: "trend-radar", name: "Public-Interest Trend Radar", focus: "Spots topics the public needs explained." },
     { id: "qa-cross-verification", name: "QA Cross-Verification", aliases: ["qa", "quality-assurance"], focus: "Has a second agent check work before it ships." },
     { id: "agent-hunter", name: "Agent Hunter", meta: true, focus: "Finds and tests new free agents to add to the roster." },
@@ -623,7 +645,8 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
       active: count(k.active_departments) ?? (staffed || listed ? staffed : null),
       tasks: count(k.tasks_completed_today) ?? sum(agents),
       providers: count(k.live_free_api_providers),
-      activity: normaliseOutputs(raw.activity)
+      activity: normaliseOutputs(raw.activity),
+      audit: raw.accountability || null
     };
   }
 
@@ -785,8 +808,30 @@ tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
     if (key) document.querySelector(`[data-key="${CSS.escape(key)}"]`)?.focus({ preventScroll: true });
   }
 
+  function renderAudit() {
+    const a = data.audit;
+    $("audit").hidden = !a;
+    if (!a) return;
+    const zero = a.departments.filter(d => d.alert), idle = a.departments.filter(d => !d.last_wave && !d.alert);
+    const names = rows => rows.map(d => d.name).join(", ");
+    $("auditAlert").className = zero.length || idle.length ? "off" : "on";
+    $("auditAlert").textContent = zero.length ? "Zero output for 2 waves: " + names(zero) + ". First in the next queue."
+      : idle.length ? "No output last wave: " + names(idle) + ". First in the next queue."
+      : `All ${a.departments.length} departments produced verified output in the last wave.`;
+    $("auditRows").replaceChildren(...a.departments.map(d => el("tr", {},
+      el("th", { scope: "row" }, d.name),
+      el("td", {}, `${fmt(d.last_wave)} of ${fmt(d.assigned)}`),
+      el("td", { class: "wide" }, fmt(d.last_two_waves)),
+      el("td", {}, fmt(d.today)),
+      el("td", { class: d.last_wave ? "on" : "off" }, d.alert ? "Zero output" : d.last_wave ? "Active" : "Idle"))));
+    const g = a.agents, clock = v => pktClock.format(new Date(v)) + " PKT";
+    $("auditNote").textContent = `Counts new outputs that passed a local check, since ${clock(a.counting_since)}. ` +
+      `Audited ${clock(a.updated_at)}. In the last 2 waves ${fmt(g.producing)} AI models produced this work, ` +
+      `${fmt(g.zero_output)} connected models produced nothing, and ${fmt(g.no_live_route)} registered agents have no working connection.`;
+  }
+
   function render() {
-    keepFocus(() => { renderKpis(); renderDepts(); renderDeptOptions(); renderRows(); renderFeed(); });
+    keepFocus(() => { renderKpis(); renderAudit(); renderDepts(); renderDeptOptions(); renderRows(); renderFeed(); });
   }
 
   /* ---------- render: history ---------- */
