@@ -1,31 +1,36 @@
 {
-  "at": 1798237179,
+  "at": 1798241376,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798221981
+      1798226047
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798236583
+      1798240649
     ],
     [
       "Claude Code",
       "Coding session",
-      1798236743
+      1798240809
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798237058
+      1798241123
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798241374
     ]
   ],
   "metrics": {
     "Datasets": 9,
     "Upvotes": 7,
-    "Downloads": 67,
+    "Downloads": 74,
     "Public repos": 11,
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
@@ -34,8 +39,24 @@
   },
   "events": [
     [
-      1798237175,
-      "Fleet · 8/17 passed in 235s"
+      1798241374,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798241123,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798240809,
+      "Claude Code · Started · Coding session"
+    ],
+    [
+      1798240649,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798237179,
+      "Fleet · 8/17 passed in 240s"
     ],
     [
       1798237161,
@@ -46,20 +67,8 @@
       "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
     ],
     [
-      1798237058,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
       1798236890,
       "Fleet · 6/15 passed in 252s"
-    ],
-    [
-      1798236743,
-      "Claude Code · Started · Coding session"
-    ],
-    [
-      1798236583,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798236159,
@@ -118,16 +127,16 @@
       "Kaggle · Novartis submission · LB 0.68 → 0.7"
     ],
     [
+      1798226047,
+      "ctx-vault · Started · Context service"
+    ],
+    [
       1798223403,
       "Fleet · 19/28 passed in 241s"
     ],
     [
       1798223162,
       "Fleet · 10/15 passed in 306s"
-    ],
-    [
-      1798221981,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798221601,
@@ -188,10 +197,6 @@
     [
       1798211851,
       "Fleet · 14 deliverables"
-    ],
-    [
-      1798211786,
-      "Kaggle competitions · Report updated"
     ]
   ],
   "missing": []
