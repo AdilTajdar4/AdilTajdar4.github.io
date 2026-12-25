@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-25T16:02:52.351995+05:00",
+  "generated_at": "2026-12-25T16:03:14.574464+05:00",
   "kpis": {
-    "total_active_agents": 153,
+    "total_active_agents": 173,
     "active_departments": 10,
     "tasks_completed_today": 47,
-    "live_free_api_providers": 4
+    "live_free_api_providers": 5
   },
   "departments": [
     {
       "id": "kaggle-division",
       "name": "Kaggle Division",
       "focus": "5 local drafts today.",
-      "agents": 19,
-      "working": 19,
+      "agents": 22,
+      "working": 22,
       "tasks_today": 5
     },
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
       "focus": "4 local drafts today.",
-      "agents": 21,
-      "working": 21,
+      "agents": 24,
+      "working": 24,
       "tasks_today": 4
     },
     {
@@ -35,48 +35,48 @@
       "id": "websites-management",
       "name": "Websites Management",
       "focus": "8 local drafts today.",
-      "agents": 14,
-      "working": 14,
+      "agents": 16,
+      "working": 16,
       "tasks_today": 8
     },
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
       "focus": "6 local drafts today.",
-      "agents": 19,
-      "working": 19,
+      "agents": 22,
+      "working": 22,
       "tasks_today": 6
     },
     {
       "id": "trend-radar",
       "name": "Public-Interest Trend Radar",
       "focus": "3 local drafts today.",
-      "agents": 9,
-      "working": 9,
+      "agents": 10,
+      "working": 10,
       "tasks_today": 3
     },
     {
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
       "focus": "4 local drafts today.",
-      "agents": 9,
-      "working": 9,
+      "agents": 10,
+      "working": 10,
       "tasks_today": 4
     },
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
       "focus": "3 urgency audits today.",
-      "agents": 7,
-      "working": 7,
+      "agents": 8,
+      "working": 8,
       "tasks_today": 3
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
       "focus": "8 runs today. Active.",
-      "agents": 23,
-      "working": 23,
+      "agents": 26,
+      "working": 26,
       "tasks_today": 8,
       "target": 500
     },
@@ -84,8 +84,8 @@
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
       "focus": "3 runs today. Active.",
-      "agents": 23,
-      "working": 23,
+      "agents": 26,
+      "working": 26,
       "tasks_today": 3
     },
     {
@@ -285,7 +285,7 @@
     {
       "name": "Agent 024",
       "provider": "Mistral",
-      "department": "api-auto-healer",
+      "department": "agent-hunter",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -293,7 +293,7 @@
     {
       "name": "Agent 025",
       "provider": "OpenRouter",
-      "department": "api-auto-healer",
+      "department": "agent-hunter",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -301,7 +301,7 @@
     {
       "name": "Agent 026",
       "provider": "Gemini",
-      "department": "api-auto-healer",
+      "department": "agent-hunter",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -469,7 +469,7 @@
     {
       "name": "Agent 047",
       "provider": "Cohere",
-      "department": "legal-publicity",
+      "department": "api-auto-healer",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -477,7 +477,7 @@
     {
       "name": "Agent 048",
       "provider": "Mistral",
-      "department": "legal-publicity",
+      "department": "api-auto-healer",
       "duty": "Writer",
       "status": "working",
       "tasks_today": 0
@@ -485,7 +485,7 @@
     {
       "name": "Agent 049",
       "provider": "OpenRouter",
-      "department": "legal-publicity",
+      "department": "api-auto-healer",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -493,7 +493,7 @@
     {
       "name": "Agent 050",
       "provider": "Gemini",
-      "department": "legal-publicity",
+      "department": "api-auto-healer",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -501,7 +501,7 @@
     {
       "name": "Agent 051",
       "provider": "Cohere",
-      "department": "legal-publicity",
+      "department": "api-auto-healer",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -509,7 +509,7 @@
     {
       "name": "Agent 052",
       "provider": "Mistral",
-      "department": "legal-publicity",
+      "department": "api-auto-healer",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -637,7 +637,7 @@
     {
       "name": "Agent 068",
       "provider": "Gemini",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -645,7 +645,7 @@
     {
       "name": "Agent 069",
       "provider": "Mistral",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
@@ -653,7 +653,7 @@
     {
       "name": "Agent 070",
       "provider": "Gemini",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
@@ -661,7 +661,7 @@
     {
       "name": "Agent 071",
       "provider": "Mistral",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
@@ -669,7 +669,7 @@
     {
       "name": "Agent 072",
       "provider": "Gemini",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Work Auditor",
       "status": "working",
       "tasks_today": 0
@@ -677,7 +677,7 @@
     {
       "name": "Agent 073",
       "provider": "Mistral",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -685,7 +685,7 @@
     {
       "name": "Agent 074",
       "provider": "Gemini",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
       "tasks_today": 0
@@ -693,7 +693,7 @@
     {
       "name": "Agent 075",
       "provider": "Mistral",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
       "tasks_today": 0
@@ -701,7 +701,7 @@
     {
       "name": "Agent 076",
       "provider": "Gemini",
-      "department": "kaggle-division",
+      "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
       "tasks_today": 0
@@ -789,7 +789,7 @@
     {
       "name": "Agent 087",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -797,7 +797,7 @@
     {
       "name": "Agent 088",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -805,7 +805,7 @@
     {
       "name": "Agent 089",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -813,7 +813,7 @@
     {
       "name": "Agent 090",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -821,7 +821,7 @@
     {
       "name": "Agent 091",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -829,7 +829,7 @@
     {
       "name": "Agent 092",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -837,7 +837,7 @@
     {
       "name": "Agent 093",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -845,7 +845,7 @@
     {
       "name": "Agent 094",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -853,7 +853,7 @@
     {
       "name": "Agent 095",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Image",
       "status": "working",
       "tasks_today": 0
@@ -861,7 +861,7 @@
     {
       "name": "Agent 096",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -869,7 +869,7 @@
     {
       "name": "Agent 097",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -877,7 +877,7 @@
     {
       "name": "Agent 098",
       "provider": "Gemini",
-      "department": "apps-ai-software",
+      "department": "kaggle-division",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -941,7 +941,7 @@
     {
       "name": "Agent 106",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -949,7 +949,7 @@
     {
       "name": "Agent 107",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -957,7 +957,7 @@
     {
       "name": "Agent 108",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -965,7 +965,7 @@
     {
       "name": "Agent 109",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -973,7 +973,7 @@
     {
       "name": "Agent 110",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -981,7 +981,7 @@
     {
       "name": "Agent 111",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -989,7 +989,7 @@
     {
       "name": "Agent 112",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -997,7 +997,7 @@
     {
       "name": "Agent 113",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1005,7 +1005,7 @@
     {
       "name": "Agent 114",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1013,7 +1013,7 @@
     {
       "name": "Agent 115",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1021,7 +1021,7 @@
     {
       "name": "Agent 116",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1029,7 +1029,7 @@
     {
       "name": "Agent 117",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1037,7 +1037,7 @@
     {
       "name": "Agent 118",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1045,7 +1045,7 @@
     {
       "name": "Agent 119",
       "provider": "Gemini",
-      "department": "websites-management",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1053,7 +1053,7 @@
     {
       "name": "Agent 120",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "apps-ai-software",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1061,7 +1061,7 @@
     {
       "name": "Agent 121",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1069,7 +1069,7 @@
     {
       "name": "Agent 122",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1077,7 +1077,7 @@
     {
       "name": "Agent 123",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1085,7 +1085,7 @@
     {
       "name": "Agent 124",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1093,7 +1093,7 @@
     {
       "name": "Agent 125",
       "provider": "Gemini",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1101,7 +1101,7 @@
     {
       "name": "Agent 126",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1109,7 +1109,7 @@
     {
       "name": "Agent 127",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1117,7 +1117,7 @@
     {
       "name": "Agent 128",
       "provider": "Mistral",
-      "department": "qa-cross-verification",
+      "department": "websites-management",
       "duty": "Multimodal",
       "status": "working",
       "tasks_today": 0
@@ -1125,7 +1125,7 @@
     {
       "name": "Agent 129",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1133,7 +1133,7 @@
     {
       "name": "Agent 130",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1141,7 +1141,7 @@
     {
       "name": "Agent 131",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1149,7 +1149,7 @@
     {
       "name": "Agent 132",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1157,7 +1157,7 @@
     {
       "name": "Agent 133",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1165,7 +1165,7 @@
     {
       "name": "Agent 134",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "websites-management",
       "duty": "Vision/OCR",
       "status": "working",
       "tasks_today": 0
@@ -1173,7 +1173,7 @@
     {
       "name": "Agent 135",
       "provider": "Mistral",
-      "department": "urgency-work-auditor",
+      "department": "websites-management",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1181,7 +1181,7 @@
     {
       "name": "Agent 136",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "websites-management",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1189,7 +1189,7 @@
     {
       "name": "Agent 137",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1197,7 +1197,7 @@
     {
       "name": "Agent 138",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1205,7 +1205,7 @@
     {
       "name": "Agent 139",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1213,7 +1213,7 @@
     {
       "name": "Agent 140",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1221,7 +1221,7 @@
     {
       "name": "Agent 141",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1229,7 +1229,7 @@
     {
       "name": "Agent 142",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1237,7 +1237,7 @@
     {
       "name": "Agent 143",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1245,7 +1245,7 @@
     {
       "name": "Agent 144",
       "provider": "Mistral",
-      "department": "trend-radar",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1253,7 +1253,7 @@
     {
       "name": "Agent 145",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1261,7 +1261,7 @@
     {
       "name": "Agent 146",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "qa-cross-verification",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1269,7 +1269,7 @@
     {
       "name": "Agent 147",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "urgency-work-auditor",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1277,7 +1277,7 @@
     {
       "name": "Agent 148",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "urgency-work-auditor",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1285,7 +1285,7 @@
     {
       "name": "Agent 149",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "urgency-work-auditor",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1293,7 +1293,7 @@
     {
       "name": "Agent 150",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "urgency-work-auditor",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1301,7 +1301,7 @@
     {
       "name": "Agent 151",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "urgency-work-auditor",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1309,7 +1309,7 @@
     {
       "name": "Agent 152",
       "provider": "Mistral",
-      "department": "cybersecurity-privacy",
+      "department": "urgency-work-auditor",
       "duty": "Audio",
       "status": "working",
       "tasks_today": 0
@@ -1317,8 +1317,168 @@
     {
       "name": "Agent 153",
       "provider": "Mistral",
+      "department": "urgency-work-auditor",
+      "duty": "Audio",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 154",
+      "provider": "Kilo Code",
+      "department": "urgency-work-auditor",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 155",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 156",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 157",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Audio",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 158",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 159",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 160",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 161",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 162",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 163",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Multimodal",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 164",
+      "provider": "Kilo Code",
+      "department": "trend-radar",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 165",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 166",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Multimodal",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 167",
+      "provider": "Kilo Code",
       "department": "cybersecurity-privacy",
       "duty": "Audio",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 168",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Audio",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 169",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Writer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 170",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Coder",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 171",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Researcher",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 172",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Reviewer",
+      "status": "working",
+      "tasks_today": 0
+    },
+    {
+      "name": "Agent 173",
+      "provider": "Kilo Code",
+      "department": "cybersecurity-privacy",
+      "duty": "Writer",
       "status": "working",
       "tasks_today": 0
     }
