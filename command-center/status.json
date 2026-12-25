@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:50:27.167796+05:00",
+  "generated_at": "2026-12-25T16:54:47.495433+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -112,7 +112,7 @@
       "department": "agent-hunter",
       "duty": "Audio",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 002",
@@ -264,7 +264,7 @@
       "department": "agent-hunter",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 021",
@@ -384,7 +384,7 @@
       "department": "api-auto-healer",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 036",
@@ -600,7 +600,7 @@
       "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 063",
@@ -608,7 +608,7 @@
       "department": "shorts-movies-studio",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 064",
@@ -616,7 +616,7 @@
       "department": "shorts-movies-studio",
       "duty": "Multimodal",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 065",
@@ -624,7 +624,7 @@
       "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 066",
@@ -632,7 +632,7 @@
       "department": "shorts-movies-studio",
       "duty": "Audio",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 067",
@@ -648,7 +648,7 @@
       "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 069",
@@ -656,7 +656,7 @@
       "department": "shorts-movies-studio",
       "duty": "Coder",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 070",
@@ -680,7 +680,7 @@
       "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 073",
@@ -744,7 +744,7 @@
       "department": "shorts-movies-studio",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 081",
@@ -752,7 +752,7 @@
       "department": "shorts-movies-studio",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 082",
@@ -832,7 +832,7 @@
       "department": "shorts-movies-studio",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 092",
@@ -848,7 +848,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 094",
@@ -864,7 +864,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 096",
@@ -944,7 +944,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 106",
@@ -968,7 +968,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 109",
@@ -1008,7 +1008,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 114",
@@ -1032,7 +1032,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 117",
@@ -1040,7 +1040,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 118",
@@ -1120,7 +1120,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 128",
@@ -1136,7 +1136,7 @@
       "department": "apps-ai-software",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 130",
@@ -1176,7 +1176,7 @@
       "department": "apps-ai-software",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 135",
@@ -1192,7 +1192,7 @@
       "department": "apps-ai-software",
       "duty": "Work Auditor",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 137",
@@ -1208,7 +1208,7 @@
       "department": "apps-ai-software",
       "duty": "Work Auditor",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 139",
@@ -1224,7 +1224,7 @@
       "department": "legal-publicity",
       "duty": "Coder",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 141",
@@ -1240,7 +1240,7 @@
       "department": "legal-publicity",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 143",
@@ -1256,7 +1256,7 @@
       "department": "legal-publicity",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 145",
@@ -1264,7 +1264,7 @@
       "department": "legal-publicity",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 146",
@@ -1288,7 +1288,7 @@
       "department": "websites-management",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 149",
@@ -1296,7 +1296,7 @@
       "department": "websites-management",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 150",
@@ -1376,7 +1376,7 @@
       "department": "qa-cross-verification",
       "duty": "Coder",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 160",
@@ -1384,7 +1384,7 @@
       "department": "qa-cross-verification",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 161",
@@ -1392,7 +1392,7 @@
       "department": "trend-radar",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 162",
@@ -1400,7 +1400,7 @@
       "department": "trend-radar",
       "duty": "Coder",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 163",
@@ -1408,7 +1408,7 @@
       "department": "trend-radar",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 164",
@@ -1416,7 +1416,7 @@
       "department": "trend-radar",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 165",
@@ -1424,7 +1424,7 @@
       "department": "trend-radar",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 166",
@@ -1432,7 +1432,7 @@
       "department": "urgency-work-auditor",
       "duty": "Coder",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 167",
@@ -1440,7 +1440,7 @@
       "department": "urgency-work-auditor",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 168",
@@ -1448,7 +1448,7 @@
       "department": "urgency-work-auditor",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 169",
@@ -1456,7 +1456,7 @@
       "department": "urgency-work-auditor",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 170",
@@ -1464,7 +1464,7 @@
       "department": "cybersecurity-privacy",
       "duty": "Coder",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 171",
@@ -1472,7 +1472,7 @@
       "department": "cybersecurity-privacy",
       "duty": "Researcher",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 172",
@@ -1480,7 +1480,7 @@
       "department": "cybersecurity-privacy",
       "duty": "Reviewer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     },
     {
       "name": "Agent 173",
@@ -1488,7 +1488,7 @@
       "department": "cybersecurity-privacy",
       "duty": "Writer",
       "status": "working",
-      "tasks_today": 0
+      "tasks_today": 1
     }
   ],
   "activity": [
