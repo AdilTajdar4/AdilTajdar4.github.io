@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T15:40:08.431550+05:00",
+  "generated_at": "2026-12-25T15:48:42.647833+05:00",
   "kpis": {
     "total_active_agents": 153,
     "active_departments": 10,
-    "tasks_completed_today": 35,
+    "tasks_completed_today": 39,
     "live_free_api_providers": 4
   },
   "departments": [
@@ -74,10 +74,10 @@
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "2 runs today. Active.",
+      "focus": "6 runs today. Active.",
       "agents": 23,
       "working": 23,
-      "tasks_today": 2,
+      "tasks_today": 6,
       "target": 500
     },
     {
@@ -1324,6 +1324,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-25T15:48:06.006543+05:00",
+      "title": "Generated MD file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T15:48:05.890544+05:00",
+      "title": "Generated MD file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T15:48:05.814544+05:00",
+      "title": "Generated MD file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-25T15:47:57.070572+05:00",
+      "title": "Generated MD file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-25T15:38:38.257100+05:00",
       "title": "Generated MD file",
