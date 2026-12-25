@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0e1a2b">
+<title>AI Company Command Center</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2315243a'/%3E%3Cpath d='M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3z' fill='%2352c7a5'/%3E%3Cpath d='M9.5 9.5h3v3h-3z' fill='none' stroke='%238fa6c2'/%3E%3C/svg%3E">
+<!--
+  DATA CONTRACT. The page reads two files from its own folder every 60 seconds.
+  Both are public: never put keys, emails, phone numbers, IPs or private paths in them.
+  Fields are optional. Missing totals are derived from `agents` where possible and
+  otherwise shown as a dash. Timestamps without an offset are read as PKT.
+
+  status.json (current state)
+  {
+    "generated_at": "2026-01-31T14:05:00+05:00",
+    "kpis": {
+      "total_active_agents": 0,        // working + idle
+      "active_departments": 0,         // of the 6 departments; meta roles not counted
+      "tasks_completed_today": 0,
+      "live_free_api_providers": 0     // cannot be derived, so always supply it
+    },
+    "departments": [                   // the 6 departments and the 3 meta roles
+      { "id": "agent-hunter", "name": "Agent Hunter", "focus": "One line on current work",
+        "agents": 0, "working": 0, "tasks_today": 0,
+        "target": 500 }                // target: agent-hunter only
+    ],
+    "agents": [
+      { "name": "", "provider": "", "department": "<id>", "duty": "",
+        "status": "working",           // "working" or "idle"
+        "tasks_today": 0 }
+    ],
+    "activity": [                      // today's finished outputs
+      { "time": "2026-01-31T13:58:00+05:00", "title": "", "department": "<id>",
+        "agent": "", "url": "https://public-link" }   // url: null if not public
+    ]
+  }
+
+  history.json (one record per PKT calendar day; the generator updates today's
+  record and never removes earlier ones)
+  {
+    "days": [
+      { "date": "2026-01-31", "tasks_completed": 0, "active_agents": 0,
+        "live_free_api_providers": 0,
+        "deliverables": [ { "time": "", "title": "", "department": "<id>", "agent": "", "url": null } ] }
+    ]
+  }
+
+  Department ids: legal-publicity, cybersecurity-privacy, websites-management,
+                  apps-ai-software, trend-radar, qa-cross-verification
+  Meta role ids:  agent-hunter, api-auto-healer, task-dispatcher
+-->
+<style>
+:root {
+  --ground: #0e1a2b;
+  --panel: #15243a;
+  --raised: #1d3049;
+  --line: #2a405d;
+  --control-line: #66809f;
+  --ink: #edf2f9;
+  --muted: #a6b8ce;
+  --working: #52c7a5;
+  --idle: #8fa6c2;
+  --series: #4f93e0;
+  --action: #9cc4ff;
+  --caution: #f2c14e;
+  --gap: 16px;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 1rem/1.5 "Avenir Next", Avenir, "Segoe UI Variable Text", "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2, h3, p, dl, dd, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1 { font-size: 1.375rem; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; }
+h2 { font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+h3 { font-size: 1rem; font-weight: 600; line-height: 1.35; }
+a { color: var(--action); text-underline-offset: 3px; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--action); outline-offset: 2px; }
+.muted { color: var(--muted); }
+.small { font-size: .875rem; }
+.sr {
+  position: absolute; width: 1px; height: 1px; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+
+.page {
+  max-width: 1440px; margin: 0 auto;
+  padding: 0 max(16px, env(safe-area-inset-right)) 48px max(16px, env(safe-area-inset-left));
+}
+.top {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 24px; padding: 20px 0 16px;
+}
+.refresh { display: flex; align-items: center; gap: 16px; }
+.auto { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.auto input { width: 18px; height: 18px; margin: 0; accent-color: var(--action); }
+.auto-label { min-width: 9.5em; font-variant-numeric: tabular-nums; }
+.btn {
+  min-height: 44px; padding: 0 18px; border: 1px solid var(--control-line);
+  border-radius: 6px; background: var(--raised); font-weight: 600;
+}
+.btn:hover { border-color: var(--action); }
+.btn[aria-disabled="true"] { opacity: .65; cursor: progress; }
+
+.notice {
+  margin-bottom: 16px; padding: 12px 16px; border-radius: 6px;
+  border: 1px solid var(--caution); font-size: .9375rem;
+}
+.notice strong { color: var(--caution); }
+
+/* KPI bar: one continuous instrument strip, not five cards */
+.kpis {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+}
+.kpi { display: flex; flex-direction: column; background: var(--panel); padding: 14px 16px; }
+.kpi:last-child { grid-column: 1 / -1; }
+.kpi dt { font-size: .875rem; color: var(--muted); line-height: 1.35; }
+.kpi .value { font-size: 2rem; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; }
+.kpi .note { font-size: .8125rem; color: var(--muted); }
+
+.tabs { display: flex; gap: 24px; margin-top: 24px; border-bottom: 1px solid var(--line); }
+.tabs button {
+  min-height: 48px; padding: 0 2px; border: 0; border-bottom: 3px solid transparent;
+  background: none; color: var(--muted); font-weight: 600;
+}
+.tabs button:hover { color: var(--ink); }
+.tabs [aria-selected="true"] { color: var(--ink); border-bottom-color: var(--action); }
+
+section { margin-top: 36px; }
+[role="tabpanel"] > section:first-child { margin-top: 24px; }
+.section-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 4px 16px; margin-bottom: 14px;
+}
+
+/* Departments and meta roles */
+.depts { display: grid; gap: var(--gap); }
+.dept {
+  display: flex; flex-direction: column; gap: 10px; min-width: 0;
+  background: var(--panel); border-radius: 10px; padding: 16px 16px 6px;
+}
+.dept .focus { color: var(--muted); font-size: .9375rem; overflow-wrap: anywhere; }
+.dept .foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0 16px; min-height: 44px; margin-top: auto; font-size: .9375rem;
+}
+.link-btn {
+  min-height: 44px; padding: 0; border: 0; background: none; color: var(--action);
+  text-decoration: underline; text-underline-offset: 3px;
+}
+.meter { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.meter i { display: block; height: 100%; background: var(--working); }
+
+/* Signature: every hiring slot toward the target, one cell each */
+.goal { font-size: 1.5rem; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; }
+.slots { display: grid; grid-template-columns: repeat(25, 1fr); gap: 3px; }
+.slots i { height: 7px; border-radius: 1.5px; background: var(--line); }
+.slots .w, .key .w { background: var(--working); }
+.slots .r, .key .r { background: var(--idle); }
+.key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .8125rem; color: var(--muted); }
+.key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
+.key .o { background: var(--line); }
+
+/* Registry */
+.filters { display: grid; gap: 10px; margin-bottom: 12px; }
+.filters label { display: grid; gap: 4px; font-size: .875rem; color: var(--muted); }
+.filters input, .filters select {
+  width: 100%; min-height: 44px; padding: 0 12px; font-size: 1rem; color: var(--ink);
+  background: var(--panel); border: 1px solid var(--control-line); border-radius: 6px;
+}
+.filters input::placeholder { color: var(--muted); opacity: 1; }
+table, tbody { display: block; width: 100%; }
+table { position: relative; border-collapse: collapse; }
+thead { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+tbody tr {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px;
+  padding: 14px 0; border-top: 1px solid var(--line);
+}
+td, tbody th { display: block; padding: 0; text-align: left; font-weight: 400; overflow-wrap: anywhere; }
+tbody .c-name { grid-area: 1 / 1; font-weight: 600; }
+.c-status { grid-area: 1 / 2; }
+.c-duty { grid-area: 2 / 1 / auto / -1; }
+.c-dept { grid-area: 3 / 1 / auto / -1; font-size: .875rem; color: var(--muted); }
+.c-prov { grid-area: 4 / 1; font-size: .875rem; color: var(--muted); }
+.c-tasks { grid-area: 4 / 2; font-size: .875rem; font-variant-numeric: tabular-nums; }
+.c-tasks::after { content: " done today"; color: var(--muted); }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px; padding: 1px 10px 1px 8px;
+  border: 1px solid var(--line); border-radius: 99px; font-size: .8125rem; white-space: nowrap;
+}
+.pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--idle); }
+.pill.working { border-color: var(--working); }
+.pill.working::before { background: var(--working); border-color: var(--working); }
+.pill.other::before { border-color: var(--caution); border-radius: 1px; }
+.empty { padding: 24px 0; border-top: 1px solid var(--line); color: var(--muted); }
+.more { margin-top: 8px; }
+
+/* Deliverables, shared by the feed and each history day */
+.feed li { padding: 14px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.feed .meta { display: flex; flex-wrap: wrap; gap: 0 14px; font-size: .875rem; color: var(--muted); }
+.feed time { color: var(--ink); font-variant-numeric: tabular-nums; }
+.feed a { display: inline-block; padding: 8px 0; font-size: .9375rem; }
+
+/* History */
+.range { display: flex; align-items: center; gap: 10px; font-size: .875rem; color: var(--muted); }
+.range select {
+  min-height: 44px; padding: 0 12px; font-size: 1rem; color: var(--ink);
+  background: var(--panel); border: 1px solid var(--control-line); border-radius: 6px;
+}
+.chart { background: var(--panel); border-radius: 10px; padding: 16px; margin: 16px 0 24px; }
+.readout { min-height: 1.5em; font-size: .875rem; color: var(--muted); }
+.plot { position: relative; height: 170px; margin: 12px 0 6px 44px; border-bottom: 1px solid var(--control-line); }
+.tick { position: absolute; left: 0; right: 0; border-top: 1px solid var(--line); }
+.tick span {
+  position: absolute; right: 100%; top: -.7em; margin-right: 8px; font-size: .75rem;
+  line-height: 1.4; color: var(--muted); font-variant-numeric: tabular-nums;
+}
+.cols { position: absolute; inset: 0; display: flex; }
+.cols > div { flex: 1 1 0; min-width: 0; display: flex; align-items: flex-end; justify-content: center; padding: 0 1px; }
+.cols i { display: block; width: 100%; max-width: 24px; border-radius: 4px 4px 0 0; background: var(--series); }
+.cols.dense i { border-radius: 1px 1px 0 0; }
+.cols > .on { background: var(--raised); }
+.ends { display: flex; justify-content: space-between; margin-left: 44px; font-size: .75rem; color: var(--muted); }
+.day { border-top: 1px solid var(--line); }
+.day summary, .day .bare {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 20px; padding: 12px 0; min-height: 48px;
+}
+.day summary { cursor: pointer; }
+.day summary::-webkit-details-marker { display: none; }
+.day .date { flex: 1 1 11em; font-weight: 600; }
+.day .n { font-size: .875rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.day .toggle { font-size: .875rem; color: var(--action); text-decoration: underline; text-underline-offset: 3px; }
+.day .toggle::before { content: "Show "; }
+.day details[open] .toggle::before { content: "Hide "; }
+.day .feed { padding-left: 16px; }
+
+@media (min-width: 640px) {
+  .page { padding-left: 24px; padding-right: 24px; }
+  .depts { grid-template-columns: 1fr 1fr; }
+  .dept.hunter { grid-column: 1 / -1; }
+  .hunter .slots { grid-template-columns: repeat(50, 1fr); }
+  .filters { grid-template-columns: 2fr 1.5fr 1fr; }
+}
+@media (min-width: 820px) {
+  .kpis { grid-template-columns: repeat(5, 1fr); }
+  .kpi:last-child { grid-column: auto; }
+  table { display: table; }
+  thead { display: table-header-group; position: static; clip-path: none; }
+  tbody { display: table-row-group; }
+  tbody tr { display: table-row; }
+  tbody tr:hover { background: var(--panel); }
+  td, thead th, tbody th {
+    display: table-cell; padding: 11px 14px 11px 0; vertical-align: top; text-align: left;
+    border-top: 1px solid var(--line); font-size: .9375rem;
+  }
+  thead th { border-top: 0; color: var(--muted); font-size: .875rem; font-weight: 400; vertical-align: bottom; }
+  .c-name { min-width: 9em; }
+  .c-duty { min-width: 13em; }
+  td.c-tasks, thead th:last-child { text-align: right; padding-right: 6px; }
+  .c-tasks::after { content: none; }
+}
+@media (min-width: 1080px) {
+  .depts { grid-template-columns: repeat(3, 1fr); }
+  .depts.meta-roles { grid-template-columns: 2fr 1fr 1fr; }
+  .dept.hunter { grid-column: auto; }
+}
+@media (min-width: 1280px) {
+  .lower { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: start; }
+}
+@media (forced-colors: active) {
+  .meter i, .slots .w, .key .w, .cols i { background: Highlight; forced-color-adjust: none; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <h1>AI Company Command Center</h1>
+    <div class="refresh">
+      <label class="auto small">
+        <input type="checkbox" id="auto" checked>
+        <span class="auto-label" id="autoLabel">Auto-refresh on</span>
+      </label>
+      <button class="btn" id="refresh" type="button">Refresh</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice" id="notice" role="status" hidden></div>
+    <p class="sr" id="announce" role="status"></p>
+
+    <dl class="kpis" id="kpis" aria-label="Key figures"></dl>
+
+    <div class="tabs" role="tablist" aria-label="Dashboard views">
+      <button type="button" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true">Today</button>
+      <button type="button" role="tab" id="tab-history" aria-controls="panel-history" aria-selected="false" tabindex="-1">History</button>
+    </div>
+
+    <div role="tabpanel" id="panel-today" aria-labelledby="tab-today">
+      <section aria-labelledby="deptTitle">
+        <div class="section-head"><h2 id="deptTitle">Departments</h2></div>
+        <div class="depts" id="depts"></div>
+      </section>
+
+      <section aria-labelledby="metaTitle">
+        <div class="section-head">
+          <h2 id="metaTitle">Meta roles</h2>
+          <p class="small muted">Keep every department staffed, online and assigned</p>
+        </div>
+        <div class="depts meta-roles" id="metaRoles"></div>
+      </section>
+
+      <div class="lower">
+        <section aria-labelledby="regTitle">
+          <div class="section-head">
+            <h2 id="regTitle" tabindex="-1">Agent registry</h2>
+            <p class="small muted" id="count" role="status"></p>
+          </div>
+          <div class="filters" role="search" aria-label="Filter agents">
+            <label>Search
+              <input id="q" type="search" placeholder="Name, provider or duty" autocomplete="off">
+            </label>
+            <label>Department <select id="fDept"></select></label>
+            <label>Status
+              <select id="fStatus">
+                <option value="">Any status</option>
+                <option value="working">Working</option>
+                <option value="idle">Idle</option>
+              </select>
+            </label>
+          </div>
+          <table role="table" aria-labelledby="regTitle">
+            <thead role="rowgroup"><tr role="row">
+              <th role="columnheader" scope="col">Agent</th>
+              <th role="columnheader" scope="col">Provider / platform</th>
+              <th role="columnheader" scope="col">Department</th>
+              <th role="columnheader" scope="col">Current duty</th>
+              <th role="columnheader" scope="col">Status</th>
+              <th role="columnheader" scope="col">Tasks done today</th>
+            </tr></thead>
+            <tbody role="rowgroup" id="rows"></tbody>
+          </table>
+          <div class="empty" id="empty" hidden></div>
+          <button class="btn more" id="more" type="button" hidden></button>
+        </section>
+
+        <section aria-labelledby="feedTitle">
+          <div class="section-head">
+            <h2 id="feedTitle">Today's deliverables</h2>
+            <p class="small muted">Times in PKT</p>
+          </div>
+          <ul class="feed" id="feed"></ul>
+        </section>
+      </div>
+    </div>
+
+    <div role="tabpanel" id="panel-history" aria-labelledby="tab-history" hidden>
+      <section aria-labelledby="histTitle">
+        <div class="section-head">
+          <h2 id="histTitle">Daily history</h2>
+          <label class="range">Period
+            <select id="fRange">
+              <option value="7">Last 7 days</option>
+              <option value="30" selected>Last 30 days</option>
+              <option value="90">Last 90 days</option>
+              <option value="0">All time</option>
+            </select>
+          </label>
+        </div>
+        <p class="muted" id="histSummary" role="status"></p>
+        <div class="chart" id="chart" hidden>
+          <h3 id="chartTitle"></h3>
+          <p class="readout" id="readout"></p>
+          <div class="plot" id="plot" aria-hidden="true"></div>
+          <div class="ends" id="ends" aria-hidden="true"></div>
+        </div>
+        <div id="days"></div>
+      </section>
+    </div>
+  </main>
+  <noscript><p class="notice">This dashboard needs JavaScript to load its data.</p></noscript>
+</div>
+
+<script>
+(() => {
+  "use strict";
+
+  const STATUS_URL = "./status.json";
+  const HISTORY_URL = "./history.json";
+  const PERIOD = 60;          // seconds between automatic fetches
+  const TIMEOUT = 15000;      // ms before a fetch is abandoned
+  const STALE_AFTER = 15;     // minutes before the data is flagged as old
+  const PAGE = 25;            // registry rows shown at a time
+  const CHART_DAYS = 90;      // most days the chart can show legibly
+  const HIRING_TARGET = 500;
+  const DAY = 86400000;
+
+  const DEPARTMENTS = [
+    { id: "legal-publicity", name: "Legal Publicity", aliases: ["publicity"], focus: "Publishes public legal information and explainers." },
+    { id: "cybersecurity-privacy", name: "Cybersecurity & Privacy", aliases: ["cybersecurity"], focus: "Checks for leaks and unsafe settings." },
+    { id: "websites-management", name: "Websites Management", aliases: ["websites", "website-management"], focus: "Keeps public sites current and online." },
+    { id: "apps-ai-software", name: "Apps & AI Software", aliases: ["apps", "apps-software"], focus: "Builds and ships apps, tools and notebooks." },
+    { id: "trend-radar", name: "Public-Interest Trend Radar", focus: "Spots topics the public needs explained." },
+    { id: "qa-cross-verification", name: "QA Cross-Verification", aliases: ["qa", "quality-assurance"], focus: "Has a second agent check work before it ships." },
+    { id: "agent-hunter", name: "Agent Hunter", meta: true, focus: "Finds and tests new free agents to add to the roster." },
+    { id: "api-auto-healer", name: "API Auto-Healer", aliases: ["api-healer"], meta: true, focus: "Detects failing providers and reroutes work." },
+    { id: "task-dispatcher", name: "Task Dispatcher", meta: true, focus: "Assigns each task to the best available agent." }
+  ];
+
+  /* Fictional data, shown only when status.json has never loaded. */
+  const output = ([title, department, agent, url]) => ({ title, department, agent, url });
+  const SAMPLE_OUTPUTS = [
+    ["Document summarizer, first release", "apps-ai-software", "App Builder", "https://github.com/"],
+    ["Model evaluation notebook", "apps-ai-software", "Notebook Runner", "https://www.kaggle.com/"],
+    ["Tenant rights explainer", "legal-publicity", "Brief Writer", "https://www.blogger.com/"],
+    ["Link checker skill", "websites-management", "Site Keeper", "https://www.agensi.io/"],
+    ["Repository secret scan, no leaks found", "cybersecurity-privacy", "Leak Sentinel", null]
+  ].map(output);
+  const SAMPLE = {
+    kpis: { live_free_api_providers: 6 },
+    agents: [
+      ["Brief Writer", "Gemini", "legal-publicity", "Drafting a plain-language rights explainer", "working", 6],
+      ["Citation Checker", "Groq", "legal-publicity", "Verifying sources in today's drafts", "working", 11],
+      ["Leak Sentinel", "Cerebras", "cybersecurity-privacy", "Scanning public repositories for secrets", "working", 14],
+      ["Privacy Auditor", "Mistral", "cybersecurity-privacy", "Waiting for the next audit", "idle", 4],
+      ["Site Keeper", "Cloudflare Workers AI", "websites-management", "Checking pages for broken links", "working", 12],
+      ["Page Editor", "Gemini", "websites-management", "Waiting for approved copy", "idle", 3],
+      ["App Builder", "Claude Code", "apps-ai-software", "Building a document summarizer", "working", 5],
+      ["Notebook Runner", "Kaggle", "apps-ai-software", "Running a model evaluation notebook", "working", 2],
+      ["Test Engineer", "OpenAI Codex CLI", "apps-ai-software", "Waiting for the next build", "idle", 7],
+      ["Trend Watcher", "Groq", "trend-radar", "Ranking public-interest topics", "working", 8],
+      ["Signal Filter", "Mistral", "trend-radar", "Waiting for new signals", "idle", 6],
+      ["Second Reader", "Gemini", "qa-cross-verification", "Comparing two drafts of one explainer", "working", 10],
+      ["Fact Referee", "Cerebras", "qa-cross-verification", "Waiting for the next draft", "idle", 9],
+      ["Scout One", "OpenRouter", "agent-hunter", "Testing newly listed free models", "working", 9],
+      ["Scout Two", "Hugging Face", "agent-hunter", "Waiting for the next search window", "idle", 5],
+      ["Provider Medic", "Cerebras", "api-auto-healer", "Checking provider response times", "working", 21],
+      ["Dispatcher", "Groq", "task-dispatcher", "Assigning the afternoon queue", "working", 34]
+    ].map(([name, provider, department, duty, status, tasks_today]) =>
+      ({ name, provider, department, duty, status, tasks_today })),
+    activity: SAMPLE_OUTPUTS
+  };
+  const sampleHistory = () => ({
+    days: [166, 148, 121, 97, 139, 152, 144, 118, 126, 88, 73, 109, 115, 94].map((tasks_completed, i) => ({
+      date: isoDay(Date.now() - i * DAY), tasks_completed, active_agents: 17 - Math.floor(i / 3),
+      deliverables: SAMPLE_OUTPUTS.slice(0, (i * 2) % 4 + 1)
+    }))
+  });
+
+  /* ---------- helpers ---------- */
+  const $ = id => document.getElementById(id);
+  const list = v => Array.isArray(v) ? v.filter(x => x && typeof x === "object") : [];
+  const slug = v => String(v ?? "").toLowerCase().replace(/&|\band\b/g, " ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const count = v => {
+    if ((typeof v !== "number" && typeof v !== "string") || v === "") return null;
+    const n = Number(v);
+    return Number.isFinite(n) && n >= 0 ? Math.round(n) : null;
+  };
+  const fmt = n => n === null ? "–" : n.toLocaleString("en-US");
+  const plural = (n, word) => `${fmt(n)} ${word}${n === 1 ? "" : "s"}`;
+
+  // Last-resort mask for anything resembling an email or credential. The JSON
+  // itself is public, so the generator must keep such values out in the first place.
+  const SECRET = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+|\b(?:(?:sk|pk|rk|gsk|hf|gh[opsu]|github_pat|xox[abpr])[-_]|AKIA|AIza)[A-Za-z0-9_-]{14,}/g;
+  const text = v => (typeof v === "string" || typeof v === "number")
+    ? String(v).replace(SECRET, "[removed]").trim() : "";
+
+  function el(tag, props, ...kids) {
+    const node = document.createElement(tag);
+    for (const [k, v] of Object.entries(props || {})) {
+      if (v === null || v === undefined) continue;
+      if (k === "class") node.className = v;
+      else if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
+      else node.setAttribute(k, v);
+    }
+    node.append(...kids.filter(k => k !== null && k !== undefined));
+    return node;
+  }
+
+  function parseDate(v) {
+    if (typeof v !== "string" || !v) return null;
+    let s = v.trim().replace(/^(\d{4}-\d\d-\d\d) (?=\d)/, "$1T");
+    if (/T\d\d:\d\d(:\d\d(\.\d+)?)?$/.test(s)) s += "+05:00";
+    const d = new Date(s);
+    return Number.isNaN(d.getTime()) ? null : d;
+  }
+  const inPKT = o => new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Karachi", ...o });
+  const timeFmt = inPKT({ hour: "numeric", minute: "2-digit", hour12: true });
+  const dayFmt = inPKT({ day: "numeric", month: "short", year: "numeric" });
+  const longDay = inPKT({ weekday: "short", day: "numeric", month: "short", year: "numeric" });
+  // PKT is UTC+5 all year, so calendar days can be computed by a fixed shift.
+  const isoDay = ms => new Date(ms + 5 * 3600000).toISOString().slice(0, 10);
+  const dayStart = iso => new Date(`${iso}T00:00:00+05:00`);
+
+  function publicLink(v) {
+    if (typeof v !== "string") return null;
+    let u;
+    try { u = new URL(v); } catch { return null; }
+    if (u.protocol !== "https:" || u.username || u.password || text(v) !== v.trim()) return null;
+    const host = u.hostname.replace(/^www\./, "");
+    const on = d => host === d || host.endsWith("." + d);
+    const name = on("github.com") || on("github.io") ? "GitHub"
+      : on("kaggle.com") ? "Kaggle"
+      : on("agensi.io") ? "Agensi"
+      : on("blogger.com") || on("blogspot.com") ? "Blogger"
+      : host;
+    return { href: u.href, name };
+  }
+
+  /* ---------- normalise ---------- */
+  const known = new Map();
+  DEPARTMENTS.forEach(d => [d.id, slug(d.name), ...(d.aliases || [])].forEach(k => known.set(k, d)));
+
+  function normaliseOutputs(items) {
+    return list(items).map(x => ({
+      title: text(x.title) || "Untitled output",
+      when: parseDate(x.time),
+      dept: known.get(slug(x.department))?.name || text(x.department),
+      agent: text(x.agent),
+      link: publicLink(x.url)
+    })).sort((a, b) => (b.when || 0) - (a.when || 0));
+  }
+
+  function normalise(raw, isSample) {
+    const depts = DEPARTMENTS.map(d => ({ ...d, info: {} }));
+    const lookup = new Map();
+    known.forEach((d, key) => lookup.set(key, depts.find(x => x.id === d.id)));
+    const deptFor = (value, label) => {
+      const key = slug(value) || slug(label);
+      if (!key) return null;
+      const found = lookup.get(key) || lookup.get(slug(label));
+      if (found) return found;
+      const added = { id: key, name: text(label || value), focus: "", info: {} };
+      depts.push(added);
+      lookup.set(key, added);
+      if (slug(label)) lookup.set(slug(label), added);
+      return added;
+    };
+
+    list(raw.departments).forEach(d => {
+      const dept = deptFor(d.id, d.name);
+      if (dept) dept.info = d;
+    });
+
+    const agents = list(raw.agents).map(a => {
+      const s = slug(a.status);
+      const status = /^(working|active|busy|running)$/.test(s) ? "working"
+        : /^(idle|ready|standby|available|waiting)$/.test(s) ? "idle" : "other";
+      const dept = deptFor(a.department);
+      return {
+        name: text(a.name) || "Unnamed agent",
+        provider: text(a.provider) || "–",
+        dept: dept ? dept.id : "",
+        deptName: dept ? dept.name : "Unassigned",
+        duty: text(a.duty) || "–",
+        status,
+        label: status === "working" ? "Working" : status === "idle" ? "Idle" : text(a.status) || "Unknown",
+        tasks: count(a.tasks_today)
+      };
+    });
+
+    const sum = arr => arr.some(a => a.tasks !== null) ? arr.reduce((t, a) => t + (a.tasks || 0), 0) : null;
+    const listed = agents.length > 0;
+    depts.forEach(d => {
+      const mine = agents.filter(a => a.dept === d.id);
+      d.total = count(d.info.agents) ?? (listed ? mine.filter(a => a.status !== "other").length : null);
+      d.working = count(d.info.working) ?? (listed ? mine.filter(a => a.status === "working").length : null);
+      d.tasks = count(d.info.tasks_today) ?? sum(mine);
+      d.focus = text(d.info.focus) || d.focus;
+      d.listed = mine.length;
+    });
+
+    const k = raw.kpis && typeof raw.kpis === "object" ? raw.kpis : {};
+    const core = depts.filter(d => !d.meta);
+    const staffed = core.filter(d => d.total > 0).length;
+    return {
+      isSample,
+      generated: parseDate(raw.generated_at),
+      depts, agents,
+      core: core.length,
+      total: count(k.total_active_agents) ?? (listed ? agents.filter(a => a.status !== "other").length : null),
+      working: listed ? agents.filter(a => a.status === "working").length : null,
+      active: count(k.active_departments) ?? (staffed || listed ? staffed : null),
+      tasks: count(k.tasks_completed_today) ?? sum(agents),
+      providers: count(k.live_free_api_providers),
+      activity: normaliseOutputs(raw.activity)
+    };
+  }
+
+  function normaliseHistory(raw, isSample) {
+    const byDate = new Map();
+    list(raw.days).forEach(d => {
+      const date = typeof d.date === "string" ? d.date.slice(0, 10) : "";
+      if (!/^\d{4}-\d\d-\d\d$/.test(date) || Number.isNaN(dayStart(date).getTime())) return;
+      byDate.set(date, {
+        date,
+        tasks: count(d.tasks_completed),
+        agents: count(d.active_agents),
+        providers: count(d.live_free_api_providers),
+        outputs: normaliseOutputs(d.deliverables)
+      });
+    });
+    return { isSample, days: [...byDate.values()].sort((a, b) => a.date < b.date ? 1 : -1) };
+  }
+
+  /* ---------- render: today ---------- */
+  let data = null, shown = PAGE;
+
+  function renderKpis() {
+    const g = data.generated;
+    const mins = g ? Math.max(0, Math.floor((Date.now() - g) / 60000)) : null;
+    const age = mins === null ? "" : mins < 1 ? "just now" : mins < 60 ? `${mins} min ago`
+      : mins < 1440 ? `${Math.floor(mins / 60)} hr ago` : plural(Math.floor(mins / 1440), "day") + " ago";
+    const items = [
+      ["Total active agents", fmt(data.total), data.working === null ? "" : `${fmt(data.working)} working now`],
+      ["Active departments", fmt(data.active), `of ${data.core}, plus 3 meta roles`],
+      ["Tasks completed today", fmt(data.tasks), ""],
+      ["Live free API providers", fmt(data.providers), ""],
+      ["Last updated (PKT)",
+        g ? timeFmt.format(g) : data.isSample ? "Sample" : "–",
+        g ? `${dayFmt.format(g)}, ${age}` : data.isSample ? "No live data yet" : "Time not supplied"]
+    ];
+    $("kpis").replaceChildren(...items.map(([label, value, note]) =>
+      el("div", { class: "kpi" }, el("dt", {}, label), el("dd", { class: "value" }, value),
+        note ? el("dd", { class: "note" }, note) : null)));
+  }
+
+  function hiringBoard(d) {
+    const target = Math.min(count(d.info.target) || HIRING_TARGET, 2000);
+    const filled = Math.min(data.total || 0, target);
+    const busy = Math.min(data.working || 0, filled);
+    const cells = Array.from({ length: target }, (_, i) =>
+      el("i", { class: i < busy ? "w" : i < filled ? "r" : null }));
+    const key = (c, label) => el("span", {}, el("i", { class: c }), label);
+    return [
+      el("p", { class: "goal" }, `${fmt(data.total)} of ${fmt(target)}+ agents recruited`),
+      el("div", { class: "slots", "aria-hidden": "true" }, ...cells),
+      el("div", { class: "key", "aria-hidden": "true" },
+        key("w", "Working"), key("r", "Idle"), key("o", "Open slot"))
+    ];
+  }
+
+  function deptCard(d) {
+    const hunter = d.id === "agent-hunter";
+    const pct = d.total ? Math.min(100, (d.working || 0) / d.total * 100) : 0;
+    const staffing = d.total === null ? "Staffing not reported"
+      : d.total === 0 ? "No agents assigned"
+      : `${fmt(d.working)} of ${plural(d.total, "agent")} working`;
+    return el("article", { class: hunter ? "dept hunter" : "dept" },
+      el("h3", {}, d.name),
+      d.focus ? el("p", { class: "focus" }, d.focus) : null,
+      ...(hunter ? hiringBoard(d) : []),
+      el("p", { class: "small" }, hunter && d.total ? `Agent Hunter team: ${staffing}` : staffing),
+      hunter ? null : el("div", { class: "meter", "aria-hidden": "true" }, el("i", { style: `width:${pct}%` })),
+      el("div", { class: "foot" },
+        el("span", {}, d.tasks === null ? "Tasks not reported" : `${plural(d.tasks, "task")} done today`),
+        d.listed ? el("button", {
+          class: "link-btn", type: "button", "data-key": d.id,
+          "aria-label": `Show agents in ${d.name}`, onclick: () => showDept(d.id)
+        }, "Show agents") : null));
+  }
+
+  function renderDepts() {
+    $("depts").replaceChildren(...data.depts.filter(d => !d.meta).map(deptCard));
+    $("metaRoles").replaceChildren(...data.depts.filter(d => d.meta).map(deptCard));
+  }
+
+  function showDept(id) {
+    $("q").value = "";
+    $("fStatus").value = "";
+    $("fDept").value = id;
+    shown = PAGE;
+    renderRows();
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    $("regTitle").focus({ preventScroll: true });
+    $("regTitle").scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+  }
+
+  function renderDeptOptions() {
+    const select = $("fDept"), current = select.value;
+    select.replaceChildren(el("option", { value: "" }, "All departments"),
+      ...data.depts.map(d => el("option", { value: d.id }, d.name)));
+    select.value = data.depts.some(d => d.id === current) ? current : "";
+  }
+
+  function renderRows() {
+    const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+    const dept = $("fDept").value, status = $("fStatus").value;
+    const hits = data.agents.filter(a => {
+      if (dept && a.dept !== dept) return false;
+      if (status && a.status !== status) return false;
+      const hay = `${a.name} ${a.provider} ${a.deptName} ${a.duty}`.toLowerCase();
+      return words.every(w => hay.includes(w));
+    });
+    const cell = (cls, ...kids) => el("td", { class: cls, role: "cell" }, ...kids);
+    $("rows").replaceChildren(...hits.slice(0, shown).map(a => el("tr", { role: "row" },
+      el("th", { class: "c-name", role: "rowheader", scope: "row" }, a.name),
+      cell("c-prov", a.provider),
+      cell("c-dept", a.deptName),
+      cell("c-duty", a.duty),
+      cell("c-status", el("span", { class: `pill ${a.status}` }, a.label)),
+      cell("c-tasks", fmt(a.tasks)))));
+
+    const all = data.agents.length;
+    $("count").textContent = hits.length === all ? plural(all, "agent") : `${fmt(hits.length)} of ${plural(all, "agent")}`;
+    const empty = $("empty");
+    empty.hidden = hits.length > 0;
+    empty.replaceChildren(all ? "No agents match these filters. " : "No agents are listed in status.json yet.",
+      all ? el("button", { class: "link-btn", type: "button", onclick: clearFilters }, "Clear filters") : "");
+    const left = hits.length - shown;
+    $("more").hidden = left <= 0;
+    $("more").textContent = `Show ${Math.min(PAGE, Math.max(left, 0))} more`;
+  }
+
+  function clearFilters() {
+    $("q").value = $("fDept").value = $("fStatus").value = "";
+    shown = PAGE;
+    renderRows();
+    $("q").focus();
+  }
+
+  // `day` is the ISO date the reader already knows from context; other dates are spelled out.
+  function outputItem(x, day) {
+    return el("li", {},
+      el("h3", {}, x.title),
+      el("div", { class: "meta" },
+        x.when ? el("time", { datetime: x.when.toISOString() },
+          (isoDay(x.when.getTime()) === day ? "" : dayFmt.format(x.when) + ", ") + timeFmt.format(x.when)) : null,
+        x.agent ? el("span", {}, x.agent) : null,
+        x.dept ? el("span", {}, x.dept) : null),
+      x.link ? el("a", { href: x.link.href, target: "_blank", rel: "noopener noreferrer" },
+        `Open on ${x.link.name}`, el("span", { class: "sr" }, `: ${x.title} (new tab)`)) : null);
+  }
+
+  function renderFeed() {
+    const today = isoDay(Date.now());
+    $("feed").replaceChildren(...(data.activity.length
+      ? data.activity.map(x => outputItem(x, today))
+      : [el("li", { class: "muted" }, "Nothing delivered yet today. Finished work appears here.")]));
+  }
+
+  function keepFocus(draw) {
+    const key = document.activeElement?.dataset?.key;
+    draw();
+    if (key) document.querySelector(`[data-key="${CSS.escape(key)}"]`)?.focus({ preventScroll: true });
+  }
+
+  function render() {
+    keepFocus(() => { renderKpis(); renderDepts(); renderDeptOptions(); renderRows(); renderFeed(); });
+  }
+
+  /* ---------- render: history ---------- */
+  let history = null, historyFailure = "";
+  const openDays = new Set();
+
+  function niceMax(n) {
+    if (n <= 4) return 4;
+    const p = 10 ** Math.floor(Math.log10(n));
+    return [1, 2, 4, 5, 10].map(m => m * p).find(v => v >= n);
+  }
+
+  function renderChart(days, range) {
+    const box = $("chart");
+    const plotted = days.filter(d => d.tasks !== null);
+    box.hidden = !plotted.length;
+    if (!plotted.length) return;
+
+    const end = isoDay(Date.now());
+    const span = range || Math.min(CHART_DAYS,
+      Math.max(7, Math.round((dayStart(end) - dayStart(plotted[plotted.length - 1].date)) / DAY) + 1));
+    const byDate = new Map(plotted.map(d => [d.date, d]));
+    const slots = Array.from({ length: span }, (_, i) => isoDay(dayStart(end).getTime() - (span - 1 - i) * DAY));
+    const max = niceMax(Math.max(0, ...slots.map(s => byDate.get(s)?.tasks || 0)));
+    const clipped = !range && plotted[plotted.length - 1].date < slots[0];
+
+    $("chartTitle").textContent = "Tasks completed per day" + (clipped ? `, latest ${CHART_DAYS} days` : "");
+    const readout = $("readout");
+    const rest = "Point at or tap a bar for its figure. Every day is also listed below.";
+    readout.textContent = rest;
+
+    const cols = el("div", { class: span > 45 ? "cols dense" : "cols" }, ...slots.map(s => {
+      const d = byDate.get(s);
+      return el("div", { "data-day": s },
+        d && d.tasks ? el("i", { style: `height:${Math.max(1.5, d.tasks / max * 100)}%` }) : null);
+    }));
+    let on = null;
+    const pick = target => {
+      const col = target?.closest?.("[data-day]") || null;
+      if (col === on) return;
+      on?.classList.remove("on");
+      on = col;
+      if (!col) { readout.textContent = rest; return; }
+      col.classList.add("on");
+      const d = byDate.get(col.dataset.day);
+      readout.textContent = `${longDay.format(dayStart(col.dataset.day))}: ${d ? plural(d.tasks, "task") + " completed" : "no record"}`;
+    };
+    cols.addEventListener("pointermove", e => pick(e.target));
+    cols.addEventListener("pointerdown", e => pick(e.target));
+    cols.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") pick(null); });
+
+    const tick = (at, label) => el("div", { class: "tick", style: `bottom:${at}%` }, el("span", {}, label));
+    $("plot").replaceChildren(tick(100, fmt(max)), tick(50, fmt(max / 2)), cols);
+    $("ends").replaceChildren(
+      el("span", {}, dayFmt.format(dayStart(slots[0]))), el("span", {}, "Today"));
+  }
+
+  function dayRow(d) {
+    const facts = () => [
+      el("span", { class: "date" }, longDay.format(dayStart(d.date))),
+      el("span", { class: "n" }, d.tasks === null ? "Tasks not recorded" : plural(d.tasks, "task")),
+      d.agents === null ? null : el("span", { class: "n" }, plural(d.agents, "active agent")),
+      d.providers === null ? null : el("span", { class: "n" }, plural(d.providers, "free provider"))
+    ];
+    if (!d.outputs.length) return el("div", { class: "day" }, el("div", { class: "bare" }, ...facts(),
+      el("span", { class: "n" }, "No deliverables")));
+
+    const items = el("ul", { class: "feed" });
+    const fill = () => { if (!items.childElementCount) items.append(...d.outputs.map(x => outputItem(x, d.date))); };
+    const box = el("details", {},
+      el("summary", { "data-key": `day-${d.date}` }, ...facts(),
+        el("span", { class: "toggle" }, plural(d.outputs.length, "deliverable"))), items);
+    if (openDays.has(d.date)) { fill(); box.open = true; }
+    box.addEventListener("toggle", () => {
+      if (box.open) { openDays.add(d.date); fill(); } else openDays.delete(d.date);
+    });
+    return el("div", { class: "day" }, box);
+  }
+
+  function renderHistory() {
+    const summary = $("histSummary");
+    if (!history || !history.days.length) {
+      $("chart").hidden = true;
+      $("days").replaceChildren();
+      summary.textContent = historyFailure
+        || "No days recorded yet. Each day appears here once the generator saves it to history.json.";
+      return;
+    }
+    const range = Number($("fRange").value);
+    const from = range ? isoDay(Date.now() - (range - 1) * DAY) : "";
+    const days = history.days.filter(d => d.date >= from);
+    const tasks = days.reduce((t, d) => t + (d.tasks || 0), 0);
+    const outputs = days.reduce((t, d) => t + d.outputs.length, 0);
+    const lead = history.isSample ? "Sample history. " : historyFailure ? `Showing the last loaded history. ${historyFailure} ` : "";
+    summary.textContent = lead + (days.length
+      ? `${plural(tasks, "task")} completed and ${plural(outputs, "deliverable")} across ${plural(days.length, "recorded day")}.`
+      : "No days were recorded in this period. Choose a longer one.");
+    renderChart(days, range);
+    $("days").replaceChildren(...days.map(dayRow));
+  }
+
+  /* ---------- loading ---------- */
+  let statusText = null, historyText = null, historyDay = "", failure = "", busy = false, nextAt = 0;
+
+  function renderNotice() {
+    let title = "", body = "";
+    if (data.isSample) {
+      title = "Sample data.";
+      body = `These agents, figures and outputs are made up. ${failure}`
+        + (history && !history.isSample ? " The History tab shows real data." : "");
+    } else if (failure) {
+      title = "Showing the last loaded data.";
+      body = failure;
+    } else if (data.generated && Date.now() - data.generated > STALE_AFTER * 60000) {
+      title = "This data is old.";
+      body = "The page is loading status.json, but the file has not been regenerated recently.";
+    }
+    const n = $("notice"), message = `${title} ${body}`.trim();
+    n.hidden = !title;
+    if (title && n.textContent !== message) n.replaceChildren(el("strong", {}, title), " " + body);
+  }
+
+  async function fetchText(url) {
+    const file = url.slice(2);
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), TIMEOUT);
+    try {
+      const res = await fetch(url, { cache: "no-store", credentials: "same-origin", signal: abort.signal });
+      if (!res.ok) {
+        const err = new Error(res.status === 404 ? `${file} was not found.` : `The server returned error ${res.status} for ${file}.`);
+        err.missing = res.status === 404;
+        throw err;
+      }
+      return await res.text();
+    } catch (e) {
+      if (e.name === "AbortError") throw new Error(`${file} took too long to load.`);
+      if (e instanceof TypeError) throw new Error(location.protocol === "file:"
+        ? `Browsers block ${file} when the page is opened as a file. Open it through a web server.`
+        : `${file} could not be reached.`);
+      throw e;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function parseObject(body, file) {
+    let raw;
+    try { raw = JSON.parse(body); } catch { throw new Error(`${file} is not valid JSON.`); }
+    if (!raw || typeof raw !== "object" || Array.isArray(raw)) throw new Error(`${file} must contain a JSON object.`);
+    return raw;
+  }
+
+  async function loadStatus() {
+    try {
+      const body = await fetchText(STATUS_URL);
+      if (body !== statusText) {
+        data = normalise(parseObject(body, "status.json"), false);
+        statusText = body;
+        render();
+      }
+      failure = "";
+    } catch (e) {
+      failure = e.message;
+      if (!data) { data = normalise(SAMPLE, true); render(); }
+    }
+  }
+
+  async function loadHistory() {
+    const before = historyFailure;
+    let changed = false;
+    try {
+      const body = await fetchText(HISTORY_URL);
+      if (body !== historyText) {
+        history = normaliseHistory(parseObject(body, "history.json"), false);
+        historyText = body;
+        changed = true;
+      }
+      historyFailure = "";
+    } catch (e) {
+      // A missing file before any history has loaded just means nothing is recorded yet.
+      historyFailure = e.missing && historyText === null ? "" : e.message;
+    }
+    return changed || before !== historyFailure;
+  }
+
+  async function load(manual) {
+    if (busy) return;
+    busy = true;
+    const btn = $("refresh");
+    btn.setAttribute("aria-disabled", "true");
+    btn.textContent = "Refreshing";
+    try {
+      const [, historyChanged] = await Promise.all([loadStatus(), loadHistory()]);
+      // Sample history accompanies sample status only; it never sits beside live data.
+      let swap = false;
+      if (data.isSample && !history) { history = normaliseHistory(sampleHistory(), true); swap = true; }
+      else if (!data.isSample && history?.isSample) { history = null; swap = true; }
+      const today = isoDay(Date.now());
+      if (historyChanged || swap || historyDay !== today) { historyDay = today; keepFocus(renderHistory); }
+      renderKpis();
+      renderNotice();
+      if (manual) $("announce").textContent = failure ? `Refresh failed. ${failure}` : `Refreshed at ${timeFmt.format(new Date())}.`;
+    } finally {
+      busy = false;
+      nextAt = Date.now() + PERIOD * 1000;
+      btn.removeAttribute("aria-disabled");
+      btn.textContent = "Refresh";
+      tick();
+    }
+  }
+
+  function tick() {
+    const on = $("auto").checked;
+    const left = Math.max(0, Math.ceil((nextAt - Date.now()) / 1000));
+    $("autoLabel").textContent = !on ? "Auto-refresh off" : busy || !left ? "Auto-refresh on" : `Auto-refresh in ${left}s`;
+    if (on && !busy && left === 0 && !document.hidden) load(false);
+  }
+
+  /* ---------- tabs ---------- */
+  const TABS = ["today", "history"];
+  function selectTab(name, focus) {
+    for (const t of TABS) {
+      const tab = $(`tab-${t}`), on = t === name;
+      tab.setAttribute("aria-selected", on);
+      tab.tabIndex = on ? 0 : -1;
+      $(`panel-${t}`).hidden = !on;
+      if (on && focus) tab.focus();
+    }
+  }
+  const tabFromHash = () => location.hash === "#history" ? "history" : "today";
+  const openTab = (name, focus) => {
+    selectTab(name, focus);
+    try { window.history.replaceState(null, "", `#${name}`); } catch { /* the tab still works without a link */ }
+  };
+  TABS.forEach((t, i) => {
+    $(`tab-${t}`).addEventListener("click", () => openTab(t));
+    $(`tab-${t}`).addEventListener("keydown", e => {
+      const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: TABS.length - 1 }[e.key];
+      if (next === undefined) return;
+      e.preventDefault();
+      openTab(TABS[(next + TABS.length) % TABS.length], true);
+    });
+  });
+  addEventListener("hashchange", () => selectTab(tabFromHash()));
+
+  /* ---------- events ---------- */
+  $("refresh").addEventListener("click", () => load(true));
+  $("auto").addEventListener("change", () => { nextAt = Date.now() + PERIOD * 1000; tick(); });
+  $("more").addEventListener("click", () => { shown += PAGE; renderRows(); });
+  $("q").addEventListener("input", () => { shown = PAGE; if (data) renderRows(); });
+  for (const id of ["fDept", "fStatus"]) $(id).addEventListener("change", () => { shown = PAGE; if (data) renderRows(); });
+  $("fRange").addEventListener("change", renderHistory);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });
+
+  selectTab(tabFromHash());
+  load(false);
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
