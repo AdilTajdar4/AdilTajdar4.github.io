@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T11:55:27.212348+05:00",
+  "generated_at": "2026-12-26T11:56:03.511258+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 409,
+    "tasks_completed_today": 410,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 43 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 43
+      "tasks_today": 44
     },
     {
       "id": "qa-cross-verification",
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T11:56:01.676721+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T11:53:25.104388+05:00",
       "title": "Generated JSON file",
@@ -4484,8 +4491,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T11:55:27+05:00",
-    "current_task": "Novartis Datathon Top-5 push: multi-model CV & feature engineering",
+    "updated_at": "2026-12-26T11:56:03+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -4590,9 +4597,9 @@
     ],
     "queue": {
       "queued": 11,
-      "running": 1,
+      "running": 0,
       "done": 11,
-      "rejected": 0,
+      "rejected": 1,
       "blocked": 0
     },
     "providers": {
