@@ -1,20 +1,20 @@
 {
-  "at": 1798270316,
+  "at": 1798270324,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798270081
+      1798270082
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798270081
+      1798270082
     ],
     [
       "ctx-vault",
       "Context service",
-      1798270081
+      1798270082
     ]
   ],
   "metrics": {
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 0
+    "Fleet tasks today": 6
   },
   "events": [
+    [
+      1798270316,
+      "Fleet · 6/16 passed in 235s"
+    ],
     [
       1798270298,
       "Local draft · Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission"
@@ -37,15 +41,15 @@
       "Local draft · Command Center live 5-model usage, status & workload panel"
     ],
     [
-      1798270081,
+      1798270082,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798270081,
+      1798270082,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
-      1798270081,
+      1798270082,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -183,10 +187,6 @@
     [
       1798207926,
       "Codex CLI · Video · Report updated"
-    ],
-    [
-      1798207549,
-      "Claude Code · Kaggle · Report updated"
     ]
   ],
   "missing": []
