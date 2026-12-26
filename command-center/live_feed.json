@@ -1,5 +1,5 @@
 {
-  "at": 1798296770,
+  "at": 1798296872,
   "workers": [
     [
       "Kaggle kernel",
@@ -32,9 +32,9 @@
       1798295192
     ],
     [
-      "Codex CLI",
+      "Claude Code",
       "Coding session",
-      1798295895
+      1798296868
     ]
   ],
   "metrics": {
@@ -45,9 +45,17 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 211
+    "Fleet tasks today": 213
   },
   "events": [
+    [
+      1798296868,
+      "Claude Code · Started · Coding session"
+    ],
+    [
+      1798296867,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798296573,
       "Fleet · 2/13 passed in 243s"
@@ -63,10 +71,6 @@
     [
       1798295972,
       "Fleet · 2/11 passed in 243s"
-    ],
-    [
-      1798295895,
-      "Codex CLI · Started · Coding session"
     ],
     [
       1798295672,
@@ -203,10 +207,6 @@
     [
       1798284360,
       "Fleet · 2/13 passed in 242s"
-    ],
-    [
-      1798284061,
-      "Fleet · 2/14 passed in 242s"
     ]
   ],
   "missing": [
