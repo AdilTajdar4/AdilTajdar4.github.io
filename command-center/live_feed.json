@@ -1,10 +1,10 @@
 {
-  "at": 1798262985,
+  "at": 1798263090,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242152
+      1798242153
     ],
     [
       "Fleet Daemon",
@@ -40,9 +40,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 281
+    "Fleet tasks today": 283
   },
   "events": [
+    [
+      1798263086,
+      "Fleet · 2/12 passed in 235s"
+    ],
     [
       1798262845,
       "Operations · Report updated"
@@ -176,7 +180,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242152,
+      1798242153,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -198,10 +202,6 @@
     [
       1798236159,
       "Published · Pull request (open): Make agent-consent-check installable with a command"
-    ],
-    [
-      1798236099,
-      "Fleet · 10/22 passed in 240s"
     ]
   ],
   "missing": []
