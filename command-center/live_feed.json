@@ -1,5 +1,5 @@
 {
-  "at": 1798278659,
+  "at": 1798278741,
   "workers": [
     [
       "Off-Quota Supervisor",
@@ -15,10 +15,15 @@
       "ctx-vault",
       "Context service",
       1798277821
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798278697
     ]
   ],
   "metrics": {
-    "Datasets": 10,
+    "Datasets": 11,
     "Upvotes": 7,
     "Downloads": 91,
     "Public repos": 12,
@@ -29,8 +34,12 @@
   },
   "events": [
     [
-      1798278656,
-      "Fleet · 2/15 passed in 235s"
+      1798278697,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798278659,
+      "Fleet · 2/15 passed in 240s"
     ],
     [
       1798278359,
@@ -183,10 +192,6 @@
     [
       1798237161,
       "Operations · Report updated"
-    ],
-    [
-      1798237059,
-      "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
     ]
   ],
   "missing": []
