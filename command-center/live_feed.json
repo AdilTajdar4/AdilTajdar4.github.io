@@ -1,36 +1,36 @@
 {
-  "at": 1798241412,
+  "at": 1798252610,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798226047
+      1798237052
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798240649
+      1798251654
     ],
     [
       "Claude Code",
       "Coding session",
-      1798240809
+      1798251814
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798241123
+      1798252128
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798241397
+      1798252577
     ]
   ],
   "metrics": {
     "Datasets": 9,
     "Upvotes": 7,
-    "Downloads": 74,
+    "Downloads": 76,
     "Public repos": 11,
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
@@ -39,19 +39,19 @@
   },
   "events": [
     [
-      1798241397,
+      1798252577,
       "Codex CLI · Started · Coding session"
     ],
     [
-      1798241123,
+      1798252128,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
-      1798240809,
+      1798251814,
       "Claude Code · Started · Coding session"
     ],
     [
-      1798240649,
+      1798251654,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -65,6 +65,10 @@
     [
       1798237059,
       "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
+    ],
+    [
+      1798237052,
+      "ctx-vault · Started · Context service"
     ],
     [
       1798236890,
@@ -125,10 +129,6 @@
     [
       1798226814,
       "Kaggle · Novartis submission · LB 0.68 → 0.7"
-    ],
-    [
-      1798226047,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798223403,
