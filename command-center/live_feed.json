@@ -1,5 +1,5 @@
 {
-  "at": 1798262678,
+  "at": 1798262791,
   "workers": [
     [
       "ctx-vault",
@@ -24,7 +24,7 @@
     [
       "ctx-vault",
       "Context service",
-      1798262421
+      1798262420
     ],
     [
       "Claude Code",
@@ -40,9 +40,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 279
+    "Fleet tasks today": 281
   },
   "events": [
+    [
+      1798262786,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798262641,
       "Claude Code · Started · Coding session"
@@ -52,7 +56,7 @@
       "Fleet · 2/11 passed in 241s"
     ],
     [
-      1798262421,
+      1798262420,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -198,10 +202,6 @@
     [
       1798236081,
       "Local draft · Exam question audit: conflicting keys and repeated options"
-    ],
-    [
-      1798235800,
-      "Fleet · 13/22 passed in 241s"
     ]
   ],
   "missing": []
