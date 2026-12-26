@@ -1,31 +1,41 @@
 {
-  "at": 1798309268,
+  "at": 1798310524,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798306569
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798285084
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798297506
+      1798298530
     ],
     [
       "ctx-vault",
       "Context service",
-      1798297506
+      1798298530
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798299726
+      1798300750
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798309230
+      1798310254
     ]
   ],
   "metrics": {
     "Datasets": 11,
     "Upvotes": 10,
-    "Downloads": 124,
+    "Downloads": 126,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -34,12 +44,12 @@
   },
   "events": [
     [
-      1798309261,
-      "Fleet · 2/11 passed in 235s"
+      1798310254,
+      "Codex CLI · Started · Coding session"
     ],
     [
-      1798309230,
-      "Codex CLI · Started · Coding session"
+      1798309268,
+      "Fleet · 2/11 passed in 244s"
     ],
     [
       1798308399,
@@ -64,6 +74,10 @@
     [
       1798306678,
       "Fleet · 2/11 passed in 245s"
+    ],
+    [
+      1798306569,
+      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798306014,
@@ -114,12 +128,12 @@
       "Fleet · 2/11 passed in 244s"
     ],
     [
-      1798299958,
-      "Fleet · 2/11 passed in 243s"
+      1798300750,
+      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
-      1798299726,
-      "Off-Quota Supervisor · Started · Verified task queue"
+      1798299958,
+      "Fleet · 2/11 passed in 243s"
     ],
     [
       1798299659,
@@ -128,6 +142,14 @@
     [
       1798299364,
       "Fleet · 2/12 passed in 250s"
+    ],
+    [
+      1798298530,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798298530,
+      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798298471,
@@ -144,14 +166,6 @@
     [
       1798297554,
       "Fleet · 2/15 passed in 242s"
-    ],
-    [
-      1798297506,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798297506,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798297173,
@@ -188,10 +202,6 @@
     [
       1798295072,
       "Fleet · 2/12 passed in 243s"
-    ],
-    [
-      1798294571,
-      "Fleet · 2/13 passed in 242s"
     ]
   ],
   "missing": [
