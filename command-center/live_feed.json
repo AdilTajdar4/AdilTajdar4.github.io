@@ -1,25 +1,25 @@
 {
-  "at": 1798263696,
+  "at": 1798264119,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242152
+      1798242316
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798256754
+      1798256918
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798259627
+      1798259791
     ],
     [
       "ctx-vault",
       "Context service",
-      1798262421
+      1798262585
     ]
   ],
   "metrics": {
@@ -50,12 +50,12 @@
       "Fleet · 2/11 passed in 242s"
     ],
     [
-      1798262491,
-      "Fleet · 2/11 passed in 241s"
+      1798262585,
+      "ctx-vault · Started · Context service"
     ],
     [
-      1798262421,
-      "ctx-vault · Started · Context service"
+      1798262491,
+      "Fleet · 2/11 passed in 241s"
     ],
     [
       1798261896,
@@ -102,6 +102,10 @@
       "Fleet · 15/25 passed in 243s"
     ],
     [
+      1798259791,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
       1798259640,
       "Local draft · Distribution draft (devto): not posted"
     ],
@@ -116,10 +120,6 @@
     [
       1798259629,
       "Local draft · Distribution draft (reddit): not posted"
-    ],
-    [
-      1798259627,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798259509,
@@ -138,6 +138,10 @@
       "Fleet · 16/26 passed in 240s"
     ],
     [
+      1798256918,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
       1798256902,
       "Fleet · 9/18 passed in 303s"
     ],
@@ -148,10 +152,6 @@
     [
       1798256858,
       "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
-    ],
-    [
-      1798256754,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798252983,
@@ -166,7 +166,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242152,
+      1798242316,
       "ctx-vault · Started · Context service"
     ],
     [
