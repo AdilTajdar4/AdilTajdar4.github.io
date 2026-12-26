@@ -1,5 +1,5 @@
 {
-  "at": 1798259204,
+  "at": 1798259509,
   "workers": [
     [
       "ctx-vault",
@@ -17,19 +17,14 @@
       1798256914
     ],
     [
-      "Off-Quota Supervisor",
-      "Verified task queue",
-      1798257228
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798259087
-    ],
-    [
       "ctx-vault",
       "Context service",
       1798259087
+    ],
+    [
+      "Off-Quota Supervisor",
+      "Verified task queue",
+      1798259460
     ]
   ],
   "metrics": {
@@ -40,28 +35,28 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 194
+    "Fleet tasks today": 205
   },
   "events": [
     [
-      1798259200,
-      "Fleet · 9/18 passed in 249s"
+      1798259505,
+      "Fleet · 11/22 passed in 254s"
+    ],
+    [
+      1798259460,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798259204,
+      "Fleet · 9/18 passed in 255s"
     ],
     [
       1798259087,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798259087,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
       1798258513,
       "Fleet · 7/18 passed in 278s"
-    ],
-    [
-      1798257228,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798257143,
