@@ -1,30 +1,35 @@
 {
-  "at": 1798258513,
+  "at": 1798259114,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798241738
+      1798242153
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798256340
+      1798256754
     ],
     [
       "Claude Code",
       "Coding session",
-      1798256500
+      1798256914
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798256814
+      1798257229
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798259087
     ],
     [
       "ctx-vault",
       "Context service",
-      1798257745
+      1798259087
     ]
   ],
   "metrics": {
@@ -39,16 +44,28 @@
   },
   "events": [
     [
-      1798258507,
-      "Fleet · 7/18 passed in 271s"
+      1798259087,
+      "ctx-vault · Started · Context service"
     ],
     [
-      1798257745,
-      "ctx-vault · Started · Context service"
+      1798259087,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798258513,
+      "Fleet · 7/18 passed in 278s"
+    ],
+    [
+      1798257229,
+      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798257143,
       "Fleet · 16/26 passed in 240s"
+    ],
+    [
+      1798256914,
+      "Claude Code · Started · Coding session"
     ],
     [
       1798256902,
@@ -63,15 +80,7 @@
       "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
     ],
     [
-      1798256814,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
-      1798256500,
-      "Claude Code · Started · Coding session"
-    ],
-    [
-      1798256340,
+      1798256754,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -87,7 +96,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798241738,
+      1798242153,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -193,10 +202,6 @@
     [
       1798217817,
       "Fleet · 33/38 passed in 261s"
-    ],
-    [
-      1798217784,
-      "Operations · Report updated"
     ]
   ],
   "missing": []

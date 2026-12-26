@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:15:08.856672+05:00",
+  "generated_at": "2026-12-26T09:25:09.990370+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 200,
+    "tasks_completed_today": 206,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 22 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 22
+      "tasks_today": 23
     },
     {
       "id": "cybersecurity-privacy",
@@ -37,7 +37,7 @@
       "focus": "0 verified outputs in the last wave, 18 today.",
       "agents": 5,
       "working": 0,
-      "tasks_today": 18
+      "tasks_today": 19
     },
     {
       "id": "apps-ai-software",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 22 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 22
+      "tasks_today": 23
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "0 verified outputs in the last wave, 21 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 21
+      "tasks_today": 22
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 15 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 15,
+      "tasks_today": 16,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 15 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 15
+      "tasks_today": 16
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,48 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T09:25:06.813075+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:17:46.511248+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:17:45.187198+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:15:54.868686+05:00",
+      "title": "Generated JSON file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:15:37.134849+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:15:37.134849+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T09:15:07.823644+05:00",
       "title": "Generated JSON file",
@@ -3021,7 +3063,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T09:15:02+05:00",
+    "updated_at": "2026-12-26T09:25:09+05:00",
     "current_task": null,
     "published": [
       {
@@ -3083,6 +3125,6 @@
       "Cohere": "up",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 329
+    "host_paused_minutes_24h": 336
   }
 }
