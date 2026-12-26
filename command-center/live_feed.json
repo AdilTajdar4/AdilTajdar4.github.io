@@ -1,5 +1,5 @@
 {
-  "at": 1798263090,
+  "at": 1798263292,
   "workers": [
     [
       "ctx-vault",
@@ -12,11 +12,6 @@
       1798256754
     ],
     [
-      "Claude Code",
-      "Coding session",
-      1798256914
-    ],
-    [
       "Off-Quota Supervisor",
       "Verified task queue",
       1798259627
@@ -25,11 +20,6 @@
       "ctx-vault",
       "Context service",
       1798262421
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798262641
     ]
   ],
   "metrics": {
@@ -40,13 +30,9 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 283
+    "Fleet tasks today": 281
   },
   "events": [
-    [
-      1798263086,
-      "Fleet · 2/12 passed in 235s"
-    ],
     [
       1798262845,
       "Operations · Report updated"
@@ -54,10 +40,6 @@
     [
       1798262791,
       "Fleet · 2/11 passed in 242s"
-    ],
-    [
-      1798262641,
-      "Claude Code · Started · Coding session"
     ],
     [
       1798262491,
@@ -148,10 +130,6 @@
       "Fleet · 16/26 passed in 240s"
     ],
     [
-      1798256914,
-      "Claude Code · Started · Coding session"
-    ],
-    [
       1798256902,
       "Fleet · 9/18 passed in 303s"
     ],
@@ -202,6 +180,18 @@
     [
       1798236159,
       "Published · Pull request (open): Make agent-consent-check installable with a command"
+    ],
+    [
+      1798236099,
+      "Fleet · 10/22 passed in 240s"
+    ],
+    [
+      1798236081,
+      "Local draft · Exam question audit: conflicting keys and repeated options"
+    ],
+    [
+      1798235800,
+      "Fleet · 13/22 passed in 241s"
     ]
   ],
   "missing": []
