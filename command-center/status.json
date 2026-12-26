@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T22:49:11.367254+05:00",
+  "generated_at": "2026-12-26T22:52:50.982960+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 792,
+    "tasks_completed_today": 793,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "138 urgency audits today.",
+      "focus": "139 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 138
+      "tasks_today": 139
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 138 today.",
+      "focus": "1 verified outputs in the last wave, 139 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 146,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 138 today.",
+      "focus": "1 verified outputs in the last wave, 139 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 146
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T22:52:50.942111+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T22:48:56.303895+05:00",
       "title": "Generated JSON file",
@@ -7046,15 +7053,15 @@
     }
   ],
   "fleet_wave": {
-    "assigned": 15,
+    "assigned": 12,
     "passed": 2,
     "providers": 0,
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-26T22:47:50.964187+05:00",
+    "updated_at": "2026-12-26T22:52:50.947121+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 141,
+    "waves_audited": 142,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -7071,7 +7078,7 @@
         "name": "GitHub & Tools",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 45
@@ -7111,7 +7118,7 @@
         "name": "QA Cross-Verification",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 44
@@ -7121,7 +7128,7 @@
         "name": "Public-Interest Trend Radar",
         "alert": true,
         "status": "idle",
-        "assigned": 5,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 61
@@ -7144,7 +7151,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 138
+        "today": 139
       },
       {
         "id": "api-auto-healer",
@@ -7154,7 +7161,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 138
+        "today": 139
       }
     ],
     "agents": {
