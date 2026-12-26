@@ -1,25 +1,35 @@
 {
-  "at": 1798308408,
+  "at": 1798309256,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798306569
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798285084
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798296937
+      1798297506
     ],
     [
       "ctx-vault",
       "Context service",
-      1798296937
+      1798297506
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798299157
+      1798299726
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798307582
+      1798309231
     ]
   ],
   "metrics": {
@@ -34,16 +44,16 @@
   },
   "events": [
     [
+      1798309231,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
       1798308399,
       "Fleet · 2/11 passed in 244s"
     ],
     [
       1798308109,
       "Fleet · 2/12 passed in 253s"
-    ],
-    [
-      1798307582,
-      "Codex CLI · Started · Coding session"
     ],
     [
       1798307577,
@@ -60,6 +70,10 @@
     [
       1798306678,
       "Fleet · 2/11 passed in 245s"
+    ],
+    [
+      1798306569,
+      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798306014,
@@ -114,16 +128,16 @@
       "Fleet · 2/11 passed in 243s"
     ],
     [
+      1798299726,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
       1798299659,
       "Fleet · 2/11 passed in 244s"
     ],
     [
       1798299364,
       "Fleet · 2/12 passed in 250s"
-    ],
-    [
-      1798299157,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798298471,
@@ -142,16 +156,16 @@
       "Fleet · 2/15 passed in 242s"
     ],
     [
-      1798297173,
-      "Fleet · 2/14 passed in 243s"
-    ],
-    [
-      1798296937,
+      1798297506,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798296937,
+      1798297506,
       "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798297173,
+      "Fleet · 2/14 passed in 243s"
     ],
     [
       1798296873,
@@ -188,10 +202,6 @@
     [
       1798294571,
       "Fleet · 2/13 passed in 242s"
-    ],
-    [
-      1798293031,
-      "Fleet · 2/11 passed in 254s"
     ]
   ],
   "missing": [
