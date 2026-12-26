@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T11:46:36.755967+05:00",
+  "generated_at": "2026-12-26T11:49:22.461555+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 400,
+    "tasks_completed_today": 403,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 42 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 42
+      "tasks_today": 43
     },
     {
       "id": "qa-cross-verification",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 43 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 44,
+      "tasks_today": 45,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 43 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 44
+      "tasks_today": 45
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T11:48:49.179735+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:47:41.979591+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:47:41.979591+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T11:46:36.727458+05:00",
       "title": "Generated JSON file",
