@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T08:51:19.657554+05:00",
+  "generated_at": "2026-12-26T08:52:12.737179+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 187,
+    "tasks_completed_today": 191,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "2 verified outputs in the last wave, 19 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 20
+      "tasks_today": 21
     },
     {
       "id": "cybersecurity-privacy",
@@ -45,7 +45,7 @@
       "focus": "1 verified outputs in the last wave, 16 today.",
       "agents": 7,
       "working": 0,
-      "tasks_today": 17
+      "tasks_today": 18
     },
     {
       "id": "github-tools",
@@ -69,7 +69,7 @@
       "focus": "1 verified outputs in the last wave, 18 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 19
+      "tasks_today": 21
     },
     {
       "id": "shorts-movies-studio",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T08:51:49.377927+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T08:51:44.369781+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T08:51:36.553477+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T08:51:24.908831+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T08:51:16.840228+05:00",
       "title": "Generated JSON file",
