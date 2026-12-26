@@ -1,5 +1,5 @@
 {
-  "at": 1798264754,
+  "at": 1798265045,
   "workers": [
     [
       "ctx-vault",
@@ -7,19 +7,19 @@
       1798242316
     ],
     [
-      "Fleet Daemon",
-      "Five-minute analysis waves",
-      1798256918
+      "ctx-vault",
+      "Context service",
+      1798262584
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798259791
+      1798264952
     ],
     [
-      "ctx-vault",
-      "Context service",
-      1798262585
+      "Fleet Daemon",
+      "Five-minute analysis waves",
+      1798264961
     ]
   ],
   "metrics": {
@@ -34,8 +34,16 @@
   },
   "events": [
     [
-      1798264750,
-      "Fleet · 2/12 passed in 235s"
+      1798264961,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798264952,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798264754,
+      "Fleet · 2/12 passed in 241s"
     ],
     [
       1798264454,
@@ -62,7 +70,7 @@
       "Fleet · 2/11 passed in 242s"
     ],
     [
-      1798262585,
+      1798262584,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -114,10 +122,6 @@
       "Fleet · 15/25 passed in 243s"
     ],
     [
-      1798259791,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
       1798259640,
       "Local draft · Distribution draft (devto): not posted"
     ],
@@ -148,10 +152,6 @@
     [
       1798257143,
       "Fleet · 16/26 passed in 240s"
-    ],
-    [
-      1798256918,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798256902,
