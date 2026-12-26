@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T20:41:01.797540+05:00",
+  "generated_at": "2026-12-26T20:45:51.977729+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 745,
+    "tasks_completed_today": 748,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,27 +82,27 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "123 urgency audits today.",
+      "focus": "124 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 123
+      "tasks_today": 124
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 123 today.",
+      "focus": "1 verified outputs in the last wave, 124 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 130,
+      "tasks_today": 131,
       "target": 500
     },
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 123 today.",
+      "focus": "1 verified outputs in the last wave, 124 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 130
+      "tasks_today": 131
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T20:45:51.946321+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T20:41:57.442515+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T20:41:57.442515+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T20:40:52.042204+05:00",
       "title": "Generated JSON file",
@@ -6723,9 +6744,9 @@
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-26T20:40:52.043409+05:00",
+    "updated_at": "2026-12-26T20:45:51.948376+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 126,
+    "waves_audited": 127,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -6742,7 +6763,7 @@
         "name": "GitHub & Tools",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 45
@@ -6792,7 +6813,7 @@
         "name": "Public-Interest Trend Radar",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 61
@@ -6815,7 +6836,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 123
+        "today": 124
       },
       {
         "id": "api-auto-healer",
@@ -6825,7 +6846,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 123
+        "today": 124
       }
     ],
     "agents": {
