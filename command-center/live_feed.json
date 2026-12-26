@@ -1,5 +1,5 @@
 {
-  "at": 1798260649,
+  "at": 1798260719,
   "workers": [
     [
       "ctx-vault",
@@ -22,19 +22,9 @@
       1798259627
     ],
     [
-      "Codex CLI",
-      "Coding session",
-      1798260379
-    ],
-    [
       "ctx-vault",
       "Context service",
       1798260385
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798260629
     ]
   ],
   "metrics": {
@@ -45,12 +35,12 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 233
+    "Fleet tasks today": 241
   },
   "events": [
     [
-      1798260629,
-      "Codex CLI · Started · Coding session"
+      1798260715,
+      "Fleet · 8/18 passed in 264s"
     ],
     [
       1798260623,
@@ -63,10 +53,6 @@
     [
       1798260385,
       "ctx-vault · Started · Context service"
-    ],
-    [
-      1798260379,
-      "Codex CLI · Started · Coding session"
     ],
     [
       1798260111,
@@ -207,6 +193,10 @@
     [
       1798227078,
       "Operations · Report updated"
+    ],
+    [
+      1798227073,
+      "Fleet · 26/34 passed in 250s"
     ]
   ],
   "missing": []
