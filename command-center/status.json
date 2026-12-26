@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T13:02:49.049703+05:00",
+  "generated_at": "2026-12-26T13:04:34.668973+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 456,
+    "tasks_completed_today": 459,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -29,7 +29,7 @@
       "focus": "0 verified outputs in the last wave, 25 today.",
       "agents": 2,
       "working": 0,
-      "tasks_today": 25
+      "tasks_today": 26
     },
     {
       "id": "websites-management",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 52 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 53,
+      "tasks_today": 54,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 52 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 53
+      "tasks_today": 54
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T13:03:55.278971+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T13:03:54.370962+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T13:03:54.366962+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T13:02:49.019033+05:00",
       "title": "Generated JSON file",
@@ -4813,8 +4834,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T12:59:17+05:00",
-    "current_task": "Santa 2026 Top-5 push: multi-start LNS + SA solver",
+    "updated_at": "2026-12-26T13:04:34+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -4939,8 +4960,8 @@
       }
     ],
     "queue": {
-      "queued": 11,
-      "running": 1,
+      "queued": 12,
+      "running": 0,
       "done": 14,
       "rejected": 1,
       "blocked": 0
