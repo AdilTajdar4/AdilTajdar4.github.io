@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:50:56.078891+05:00",
+  "generated_at": "2026-12-26T15:51:45.711116+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -5884,8 +5884,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T15:46:39+05:00",
-    "current_task": "Squares in Squares Kaggle Top-5 (#1-#5) push: packing optimizer",
+    "updated_at": "2026-12-26T15:51:45+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -6010,8 +6010,8 @@
       }
     ],
     "queue": {
-      "queued": 14,
-      "running": 1,
+      "queued": 15,
+      "running": 0,
       "done": 14,
       "rejected": 1,
       "blocked": 4
