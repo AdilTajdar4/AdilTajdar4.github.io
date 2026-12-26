@@ -1,5 +1,5 @@
 {
-  "at": 1798287211,
+  "at": 1798287348,
   "workers": [
     [
       "Kaggle kernel",
@@ -29,22 +29,17 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798277972
+      1798277971
     ],
     [
       "ctx-vault",
       "Context service",
-      1798277972
+      1798277971
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798285477
-    ],
-    [
-      "Codex CLI",
-      "Kaggle work",
-      1798287132
+      1798285476
     ]
   ],
   "metrics": {
@@ -59,12 +54,8 @@
   },
   "events": [
     [
-      1798287206,
-      "Fleet · 2/13 passed in 235s"
-    ],
-    [
-      1798287132,
-      "Codex CLI · Started · Kaggle work"
+      1798287211,
+      "Fleet · 2/13 passed in 242s"
     ],
     [
       1798286915,
@@ -95,7 +86,7 @@
       "Fleet · 2/11 passed in 245s"
     ],
     [
-      1798285477,
+      1798285476,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -217,6 +208,10 @@
     [
       1798278659,
       "Fleet · 2/15 passed in 240s"
+    ],
+    [
+      1798278359,
+      "Fleet · 6/15 passed in 240s"
     ]
   ],
   "missing": [
