@@ -1,26 +1,26 @@
 {
-  "at": 1798276291,
+  "at": 1798277186,
   "workers": [
+    [
+      "Off-Quota Supervisor",
+      "Verified task queue",
+      1798277183
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798271010
+      1798277183
     ],
     [
       "ctx-vault",
       "Context service",
-      1798271011
-    ],
-    [
-      "Off-Quota Supervisor",
-      "Verified task queue",
-      1798273042
+      1798277183
     ]
   ],
   "metrics": {
-    "Datasets": 9,
+    "Datasets": 10,
     "Upvotes": 7,
-    "Downloads": 86,
+    "Downloads": 90,
     "Public repos": 11,
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
@@ -28,6 +28,18 @@
     "Fleet tasks today": 95
   },
   "events": [
+    [
+      1798277183,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798277183,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798277183,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
     [
       1798276060,
       "Fleet · 4/14 passed in 240s"
@@ -69,10 +81,6 @@
       "Fleet · 6/16 passed in 240s"
     ],
     [
-      1798273042,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
       1798272772,
       "Fleet · 7/15 passed in 240s"
     ],
@@ -87,14 +95,6 @@
     [
       1798271290,
       "Fleet · 3/13 passed in 311s"
-    ],
-    [
-      1798271011,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798271010,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798270920,

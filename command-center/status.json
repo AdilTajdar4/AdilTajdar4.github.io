@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T14:11:28.544296+05:00",
+  "generated_at": "2026-12-26T14:26:23.183380+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 541,
+    "tasks_completed_today": 546,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -53,7 +53,7 @@
       "focus": "0 verified outputs in the last wave, 44 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 45
+      "tasks_today": 46
     },
     {
       "id": "trend-radar",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 57 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 58
+      "tasks_today": 59
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "0 verified outputs in the last wave, 43 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 43
+      "tasks_today": 44
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 64 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 66,
+      "tasks_today": 67,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 64 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 66
+      "tasks_today": 67
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,41 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T14:15:07.347152+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T14:14:27.464377+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T14:13:06.976485+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T14:13:06.976485+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T14:12:02.951154+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T14:11:22.714457+05:00",
       "title": "Generated JSON file",
@@ -5408,8 +5443,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T14:11:28+05:00",
-    "current_task": "Santa 2026 Top-5 push: multi-start LNS + SA solver",
+    "updated_at": "2026-12-26T14:26:23+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -5534,9 +5569,9 @@
       }
     ],
     "queue": {
-      "queued": 15,
-      "running": 2,
-      "done": 15,
+      "queued": 20,
+      "running": 0,
+      "done": 14,
       "rejected": 0,
       "blocked": 0
     },
