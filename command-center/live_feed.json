@@ -1,5 +1,5 @@
 {
-  "at": 1798282809,
+  "at": 1798282860,
   "workers": [
     [
       "Kaggle kernel",
@@ -24,12 +24,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798281602
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798282798
+      1798281603
     ]
   ],
   "metrics": {
@@ -40,12 +35,12 @@
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 141
+    "Fleet tasks today": 143
   },
   "events": [
     [
-      1798282798,
-      "Claude Code · Started · Coding session"
+      1798282855,
+      "Fleet · 2/11 passed in 235s"
     ],
     [
       1798282560,
@@ -64,7 +59,7 @@
       "Fleet · 2/12 passed in 241s"
     ],
     [
-      1798281602,
+      1798281603,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
