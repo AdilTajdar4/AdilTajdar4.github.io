@@ -1,10 +1,10 @@
 {
-  "at": 1798252620,
+  "at": 1798252906,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798237052
+      1798237051
     ],
     [
       "Fleet Daemon",
@@ -24,7 +24,7 @@
     [
       "Codex CLI",
       "Coding session",
-      1798252577
+      1798252576
     ]
   ],
   "metrics": {
@@ -35,15 +35,19 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 137
+    "Fleet tasks today": 153
   },
   "events": [
     [
-      1798252617,
-      "Fleet · 8/17 passed in 270s"
+      1798252903,
+      "Fleet · 16/27 passed in 257s"
     ],
     [
-      1798252577,
+      1798252620,
+      "Fleet · 8/17 passed in 275s"
+    ],
+    [
+      1798252576,
       "Codex CLI · Started · Coding session"
     ],
     [
@@ -71,7 +75,7 @@
       "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
     ],
     [
-      1798237052,
+      1798237051,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -193,10 +197,6 @@
     [
       1798212910,
       "Fleet · 28/38 passed in 286s"
-    ],
-    [
-      1798212583,
-      "Fleet upgrade · Report updated"
     ]
   ],
   "missing": []
