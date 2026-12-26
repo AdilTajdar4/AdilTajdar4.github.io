@@ -1,5 +1,5 @@
 {
-  "at": 1798281696,
+  "at": 1798281960,
   "workers": [
     [
       "Kaggle kernel",
@@ -35,9 +35,13 @@
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 135
+    "Fleet tasks today": 137
   },
   "events": [
+    [
+      1798281956,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798281660,
       "Fleet · 2/12 passed in 241s"
@@ -193,10 +197,6 @@
     [
       1798270230,
       "Local draft · Command Center live 5-model usage, status & workload panel"
-    ],
-    [
-      1798268355,
-      "Local draft · NFL Big Data Bowl Kaggle Top-5 (#1-#5) push: tracking CV / entry"
     ]
   ],
   "missing": []
