@@ -1,5 +1,5 @@
 {
-  "at": 1798306739,
+  "at": 1798306977,
   "workers": [
     [
       "Kaggle kernel",
@@ -9,32 +9,27 @@
     [
       "Kaggle kernel",
       "Kernel execution",
-      1798304201
+      1798285084
     ],
     [
       "Kaggle kernel",
       "Kernel execution",
-      1798285084
+      1798279659
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798296715
+      1798296716
     ],
     [
       "ctx-vault",
       "Context service",
-      1798296715
+      1798296716
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798298935
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798305974
+      1798298936
     ]
   ],
   "metrics": {
@@ -45,9 +40,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 253
+    "Fleet tasks today": 255
   },
   "events": [
+    [
+      1798306970,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798306678,
       "Fleet · 2/11 passed in 245s"
@@ -59,10 +58,6 @@
     [
       1798306014,
       "Fleet · 2/12 passed in 266s"
-    ],
-    [
-      1798305974,
-      "Codex CLI · Started · Coding session"
     ],
     [
       1798305595,
@@ -87,10 +82,6 @@
     [
       1798304345,
       "Fleet · 2/13 passed in 243s"
-    ],
-    [
-      1798304201,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798304045,
@@ -125,7 +116,7 @@
       "Fleet · 2/12 passed in 250s"
     ],
     [
-      1798298935,
+      1798298936,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -153,11 +144,11 @@
       "Fleet · 2/11 passed in 243s"
     ],
     [
-      1798296715,
+      1798296716,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798296715,
+      1798296716,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -207,6 +198,10 @@
     [
       1798291826,
       "Fleet · 2/12 passed in 242s"
+    ],
+    [
+      1798291526,
+      "Fleet · 2/13 passed in 242s"
     ]
   ],
   "missing": [
