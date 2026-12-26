@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:41:46.722872+05:00",
+  "generated_at": "2026-12-26T09:44:31.564091+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 246,
+    "tasks_completed_today": 250,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -45,7 +45,7 @@
       "focus": "0 verified outputs in the last wave, 21 today.",
       "agents": 7,
       "working": 0,
-      "tasks_today": 21
+      "tasks_today": 22
     },
     {
       "id": "github-tools",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 27 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 27
+      "tasks_today": 28
     },
     {
       "id": "qa-cross-verification",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 19 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 19,
+      "tasks_today": 20,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 19 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 19
+      "tasks_today": 20
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T09:43:58.586271+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:42:57.719567+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:42:31.992314+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:42:31.992314+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T09:41:46.689973+05:00",
       "title": "Generated JSON file",
@@ -3343,8 +3371,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T09:39:24+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-26T09:44:31+05:00",
+    "current_task": "New tool draft: n8n-fixture-runner",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -3420,8 +3448,8 @@
       }
     ],
     "queue": {
-      "queued": 4,
-      "running": 0,
+      "queued": 3,
+      "running": 1,
       "done": 7,
       "rejected": 0,
       "blocked": 0
