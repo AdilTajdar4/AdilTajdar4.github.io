@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:55:56.084540+05:00",
+  "generated_at": "2026-12-26T15:56:52.322577+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -5905,8 +5905,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T15:51:45+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-26T15:56:52+05:00",
+    "current_task": "csv-doctor: JSON report and a CI check mode",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -6031,8 +6031,8 @@
       }
     ],
     "queue": {
-      "queued": 15,
-      "running": 0,
+      "queued": 14,
+      "running": 1,
       "done": 14,
       "rejected": 1,
       "blocked": 4
