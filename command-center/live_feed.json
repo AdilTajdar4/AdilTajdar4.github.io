@@ -1,10 +1,10 @@
 {
-  "at": 1798260582,
+  "at": 1798260649,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242152
+      1798242153
     ],
     [
       "Fleet Daemon",
@@ -22,11 +22,6 @@
       1798259627
     ],
     [
-      "Claude Code",
-      "Coding session",
-      1798260250
-    ],
-    [
       "Codex CLI",
       "Coding session",
       1798260379
@@ -39,7 +34,7 @@
     [
       "Codex CLI",
       "Coding session",
-      1798260539
+      1798260629
     ]
   ],
   "metrics": {
@@ -54,8 +49,12 @@
   },
   "events": [
     [
-      1798260539,
+      1798260629,
       "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798260623,
+      "Local draft · New tool draft: n8n-fixture-runner"
     ],
     [
       1798260392,
@@ -68,10 +67,6 @@
     [
       1798260379,
       "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798260250,
-      "Claude Code · Started · Coding session"
     ],
     [
       1798260111,
@@ -150,7 +145,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242152,
+      1798242153,
       "ctx-vault · Started · Context service"
     ],
     [

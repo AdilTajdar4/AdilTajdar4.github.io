@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:49:38.762389+05:00",
+  "generated_at": "2026-12-26T09:50:45.192874+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 260,
+    "tasks_completed_today": 261,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -69,7 +69,7 @@
       "focus": "1 verified outputs in the last wave, 28 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 28
+      "tasks_today": 29
     },
     {
       "id": "shorts-movies-studio",
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T09:50:15.070860+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T09:49:16.766184+05:00",
       "title": "Generated JSON file",
@@ -3441,8 +3448,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T09:49:38+05:00",
-    "current_task": "New tool draft: n8n-fixture-runner",
+    "updated_at": "2026-12-26T09:50:45+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -3460,6 +3467,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-26T09:50:23+05:00",
+        "title": "New tool draft: n8n-fixture-runner",
+        "stream": "GitHub & AI software",
+        "checks_passed": 61,
+        "url": null
+      },
       {
         "time": "2026-12-26T09:34:00+05:00",
         "title": "Distribution draft (devto): not posted",
@@ -3519,8 +3533,8 @@
     ],
     "queue": {
       "queued": 3,
-      "running": 1,
-      "done": 7,
+      "running": 0,
+      "done": 8,
       "rejected": 0,
       "blocked": 0
     },
