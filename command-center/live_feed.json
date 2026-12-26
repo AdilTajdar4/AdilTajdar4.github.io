@@ -1,5 +1,5 @@
 {
-  "at": 1798265045,
+  "at": 1798265204,
   "workers": [
     [
       "ctx-vault",
@@ -14,7 +14,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798264952
+      1798264951
     ],
     [
       "Fleet Daemon",
@@ -30,15 +30,19 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 291
+    "Fleet tasks today": 299
   },
   "events": [
+    [
+      1798265201,
+      "Fleet · 8/18 passed in 240s"
+    ],
     [
       1798264961,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
-      1798264952,
+      1798264951,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -188,10 +192,6 @@
     [
       1798237161,
       "Operations · Report updated"
-    ],
-    [
-      1798237059,
-      "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
     ]
   ],
   "missing": []
