@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:40:52.072154+05:00",
+  "generated_at": "2026-12-26T20:41:01.797540+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -6836,7 +6836,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T20:35:47+05:00",
+    "updated_at": "2026-12-26T20:40:57+05:00",
     "current_task": null,
     "published": [
       {
@@ -6962,11 +6962,11 @@
       }
     ],
     "queue": {
-      "queued": 10,
+      "queued": 8,
       "running": 0,
       "done": 14,
       "rejected": 6,
-      "blocked": 4
+      "blocked": 6
     },
     "providers": {
       "OpenRouter": "rate limited",
