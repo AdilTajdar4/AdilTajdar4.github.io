@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T07:41:43.604048+05:00",
+  "generated_at": "2026-12-26T07:43:22.729964+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 165,
+    "tasks_completed_today": 169,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -13,7 +13,7 @@
       "focus": "3 verified outputs in the last wave, 18 today.",
       "agents": 66,
       "working": 5,
-      "tasks_today": 18
+      "tasks_today": 19
     },
     {
       "id": "legal-publicity",
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 17 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 17
+      "tasks_today": 18
     },
     {
       "id": "cybersecurity-privacy",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 12 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 12,
+      "tasks_today": 13,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 12 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 12
+      "tasks_today": 13
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,34 @@
   ],
   "activity": [
     {
+      "time": "2026-12-26T07:43:17.644798+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T07:43:02.813411+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T07:42:27.514701+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T07:42:27.514701+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-26T07:41:43.571748+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2776,9 +2804,16 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T07:36:46+05:00",
-    "current_task": "Show missed questions at the end of practice",
+    "updated_at": "2026-12-26T07:43:22+05:00",
+    "current_task": null,
     "published": [
+      {
+        "time": "2026-12-26T07:43:03+05:00",
+        "title": "Pull request (open): Show missed questions at the end of practice",
+        "stream": "Exam portal",
+        "checks_passed": 4,
+        "url": "https://github.com/AdilTajdar4/pak-india-mcq-prep/pull/1"
+      },
       {
         "time": "2026-12-26T03:02:39+05:00",
         "title": "Pull request (open): Make agent-consent-check installable with a command",
@@ -2805,13 +2840,13 @@
     ],
     "queue": {
       "queued": 5,
-      "running": 1,
-      "done": 1,
+      "running": 0,
+      "done": 2,
       "rejected": 0,
       "blocked": 0
     },
     "providers": {
-      "OpenRouter": "rate limited",
+      "OpenRouter": "up",
       "Gemini": "rate limited",
       "Ollama Cloud": "needs owner",
       "Cohere": "up",
