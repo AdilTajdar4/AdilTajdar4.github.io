@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T10:16:27.003813+05:00",
+  "generated_at": "2026-12-26T10:19:27.298346+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 310,
+    "tasks_completed_today": 312,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 26 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 26,
+      "tasks_today": 27,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 26 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 26
+      "tasks_today": 27
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T10:17:31.966115+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T10:17:31.966115+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T10:16:26.677492+05:00",
       "title": "Generated JSON file",
@@ -3791,7 +3805,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T10:14:20+05:00",
+    "updated_at": "2026-12-26T10:19:27+05:00",
     "current_task": null,
     "published": [
       {
@@ -3899,7 +3913,7 @@
       "OpenRouter": "rate limited",
       "Gemini": "rate limited",
       "Ollama Cloud": "needs owner",
-      "Cohere": "up",
+      "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
     "host_paused_minutes_24h": 336
