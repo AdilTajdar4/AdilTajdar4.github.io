@@ -1,5 +1,5 @@
 {
-  "at": 1798282003,
+  "at": 1798282260,
   "workers": [
     [
       "Kaggle kernel",
@@ -35,9 +35,13 @@
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 137
+    "Fleet tasks today": 139
   },
   "events": [
+    [
+      1798282256,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798281960,
       "Fleet · 2/11 passed in 241s"
@@ -193,10 +197,6 @@
     [
       1798270298,
       "Local draft · Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission"
-    ],
-    [
-      1798270230,
-      "Local draft · Command Center live 5-model usage, status & workload panel"
     ]
   ],
   "missing": []
