@@ -1,5 +1,5 @@
 {
-  "at": 1798273914,
+  "at": 1798273972,
   "workers": [
     [
       "Fleet Daemon",
@@ -14,7 +14,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798272754
+      1798272755
     ]
   ],
   "metrics": {
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 60
+    "Fleet tasks today": 64
   },
   "events": [
+    [
+      1798273968,
+      "Fleet · 4/18 passed in 235s"
+    ],
     [
       1798273672,
       "Fleet · 5/16 passed in 240s"
@@ -45,7 +49,7 @@
       "Fleet · 7/15 passed in 240s"
     ],
     [
-      1798272754,
+      1798272755,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -183,10 +187,6 @@
     [
       1798217337,
       "Kaggle · Santa 2026 submission · LB 123,790 → 123,788"
-    ],
-    [
-      1798217279,
-      "Overnight Orchestrator · Report updated"
     ]
   ],
   "missing": []
