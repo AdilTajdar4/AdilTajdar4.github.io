@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T11:31:36.712747+05:00",
+  "generated_at": "2026-12-26T11:34:20.481665+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 382,
+    "tasks_completed_today": 386,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "0 verified outputs in the last wave, 36 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 36
+      "tasks_today": 37
     },
     {
       "id": "cybersecurity-privacy",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 39 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 39
+      "tasks_today": 40
     },
     {
       "id": "qa-cross-verification",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 40 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 41,
+      "tasks_today": 42,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 40 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 41
+      "tasks_today": 42
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T11:34:04.206897+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:33:22.422957+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:32:41.995029+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:32:41.995029+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T11:31:36.683180+05:00",
       "title": "Generated JSON file",
