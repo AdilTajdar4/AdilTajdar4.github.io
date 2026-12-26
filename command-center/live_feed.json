@@ -1,25 +1,20 @@
 {
-  "at": 1798268801,
+  "at": 1798270086,
   "workers": [
     [
-      "ctx-vault",
-      "Context service",
-      1798242316
-    ],
-    [
-      "ctx-vault",
-      "Context service",
-      1798262584
+      "Off-Quota Supervisor",
+      "Verified task queue",
+      1798270081
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798264961
+      1798270082
     ],
     [
-      "Off-Quota Supervisor",
-      "Verified task queue",
-      1798265515
+      "ctx-vault",
+      "Context service",
+      1798270082
     ]
   ],
   "metrics": {
@@ -30,156 +25,44 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 366
+    "Fleet tasks today": 0
   },
   "events": [
     [
-      1798268796,
-      "Fleet · 6/16 passed in 235s"
+      1798270082,
+      "ctx-vault · Started · Context service"
     ],
     [
-      1798268500,
-      "Fleet · 5/14 passed in 241s"
+      1798270082,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798270081,
+      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798268355,
       "Local draft · NFL Big Data Bowl Kaggle Top-5 (#1-#5) push: tracking CV / entry"
     ],
     [
-      1798268200,
-      "Fleet · 4/15 passed in 241s"
-    ],
-    [
-      1798267900,
-      "Fleet · 5/18 passed in 241s"
-    ],
-    [
-      1798267600,
-      "Fleet · 4/14 passed in 241s"
-    ],
-    [
-      1798267300,
-      "Fleet · 5/16 passed in 241s"
-    ],
-    [
-      1798267000,
-      "Fleet · 6/17 passed in 241s"
-    ],
-    [
-      1798266701,
-      "Fleet · 6/16 passed in 242s"
-    ],
-    [
       1798266566,
       "Local draft · Distribution draft (linkedin): not posted"
-    ],
-    [
-      1798266400,
-      "Fleet · 6/16 passed in 241s"
-    ],
-    [
-      1798266100,
-      "Fleet · 7/16 passed in 241s"
-    ],
-    [
-      1798265800,
-      "Fleet · 5/15 passed in 241s"
-    ],
-    [
-      1798265515,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
-      1798265507,
-      "Fleet · 8/18 passed in 248s"
-    ],
-    [
-      1798265205,
-      "Fleet · 8/18 passed in 245s"
-    ],
-    [
-      1798264961,
-      "Fleet Daemon · Started · Five-minute analysis waves"
-    ],
-    [
-      1798264754,
-      "Fleet · 2/12 passed in 241s"
-    ],
-    [
-      1798264454,
-      "Fleet · 2/11 passed in 241s"
-    ],
-    [
-      1798264154,
-      "Fleet · 2/12 passed in 241s"
-    ],
-    [
-      1798263690,
-      "Fleet · 2/11 passed in 241s"
-    ],
-    [
-      1798263397,
-      "Fleet · 2/12 passed in 248s"
     ],
     [
       1798262845,
       "Operations · Report updated"
     ],
     [
-      1798262791,
-      "Fleet · 2/11 passed in 242s"
-    ],
-    [
-      1798262584,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798262491,
-      "Fleet · 2/11 passed in 241s"
-    ],
-    [
-      1798261896,
-      "Fleet · 13/23 passed in 246s"
-    ],
-    [
       1798261751,
       "Local draft · New tool draft: inference-invoice-reconcile"
-    ],
-    [
-      1798261591,
-      "Fleet · 4/16 passed in 241s"
-    ],
-    [
-      1798261300,
-      "Fleet · 7/19 passed in 251s"
     ],
     [
       1798261136,
       "Local draft · New tool draft: llm-judge-agreement"
     ],
     [
-      1798261012,
-      "Fleet · 12/23 passed in 263s"
-    ],
-    [
-      1798260719,
-      "Fleet · 8/18 passed in 270s"
-    ],
-    [
       1798260623,
       "Local draft · New tool draft: n8n-fixture-runner"
-    ],
-    [
-      1798260392,
-      "Fleet · 6/17 passed in 243s"
-    ],
-    [
-      1798260111,
-      "Fleet · 7/17 passed in 261s"
-    ],
-    [
-      1798259792,
-      "Fleet · 15/25 passed in 243s"
     ],
     [
       1798259640,
@@ -192,6 +75,118 @@
     [
       1798259631,
       "Local draft · Distribution draft (linkedin): not posted"
+    ],
+    [
+      1798259629,
+      "Local draft · Distribution draft (reddit): not posted"
+    ],
+    [
+      1798256881,
+      "Local draft · LinkedIn draft: Pull request (open): Show missed questions at the end of practice"
+    ],
+    [
+      1798256858,
+      "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
+    ],
+    [
+      1798252983,
+      "Published · Pull request (open): Show missed questions at the end of practice"
+    ],
+    [
+      1798237161,
+      "Operations · Report updated"
+    ],
+    [
+      1798237059,
+      "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
+    ],
+    [
+      1798236159,
+      "Published · Pull request (open): Make agent-consent-check installable with a command"
+    ],
+    [
+      1798236081,
+      "Local draft · Exam question audit: conflicting keys and repeated options"
+    ],
+    [
+      1798234940,
+      "Operations · Report updated"
+    ],
+    [
+      1798227078,
+      "Operations · Report updated"
+    ],
+    [
+      1798226833,
+      "Kaggle · Santa 2026 submission · LB 123,788 → 123,784"
+    ],
+    [
+      1798226814,
+      "Kaggle · Novartis submission · LB 0.68 → 0.7"
+    ],
+    [
+      1798218792,
+      "Command Center · Report updated"
+    ],
+    [
+      1798217784,
+      "Operations · Report updated"
+    ],
+    [
+      1798217337,
+      "Kaggle · Santa 2026 submission · LB 123,790 → 123,788"
+    ],
+    [
+      1798217279,
+      "Overnight Orchestrator · Report updated"
+    ],
+    [
+      1798217277,
+      "Kaggle · Name That LLM submission · LB 0.519 → 0.774"
+    ],
+    [
+      1798212583,
+      "Fleet upgrade · Report updated"
+    ],
+    [
+      1798211786,
+      "Kaggle competitions · Report updated"
+    ],
+    [
+      1798211155,
+      "Kaggle · Santa 2026 submission · LB 144,018 → 123,790"
+    ],
+    [
+      1798211050,
+      "Kaggle · Name That LLM submission · LB 0.438 → 0.519"
+    ],
+    [
+      1798209867,
+      "Kaggle datasets · Report updated"
+    ],
+    [
+      1798209738,
+      "Repository factory · Report updated"
+    ],
+    [
+      1798209512,
+      "Usage optimizer · Report updated"
+    ],
+    [
+      1798207926,
+      "Codex CLI · Video · Report updated"
+    ],
+    [
+      1798207549,
+      "Claude Code · Kaggle · Report updated"
+    ],
+    [
+      1798205649,
+      "Kaggle · Santa 2026 submission · LB 145,252 → 144,018"
+    ],
+    [
+      1798205220,
+      "Codex CLI · Elections · Report updated"
     ]
   ],
   "missing": []

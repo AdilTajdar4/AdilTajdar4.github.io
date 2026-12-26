@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:06:36.692109+05:00",
+  "generated_at": "2026-12-26T12:28:01.627182+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -4589,7 +4589,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T12:03:09+05:00",
+    "updated_at": "2026-12-26T12:28:01+05:00",
     "current_task": null,
     "published": [
       {
