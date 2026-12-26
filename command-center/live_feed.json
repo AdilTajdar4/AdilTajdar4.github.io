@@ -1,5 +1,5 @@
 {
-  "at": 1798280144,
+  "at": 1798280161,
   "workers": [
     [
       "Kaggle kernel",
@@ -29,7 +29,7 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798277820
+      1798277821
     ],
     [
       "ctx-vault",
@@ -39,7 +39,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798280108
+      1798280109
     ]
   ],
   "metrics": {
@@ -50,11 +50,15 @@
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 122
+    "Fleet tasks today": 125
   },
   "events": [
     [
-      1798280108,
+      1798280156,
+      "Fleet · 3/13 passed in 235s"
+    ],
+    [
+      1798280109,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -118,7 +122,7 @@
       "ctx-vault · Started · Context service"
     ],
     [
-      1798277820,
+      1798277821,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -208,11 +212,9 @@
     [
       1798262845,
       "Operations · Report updated"
-    ],
-    [
-      1798261751,
-      "Local draft · New tool draft: inference-invoice-reconcile"
     ]
   ],
-  "missing": []
+  "missing": [
+    "Kernels"
+  ]
 }
