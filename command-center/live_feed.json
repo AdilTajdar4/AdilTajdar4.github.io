@@ -1,15 +1,30 @@
 {
-  "at": 1798308109,
+  "at": 1798308399,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798306569
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798285084
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798279659
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798296938
+      1798296937
     ],
     [
       "ctx-vault",
       "Context service",
-      1798296938
+      1798296937
     ],
     [
       "Off-Quota Supervisor",
@@ -30,12 +45,16 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 261
+    "Fleet tasks today": 263
   },
   "events": [
     [
-      1798308093,
-      "Fleet · 2/12 passed in 235s"
+      1798308393,
+      "Fleet · 2/11 passed in 235s"
+    ],
+    [
+      1798308109,
+      "Fleet · 2/12 passed in 253s"
     ],
     [
       1798307582,
@@ -56,6 +75,10 @@
     [
       1798306678,
       "Fleet · 2/11 passed in 245s"
+    ],
+    [
+      1798306569,
+      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798306014,
@@ -142,11 +165,11 @@
       "Fleet · 2/14 passed in 243s"
     ],
     [
-      1798296938,
+      1798296937,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798296938,
+      1798296937,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -184,14 +207,6 @@
     [
       1798294571,
       "Fleet · 2/13 passed in 242s"
-    ],
-    [
-      1798293031,
-      "Fleet · 2/11 passed in 254s"
-    ],
-    [
-      1798292719,
-      "Fleet · 2/11 passed in 242s"
     ]
   ],
   "missing": [
