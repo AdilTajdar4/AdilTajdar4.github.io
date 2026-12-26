@@ -1,5 +1,5 @@
 {
-  "at": 1798290098,
+  "at": 1798290298,
   "workers": [
     [
       "Kaggle kernel",
@@ -40,11 +40,6 @@
       "ctx-vault",
       "Context service",
       1798290056
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798290064
     ]
   ],
   "metrics": {
@@ -55,12 +50,12 @@
     "Santa 2026": 123730,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 185
+    "Fleet tasks today": 187
   },
   "events": [
     [
-      1798290064,
-      "Claude Code · Started · Coding session"
+      1798290290,
+      "Fleet · 2/11 passed in 235s"
     ],
     [
       1798290056,
