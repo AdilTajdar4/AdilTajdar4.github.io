@@ -1,6 +1,21 @@
 {
-  "at": 1798279259,
+  "at": 1798279511,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798279454
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798279399
+    ],
+    [
+      "Kaggle kernel",
+      "Novartis",
+      1798279396
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -22,15 +37,31 @@
     "Upvotes": 7,
     "Downloads": 91,
     "Public repos": 12,
-    "Santa 2026": 123784,
+    "Santa 2026": 123736,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
     "Fleet tasks today": 114
   },
   "events": [
     [
-      1798279256,
-      "Fleet · 3/12 passed in 235s"
+      1798279454,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
+      1798279399,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
+      1798279396,
+      "Kaggle kernel · Started · Novartis"
+    ],
+    [
+      1798279344,
+      "Kaggle · Santa 2026 submission · LB 123,784 → 123,736"
+    ],
+    [
+      1798279259,
+      "Fleet · 3/12 passed in 240s"
     ],
     [
       1798278959,
@@ -171,22 +202,6 @@
     [
       1798259631,
       "Local draft · Distribution draft (linkedin): not posted"
-    ],
-    [
-      1798259629,
-      "Local draft · Distribution draft (reddit): not posted"
-    ],
-    [
-      1798256881,
-      "Local draft · LinkedIn draft: Pull request (open): Show missed questions at the end of practice"
-    ],
-    [
-      1798256858,
-      "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
-    ],
-    [
-      1798252983,
-      "Published · Pull request (open): Show missed questions at the end of practice"
     ]
   ],
   "missing": []
