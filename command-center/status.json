@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T16:00:56.032165+05:00",
+  "generated_at": "2026-12-26T16:03:12.191194+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 615,
+    "tasks_completed_today": 617,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 81 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 86,
+      "tasks_today": 87,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 81 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 86
+      "tasks_today": 87
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T16:02:01.362844+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T16:02:01.362844+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T16:00:55.999305+05:00",
       "title": "Generated JSON file",
@@ -5926,8 +5940,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T16:00:05+05:00",
-    "current_task": "csv-doctor: JSON report and a CI check mode",
+    "updated_at": "2026-12-26T16:03:12+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -6053,9 +6067,9 @@
     ],
     "queue": {
       "queued": 14,
-      "running": 1,
+      "running": 0,
       "done": 14,
-      "rejected": 1,
+      "rejected": 2,
       "blocked": 4
     },
     "providers": {
