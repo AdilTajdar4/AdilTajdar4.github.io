@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T11:11:43.285119+05:00",
+  "generated_at": "2026-12-26T11:14:25.946285+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 354,
+    "tasks_completed_today": 357,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -53,7 +53,7 @@
       "focus": "0 verified outputs in the last wave, 30 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 30
+      "tasks_today": 31
     },
     {
       "id": "trend-radar",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 36 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 37,
+      "tasks_today": 38,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 36 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 37
+      "tasks_today": 38
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T11:14:12.437836+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:12:41.997681+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:12:41.997681+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T11:11:43.249647+05:00",
       "title": "Generated JSON file",
@@ -4099,7 +4120,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T11:09:08+05:00",
+    "updated_at": "2026-12-26T11:14:25+05:00",
     "current_task": null,
     "published": [
       {
@@ -4197,7 +4218,7 @@
       }
     ],
     "queue": {
-      "queued": 4,
+      "queued": 7,
       "running": 0,
       "done": 10,
       "rejected": 0,
