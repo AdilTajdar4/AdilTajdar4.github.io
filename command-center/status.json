@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T00:32:58.361344+05:00",
+  "generated_at": "2026-12-27T00:35:12.714516+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 3,
+    "tasks_completed_today": 4,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "1 urgency audits today.",
+      "focus": "2 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 1
+      "tasks_today": 2
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 1 today.",
+      "focus": "1 verified outputs in the last wave, 2 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 1,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 1 today.",
+      "focus": "1 verified outputs in the last wave, 2 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 1
@@ -1501,6 +1501,13 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T00:35:12.680885+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T00:31:18.093765+05:00",
       "title": "Generated JSON file",
       "department": "agent-hunter",
@@ -1523,15 +1530,15 @@
     }
   ],
   "fleet_wave": {
-    "assigned": 12,
+    "assigned": 11,
     "passed": 2,
     "providers": 0,
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-27T00:30:12.691651+05:00",
+    "updated_at": "2026-12-27T00:35:12.683682+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 147,
+    "waves_audited": 148,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -1598,7 +1605,7 @@
         "name": "Public-Interest Trend Radar",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 0
@@ -1621,7 +1628,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 1
+        "today": 2
       },
       {
         "id": "api-auto-healer",
@@ -1631,7 +1638,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 1
+        "today": 2
       }
     ],
     "agents": {
