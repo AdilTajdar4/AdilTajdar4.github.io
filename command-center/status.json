@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T15:20:47.329744+05:00",
+  "generated_at": "2026-12-26T15:20:56.097520+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 590,
-    "live_free_api_providers": 1
+    "tasks_completed_today": 591,
+    "live_free_api_providers": 0
   },
   "departments": [
     {
@@ -12,7 +12,7 @@
       "name": "Kaggle Division",
       "focus": "0 verified outputs in the last wave, 40 today.",
       "agents": 66,
-      "working": 2,
+      "working": 1,
       "tasks_today": 40
     },
     {
@@ -50,7 +50,7 @@
     {
       "id": "github-tools",
       "name": "GitHub & Tools",
-      "focus": "1 verified outputs in the last wave, 45 today.",
+      "focus": "0 verified outputs in the last wave, 45 today.",
       "agents": 0,
       "working": 0,
       "tasks_today": 47
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "72 urgency audits today.",
+      "focus": "73 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 72
+      "tasks_today": 73
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 72 today.",
+      "focus": "1 verified outputs in the last wave, 73 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 78,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 72 today.",
+      "focus": "1 verified outputs in the last wave, 73 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 78
@@ -975,7 +975,7 @@
       "provider": "Gemini",
       "department": "kaggle-division",
       "duty": "Free agent",
-      "status": "working",
+      "status": "idle",
       "tasks_today": 115
     },
     {
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T15:20:56.067290+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T15:17:01.471730+05:00",
       "title": "Generated JSON file",
@@ -5633,14 +5640,14 @@
   ],
   "fleet_wave": {
     "assigned": 13,
-    "passed": 3,
-    "providers": 1,
-    "models": 1
+    "passed": 2,
+    "providers": 0,
+    "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-26T15:15:56.054569+05:00",
+    "updated_at": "2026-12-26T15:20:56.070170+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 75,
+    "waves_audited": 76,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -5656,9 +5663,9 @@
         "id": "github-tools",
         "name": "GitHub & Tools",
         "alert": false,
-        "status": "active",
+        "status": "idle",
         "assigned": 1,
-        "last_wave": 1,
+        "last_wave": 0,
         "last_two_waves": 1,
         "today": 45
       },
@@ -5667,7 +5674,7 @@
         "name": "Kaggle Division",
         "alert": true,
         "status": "idle",
-        "assigned": 3,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 40
@@ -5695,11 +5702,11 @@
       {
         "id": "qa-cross-verification",
         "name": "QA Cross-Verification",
-        "alert": false,
+        "alert": true,
         "status": "idle",
         "assigned": 1,
         "last_wave": 0,
-        "last_two_waves": 1,
+        "last_two_waves": 0,
         "today": 44
       },
       {
@@ -5707,7 +5714,7 @@
         "name": "Public-Interest Trend Radar",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 3,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 61
@@ -5715,11 +5722,11 @@
       {
         "id": "cybersecurity-privacy",
         "name": "Cybersecurity & Privacy",
-        "alert": false,
+        "alert": true,
         "status": "idle",
         "assigned": 1,
         "last_wave": 0,
-        "last_two_waves": 1,
+        "last_two_waves": 0,
         "today": 37
       },
       {
@@ -5730,7 +5737,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 72
+        "today": 73
       },
       {
         "id": "api-auto-healer",
@@ -5740,7 +5747,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 72
+        "today": 73
       }
     ],
     "agents": {

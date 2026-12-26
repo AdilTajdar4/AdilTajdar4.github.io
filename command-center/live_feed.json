@@ -1,5 +1,5 @@
 {
-  "at": 1798280451,
+  "at": 1798280460,
   "workers": [
     [
       "Kaggle kernel",
@@ -40,9 +40,13 @@
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 125
+    "Fleet tasks today": 127
   },
   "events": [
+    [
+      1798280456,
+      "Fleet · 2/13 passed in 235s"
+    ],
     [
       1798280161,
       "Fleet · 3/13 passed in 243s"
@@ -198,11 +202,9 @@
     [
       1798261751,
       "Local draft · New tool draft: inference-invoice-reconcile"
-    ],
-    [
-      1798261136,
-      "Local draft · New tool draft: llm-judge-agreement"
     ]
   ],
-  "missing": []
+  "missing": [
+    "Kernels"
+  ]
 }
