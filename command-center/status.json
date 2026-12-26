@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:56:47.846889+05:00",
+  "generated_at": "2026-12-26T09:58:59.178298+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 275,
+    "tasks_completed_today": 278,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -53,7 +53,7 @@
       "focus": "1 verified outputs in the last wave, 24 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 24
+      "tasks_today": 25
     },
     {
       "id": "trend-radar",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 22 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 22,
+      "tasks_today": 23,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 22 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 22
+      "tasks_today": 23
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T09:58:23.311357+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:57:32.006358+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:57:32.006358+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T09:56:47.817492+05:00",
       "title": "Generated JSON file",
@@ -3546,8 +3567,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T09:55:52+05:00",
-    "current_task": "New tool draft: llm-judge-agreement",
+    "updated_at": "2026-12-26T09:58:59+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -3565,6 +3586,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-26T09:58:56+05:00",
+        "title": "New tool draft: llm-judge-agreement",
+        "stream": "GitHub & AI software",
+        "checks_passed": 31,
+        "url": null
+      },
       {
         "time": "2026-12-26T09:50:23+05:00",
         "title": "New tool draft: n8n-fixture-runner",
@@ -3631,8 +3659,8 @@
     ],
     "queue": {
       "queued": 2,
-      "running": 1,
-      "done": 8,
+      "running": 0,
+      "done": 9,
       "rejected": 0,
       "blocked": 0
     },
