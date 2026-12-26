@@ -1,6 +1,26 @@
 {
-  "at": 1798284814,
+  "at": 1798285114,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798285084
+    ],
+    [
+      "Kaggle kernel",
+      "Name That LLM",
+      1798283371
+    ],
+    [
+      "Kaggle kernel",
+      "Novartis",
+      1798283369
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798279659
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -22,15 +42,27 @@
     "Upvotes": 7,
     "Downloads": 97,
     "Public repos": 12,
-    "Santa 2026": 123735,
+    "Santa 2026": 123731,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 155
+    "Fleet tasks today": 157
   },
   "events": [
     [
-      1798284806,
-      "Fleet · 2/11 passed in 235s"
+      1798285106,
+      "Fleet · 2/15 passed in 235s"
+    ],
+    [
+      1798285084,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
+      1798284814,
+      "Fleet · 2/11 passed in 245s"
+    ],
+    [
+      1798284801,
+      "Kaggle · Santa 2026 submission · LB 123,735 → 123,731"
     ],
     [
       1798284360,
@@ -47,6 +79,14 @@
     [
       1798283460,
       "Fleet · 2/12 passed in 241s"
+    ],
+    [
+      1798283371,
+      "Kaggle kernel · Started · Name That LLM"
+    ],
+    [
+      1798283369,
+      "Kaggle kernel · Started · Novartis"
     ],
     [
       1798283161,
@@ -99,6 +139,10 @@
     [
       1798279860,
       "Fleet · 4/14 passed in 241s"
+    ],
+    [
+      1798279659,
+      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798279560,
@@ -163,33 +207,7 @@
     [
       1798274272,
       "Fleet · 4/16 passed in 240s"
-    ],
-    [
-      1798273972,
-      "Fleet · 4/18 passed in 240s"
-    ],
-    [
-      1798273672,
-      "Fleet · 5/16 passed in 240s"
-    ],
-    [
-      1798273372,
-      "Fleet · 6/17 passed in 240s"
-    ],
-    [
-      1798273072,
-      "Fleet · 6/16 passed in 240s"
-    ],
-    [
-      1798272772,
-      "Fleet · 7/15 passed in 240s"
-    ],
-    [
-      1798272483,
-      "Fleet · 9/18 passed in 252s"
     ]
   ],
-  "missing": [
-    "Kernels"
-  ]
+  "missing": []
 }
