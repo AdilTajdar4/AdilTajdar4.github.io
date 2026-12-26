@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T12:28:01.627182+05:00",
+  "generated_at": "2026-12-26T12:29:39.647720+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 424,
+    "tasks_completed_today": 428,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -37,7 +37,7 @@
       "focus": "0 verified outputs in the last wave, 31 today.",
       "agents": 5,
       "working": 0,
-      "tasks_today": 31
+      "tasks_today": 32
     },
     {
       "id": "apps-ai-software",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 45 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 45
+      "tasks_today": 46
     },
     {
       "id": "qa-cross-verification",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 47 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 48,
+      "tasks_today": 49,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 47 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 48
+      "tasks_today": 49
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T12:29:21.644309+05:00",
+      "title": "Generated JSON file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T12:28:43.291418+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T12:28:02.747015+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T12:28:02.747015+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T12:06:36.660547+05:00",
       "title": "Generated JSON file",
@@ -4589,7 +4617,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T12:28:01+05:00",
+    "updated_at": "2026-12-26T12:29:39+05:00",
     "current_task": null,
     "published": [
       {
@@ -4704,7 +4732,7 @@
       "queued": 11,
       "running": 0,
       "done": 12,
-      "rejected": 0,
+      "rejected": 1,
       "blocked": 0
     },
     "providers": {
