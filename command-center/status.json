@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:45:51.977729+05:00",
+  "generated_at": "2026-12-26T20:46:11.534561+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -6857,8 +6857,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T20:40:57+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-26T20:46:11+05:00",
+    "current_task": "Name That LLM Top-5 push: multi-family stacked CV ensemble",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -6983,8 +6983,8 @@
       }
     ],
     "queue": {
-      "queued": 8,
-      "running": 0,
+      "queued": 7,
+      "running": 1,
       "done": 14,
       "rejected": 6,
       "blocked": 6
