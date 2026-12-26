@@ -1,5 +1,5 @@
 {
-  "at": 1798306014,
+  "at": 1798306430,
   "workers": [
     [
       "Kaggle kernel",
@@ -19,22 +19,22 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798296330
+      1798296716
     ],
     [
       "ctx-vault",
       "Context service",
-      1798296330
+      1798296716
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798298550
+      1798298936
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798305589
+      1798305975
     ]
   ],
   "metrics": {
@@ -49,16 +49,16 @@
   },
   "events": [
     [
-      1798306006,
-      "Fleet · 2/12 passed in 257s"
+      1798306014,
+      "Fleet · 2/12 passed in 266s"
+    ],
+    [
+      1798305975,
+      "Codex CLI · Started · Coding session"
     ],
     [
       1798305595,
       "Fleet · 2/12 passed in 293s"
-    ],
-    [
-      1798305589,
-      "Codex CLI · Started · Coding session"
     ],
     [
       1798305245,
@@ -117,7 +117,7 @@
       "Fleet · 2/12 passed in 250s"
     ],
     [
-      1798298550,
+      1798298936,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -145,20 +145,20 @@
       "Fleet · 2/11 passed in 243s"
     ],
     [
+      1798296716,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798296716,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
       1798296573,
       "Fleet · 2/13 passed in 243s"
     ],
     [
       1798296429,
       "Kaggle · Santa 2026 submission · LB 123,730 → 123,728"
-    ],
-    [
-      1798296330,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798296330,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798296273,
