@@ -1,20 +1,20 @@
 {
-  "at": 1798270183,
+  "at": 1798270250,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798270081
+      1798270082
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798270081
+      1798270082
     ],
     [
       "ctx-vault",
       "Context service",
-      1798270081
+      1798270082
     ]
   ],
   "metrics": {
@@ -29,15 +29,19 @@
   },
   "events": [
     [
-      1798270081,
+      1798270230,
+      "Local draft · Command Center live 5-model usage, status & workload panel"
+    ],
+    [
+      1798270082,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798270081,
+      1798270082,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
-      1798270081,
+      1798270082,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -183,10 +187,6 @@
     [
       1798205649,
       "Kaggle · Santa 2026 submission · LB 145,252 → 144,018"
-    ],
-    [
-      1798205220,
-      "Codex CLI · Elections · Report updated"
     ]
   ],
   "missing": []
