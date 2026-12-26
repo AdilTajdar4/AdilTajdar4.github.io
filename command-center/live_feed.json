@@ -1,6 +1,11 @@
 {
-  "at": 1798286754,
+  "at": 1798286915,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Santa 2026",
+      1798286857
+    ],
     [
       "Kaggle kernel",
       "Kernel execution",
@@ -18,33 +23,28 @@
     ],
     [
       "Kaggle kernel",
-      "Novartis",
-      1798283369
-    ],
-    [
-      "Kaggle kernel",
       "Kernel execution",
       1798279659
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798277971
+      1798277972
     ],
     [
       "ctx-vault",
       "Context service",
-      1798277971
+      1798277972
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798285476
+      1798285477
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798286736
+      1798286737
     ]
   ],
   "metrics": {
@@ -54,16 +54,24 @@
     "Public repos": 12,
     "Santa 2026": 123731,
     "Name That LLM": 0.774,
-    "Novartis": 0.7,
-    "Fleet tasks today": 167
+    "Novartis": 0.73,
+    "Fleet tasks today": 169
   },
   "events": [
+    [
+      1798286906,
+      "Fleet · 2/11 passed in 235s"
+    ],
+    [
+      1798286857,
+      "Kaggle kernel · Started · Santa 2026"
+    ],
     [
       1798286746,
       "Kaggle kernel · Started · Kernel execution"
     ],
     [
-      1798286736,
+      1798286737,
       "Codex CLI · Started · Coding session"
     ],
     [
@@ -83,7 +91,7 @@
       "Fleet · 2/11 passed in 245s"
     ],
     [
-      1798285476,
+      1798285477,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -127,12 +135,12 @@
       "Kaggle kernel · Started · Name That LLM"
     ],
     [
-      1798283369,
-      "Kaggle kernel · Started · Novartis"
-    ],
-    [
       1798283161,
       "Fleet · 2/15 passed in 242s"
+    ],
+    [
+      1798282900,
+      "Kaggle · Novartis submission · LB 0.7 → 0.73"
     ],
     [
       1798282860,
@@ -209,14 +217,6 @@
     [
       1798278359,
       "Fleet · 6/15 passed in 240s"
-    ],
-    [
-      1798278059,
-      "Fleet · 3/12 passed in 240s"
-    ],
-    [
-      1798277971,
-      "ctx-vault · Started · Context service"
     ]
   ],
   "missing": [
