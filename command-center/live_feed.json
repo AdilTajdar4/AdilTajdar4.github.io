@@ -1,5 +1,5 @@
 {
-  "at": 1798261300,
+  "at": 1798261450,
   "workers": [
     [
       "ctx-vault",
@@ -9,7 +9,7 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798256755
+      1798256754
     ],
     [
       "Claude Code",
@@ -19,17 +19,27 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798259628
+      1798259627
     ],
     [
       "ctx-vault",
       "Context service",
-      1798260900
+      1798260899
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798261264
+      1798261354
+    ],
+    [
+      "Claude Code",
+      "Coding session",
+      1798261427
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798261427
     ]
   ],
   "metrics": {
@@ -44,12 +54,20 @@
   },
   "events": [
     [
-      1798261295,
-      "Fleet · 7/19 passed in 244s"
+      1798261427,
+      "Codex CLI · Started · Coding session"
     ],
     [
-      1798261264,
+      1798261427,
+      "Claude Code · Started · Coding session"
+    ],
+    [
+      1798261354,
       "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798261300,
+      "Fleet · 7/19 passed in 251s"
     ],
     [
       1798261136,
@@ -60,7 +78,7 @@
       "Fleet · 12/23 passed in 263s"
     ],
     [
-      1798260900,
+      1798260899,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -100,7 +118,7 @@
       "Local draft · Distribution draft (reddit): not posted"
     ],
     [
-      1798259628,
+      1798259627,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -136,7 +154,7 @@
       "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
     ],
     [
-      1798256755,
+      1798256754,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -194,14 +212,6 @@
     [
       1798235219,
       "Fleet · 11/24 passed in 260s"
-    ],
-    [
-      1798234940,
-      "Operations · Report updated"
-    ],
-    [
-      1798234936,
-      "Fleet · 10/20 passed in 277s"
     ]
   ],
   "missing": []
