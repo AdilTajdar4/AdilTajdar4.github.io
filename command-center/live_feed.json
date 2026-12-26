@@ -1,5 +1,5 @@
 {
-  "at": 1798271283,
+  "at": 1798271290,
   "workers": [
     [
       "Off-Quota Supervisor",
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 17
+    "Fleet tasks today": 20
   },
   "events": [
+    [
+      1798271279,
+      "Fleet · 3/13 passed in 298s"
+    ],
     [
       1798270920,
       "Fleet · 6/16 passed in 241s"
@@ -183,10 +187,6 @@
     [
       1798209867,
       "Kaggle datasets · Report updated"
-    ],
-    [
-      1798209738,
-      "Repository factory · Report updated"
     ]
   ],
   "missing": []
