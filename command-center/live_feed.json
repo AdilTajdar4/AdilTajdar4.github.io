@@ -1,5 +1,5 @@
 {
-  "at": 1798287511,
+  "at": 1798287566,
   "workers": [
     [
       "Kaggle kernel",
@@ -29,12 +29,12 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798277971
+      1798277972
     ],
     [
       "ctx-vault",
       "Context service",
-      1798277971
+      1798277972
     ],
     [
       "Off-Quota Supervisor",
@@ -42,9 +42,9 @@
       1798285477
     ],
     [
-      "Codex CLI",
-      "Kaggle work",
-      1798287448
+      "Claude Code",
+      "Coding session",
+      1798287562
     ]
   ],
   "metrics": {
@@ -59,12 +59,12 @@
   },
   "events": [
     [
-      1798287506,
-      "Fleet · 2/11 passed in 235s"
+      1798287562,
+      "Claude Code · Started · Coding session"
     ],
     [
-      1798287448,
-      "Codex CLI · Started · Kaggle work"
+      1798287511,
+      "Fleet · 2/11 passed in 242s"
     ],
     [
       1798287211,
