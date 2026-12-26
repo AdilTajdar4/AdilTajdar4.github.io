@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T11:58:25.937662+05:00",
+  "generated_at": "2026-12-26T11:59:32.369943+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 413,
+    "tasks_completed_today": 414,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -69,7 +69,7 @@
       "focus": "0 verified outputs in the last wave, 37 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 37
+      "tasks_today": 38
     },
     {
       "id": "shorts-movies-studio",
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T11:59:05.241246+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T11:57:41.970669+05:00",
       "title": "Generated JSON file",
@@ -4512,7 +4519,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T11:58:25+05:00",
+    "updated_at": "2026-12-26T11:59:32+05:00",
     "current_task": null,
     "published": [
       {
@@ -4531,6 +4538,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-26T11:59:15+05:00",
+        "title": "NFL Big Data Bowl Kaggle Top-5 (#1-#5) push: tracking CV / entry",
+        "stream": "Kaggle",
+        "checks_passed": 3,
+        "url": null
+      },
       {
         "time": "2026-12-26T11:29:26+05:00",
         "title": "Distribution draft (linkedin): not posted",
@@ -4617,9 +4631,9 @@
       }
     ],
     "queue": {
-      "queued": 12,
+      "queued": 11,
       "running": 0,
-      "done": 11,
+      "done": 12,
       "rejected": 0,
       "blocked": 0
     },
