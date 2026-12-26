@@ -1,5 +1,5 @@
 {
-  "at": 1798270627,
+  "at": 1798270920,
   "workers": [
     [
       "Off-Quota Supervisor",
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 11
+    "Fleet tasks today": 17
   },
   "events": [
+    [
+      1798270916,
+      "Fleet · 6/16 passed in 235s"
+    ],
     [
       1798270621,
       "Fleet · 5/14 passed in 241s"
@@ -183,10 +187,6 @@
     [
       1798209738,
       "Repository factory · Report updated"
-    ],
-    [
-      1798209512,
-      "Usage optimizer · Report updated"
     ]
   ],
   "missing": []
