@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T13:27:49.089456+05:00",
+  "generated_at": "2026-12-26T13:31:51.767877+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 494,
+    "tasks_completed_today": 498,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "0 verified outputs in the last wave, 45 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 45
+      "tasks_today": 47
     },
     {
       "id": "cybersecurity-privacy",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 57 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 58,
+      "tasks_today": 59,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 57 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 58
+      "tasks_today": 59
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T13:30:32.236030+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T13:29:52.235624+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T13:28:54.351054+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T13:28:54.351054+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T13:27:49.058442+05:00",
       "title": "Generated JSON file",
@@ -5079,8 +5107,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T13:26:46+05:00",
-    "current_task": "Kalyxira Banking/Fintech precision, security & Legal/IP ownership pack",
+    "updated_at": "2026-12-26T13:31:51+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -5205,8 +5233,8 @@
       }
     ],
     "queue": {
-      "queued": 17,
-      "running": 1,
+      "queued": 18,
+      "running": 0,
       "done": 14,
       "rejected": 0,
       "blocked": 0
