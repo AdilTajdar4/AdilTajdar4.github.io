@@ -1,5 +1,5 @@
 {
-  "at": 1798262490,
+  "at": 1798262678,
   "workers": [
     [
       "ctx-vault",
@@ -22,19 +22,14 @@
       1798259627
     ],
     [
-      "Codex CLI",
-      "Coding session",
-      1798262419
-    ],
-    [
       "ctx-vault",
       "Context service",
-      1798262420
+      1798262421
     ],
     [
       "Claude Code",
       "Coding session",
-      1798262449
+      1798262641
     ]
   ],
   "metrics": {
@@ -49,20 +44,16 @@
   },
   "events": [
     [
-      1798262486,
-      "Fleet · 2/11 passed in 235s"
-    ],
-    [
-      1798262449,
+      1798262641,
       "Claude Code · Started · Coding session"
     ],
     [
-      1798262420,
-      "ctx-vault · Started · Context service"
+      1798262491,
+      "Fleet · 2/11 passed in 241s"
     ],
     [
-      1798262419,
-      "Codex CLI · Started · Coding session"
+      1798262421,
+      "ctx-vault · Started · Context service"
     ],
     [
       1798261896,
@@ -207,6 +198,10 @@
     [
       1798236081,
       "Local draft · Exam question audit: conflicting keys and repeated options"
+    ],
+    [
+      1798235800,
+      "Fleet · 13/22 passed in 241s"
     ]
   ],
   "missing": []
