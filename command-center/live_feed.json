@@ -1,15 +1,10 @@
 {
-  "at": 1798281375,
+  "at": 1798281660,
   "workers": [
     [
       "Kaggle kernel",
       "Kernel execution",
       1798279659
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798279399
     ],
     [
       "Kaggle kernel",
@@ -19,27 +14,38 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798277821
+      1798277820
     ],
     [
       "ctx-vault",
       "Context service",
-      1798277821
+      1798277820
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798280109
+      1798281602
     ]
   ],
   "metrics": {
+    "Datasets": 11,
+    "Upvotes": 7,
+    "Downloads": 95,
     "Public repos": 12,
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 133
+    "Fleet tasks today": 135
   },
   "events": [
+    [
+      1798281656,
+      "Fleet · 2/12 passed in 235s"
+    ],
+    [
+      1798281602,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
     [
       1798281357,
       "Fleet · 2/12 passed in 239s"
@@ -61,10 +67,6 @@
       "Fleet · 3/13 passed in 243s"
     ],
     [
-      1798280109,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
       1798279860,
       "Fleet · 4/14 passed in 241s"
     ],
@@ -79,10 +81,6 @@
     [
       1798279546,
       "Kaggle · Santa 2026 submission · LB 123,736 → 123,735"
-    ],
-    [
-      1798279399,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798279396,
@@ -113,11 +111,11 @@
       "Fleet · 3/12 passed in 240s"
     ],
     [
-      1798277821,
+      1798277820,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798277821,
+      1798277820,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -201,7 +199,5 @@
       "Local draft · NFL Big Data Bowl Kaggle Top-5 (#1-#5) push: tracking CV / entry"
     ]
   ],
-  "missing": [
-    "Datasets"
-  ]
+  "missing": []
 }
