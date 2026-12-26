@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T14:57:24.040730+05:00",
+  "generated_at": "2026-12-26T14:59:59.654559+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 572,
+    "tasks_completed_today": 573,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 59 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 61
+      "tasks_today": 62
     },
     {
       "id": "qa-cross-verification",
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T14:58:20.040666+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T14:57:01.372391+05:00",
       "title": "Generated JSON file",
@@ -5625,7 +5632,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T14:57:24+05:00",
+    "updated_at": "2026-12-26T14:59:59+05:00",
     "current_task": null,
     "published": [
       {
@@ -5751,11 +5758,11 @@
       }
     ],
     "queue": {
-      "queued": 18,
+      "queued": 17,
       "running": 0,
       "done": 15,
       "rejected": 0,
-      "blocked": 1
+      "blocked": 2
     },
     "providers": {
       "OpenRouter": "rate limited",
