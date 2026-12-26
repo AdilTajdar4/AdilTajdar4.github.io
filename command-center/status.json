@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T11:34:20.481665+05:00",
+  "generated_at": "2026-12-26T11:35:00.017586+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 386,
+    "tasks_completed_today": 387,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "0 verified outputs in the last wave, 36 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 37
+      "tasks_today": 38
     },
     {
       "id": "cybersecurity-privacy",
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T11:34:40.750857+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T11:34:04.206897+05:00",
       "title": "Generated JSON file",
@@ -4323,7 +4330,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T11:29:53+05:00",
+    "updated_at": "2026-12-26T11:34:59+05:00",
     "current_task": null,
     "published": [
       {
@@ -4428,7 +4435,7 @@
       }
     ],
     "queue": {
-      "queued": 8,
+      "queued": 12,
       "running": 0,
       "done": 11,
       "rejected": 0,
