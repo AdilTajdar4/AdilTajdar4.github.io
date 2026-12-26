@@ -1,10 +1,10 @@
 {
-  "at": 1798278129,
+  "at": 1798278359,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798277610
+      1798277611
     ],
     [
       "Fleet Daemon",
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 98
+    "Fleet tasks today": 104
   },
   "events": [
+    [
+      1798278356,
+      "Fleet · 6/15 passed in 235s"
+    ],
     [
       1798278059,
       "Fleet · 3/12 passed in 240s"
@@ -41,7 +45,7 @@
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
-      1798277610,
+      1798277611,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -183,10 +187,6 @@
     [
       1798236159,
       "Published · Pull request (open): Make agent-consent-check installable with a command"
-    ],
-    [
-      1798236081,
-      "Local draft · Exam question audit: conflicting keys and repeated options"
     ]
   ],
   "missing": []
