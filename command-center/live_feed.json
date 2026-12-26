@@ -1,20 +1,20 @@
 {
-  "at": 1798271290,
+  "at": 1798271960,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798270082
+      1798270723
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798270082
+      1798270723
     ],
     [
       "ctx-vault",
       "Context service",
-      1798270082
+      1798270723
     ]
   ],
   "metrics": {
@@ -29,12 +29,24 @@
   },
   "events": [
     [
-      1798271279,
-      "Fleet · 3/13 passed in 298s"
+      1798271290,
+      "Fleet · 3/13 passed in 311s"
     ],
     [
       1798270920,
       "Fleet · 6/16 passed in 241s"
+    ],
+    [
+      1798270723,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798270723,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798270723,
+      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798270621,
@@ -51,18 +63,6 @@
     [
       1798270230,
       "Local draft · Command Center live 5-model usage, status & workload panel"
-    ],
-    [
-      1798270082,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798270082,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
-      1798270082,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798268355,
