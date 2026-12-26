@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:28:46.587383+05:00",
+  "generated_at": "2026-12-26T11:29:53.318228+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -4274,7 +4274,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T11:28:46+05:00",
+    "updated_at": "2026-12-26T11:29:53+05:00",
     "current_task": null,
     "published": [
       {
@@ -4293,6 +4293,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-26T11:29:26+05:00",
+        "title": "Distribution draft (linkedin): not posted",
+        "stream": "Local drafts",
+        "checks_passed": 1,
+        "url": null
+      },
       {
         "time": "2026-12-26T10:09:11+05:00",
         "title": "New tool draft: inference-invoice-reconcile",
@@ -4372,9 +4379,9 @@
       }
     ],
     "queue": {
-      "queued": 9,
+      "queued": 8,
       "running": 0,
-      "done": 10,
+      "done": 11,
       "rejected": 0,
       "blocked": 0
     },
