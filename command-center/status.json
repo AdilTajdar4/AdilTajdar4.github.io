@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T16:43:48.629664+05:00",
+  "generated_at": "2026-12-26T16:48:26.689907+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 639,
+    "tasks_completed_today": 642,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,27 +82,27 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "89 urgency audits today.",
+      "focus": "90 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 89
+      "tasks_today": 90
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 89 today.",
+      "focus": "1 verified outputs in the last wave, 90 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 94,
+      "tasks_today": 95,
       "target": 500
     },
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 89 today.",
+      "focus": "1 verified outputs in the last wave, 90 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 94
+      "tasks_today": 95
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T16:48:26.629560+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T16:44:32.003702+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T16:44:32.003702+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T16:43:26.627566+05:00",
       "title": "Generated JSON file",
@@ -5975,15 +5996,15 @@
     }
   ],
   "fleet_wave": {
-    "assigned": 13,
+    "assigned": 11,
     "passed": 2,
     "providers": 0,
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-26T16:43:26.628096+05:00",
+    "updated_at": "2026-12-26T16:48:26.633914+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 92,
+    "waves_audited": 93,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -6000,7 +6021,7 @@
         "name": "GitHub & Tools",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 45
@@ -6010,7 +6031,7 @@
         "name": "Kaggle Division",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 40
@@ -6050,7 +6071,7 @@
         "name": "Public-Interest Trend Radar",
         "alert": true,
         "status": "idle",
-        "assigned": 3,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 61
@@ -6073,7 +6094,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 89
+        "today": 90
       },
       {
         "id": "api-auto-healer",
@@ -6083,7 +6104,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 89
+        "today": 90
       }
     ],
     "agents": {

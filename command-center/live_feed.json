@@ -1,5 +1,5 @@
 {
-  "at": 1798285434,
+  "at": 1798285714,
   "workers": [
     [
       "Kaggle kernel",
@@ -34,7 +34,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798281753
+      1798285477
     ]
   ],
   "metrics": {
@@ -45,9 +45,17 @@
     "Santa 2026": 123731,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 159
+    "Fleet tasks today": 161
   },
   "events": [
+    [
+      1798285706,
+      "Fleet · 2/11 passed in 235s"
+    ],
+    [
+      1798285477,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
     [
       1798285413,
       "Fleet · 2/13 passed in 243s"
@@ -111,10 +119,6 @@
     [
       1798281960,
       "Fleet · 2/11 passed in 241s"
-    ],
-    [
-      1798281753,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798281660,
@@ -203,13 +207,7 @@
     [
       1798274872,
       "Fleet · 6/24 passed in 240s"
-    ],
-    [
-      1798274572,
-      "Fleet · 5/16 passed in 240s"
     ]
   ],
-  "missing": [
-    "Kernels"
-  ]
+  "missing": []
 }
