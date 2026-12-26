@@ -1,5 +1,5 @@
 {
-  "at": 1798260392,
+  "at": 1798260582,
   "workers": [
     [
       "ctx-vault",
@@ -24,27 +24,12 @@
     [
       "Claude Code",
       "Coding session",
-      1798260158
+      1798260250
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798260158
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798260249
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798260310
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798260378
+      1798260379
     ],
     [
       "ctx-vault",
@@ -52,29 +37,9 @@
       1798260385
     ],
     [
-      "ctx-vault",
-      "Context service",
-      1798260387
-    ],
-    [
-      "ctx-vault",
-      "Context service",
-      1798260387
-    ],
-    [
-      "ctx-vault",
-      "Context service",
-      1798260387
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798260387
-    ],
-    [
       "Codex CLI",
       "Coding session",
-      1798260387
+      1798260539
     ]
   ],
   "metrics": {
@@ -89,51 +54,23 @@
   },
   "events": [
     [
-      1798260388,
-      "Fleet · 6/17 passed in 237s"
-    ],
-    [
-      1798260387,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798260387,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798260387,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798260387,
+      1798260539,
       "Codex CLI · Started · Coding session"
     ],
     [
-      1798260387,
-      "Claude Code · Started · Coding session"
+      1798260392,
+      "Fleet · 6/17 passed in 243s"
     ],
     [
       1798260385,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798260378,
+      1798260379,
       "Codex CLI · Started · Coding session"
     ],
     [
-      1798260310,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798260249,
-      "Claude Code · Started · Coding session"
-    ],
-    [
-      1798260158,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798260158,
+      1798260250,
       "Claude Code · Started · Coding session"
     ],
     [
@@ -247,6 +184,34 @@
     [
       1798235800,
       "Fleet · 13/22 passed in 241s"
+    ],
+    [
+      1798235529,
+      "Fleet · 9/21 passed in 270s"
+    ],
+    [
+      1798235219,
+      "Fleet · 11/24 passed in 260s"
+    ],
+    [
+      1798234940,
+      "Operations · Report updated"
+    ],
+    [
+      1798234936,
+      "Fleet · 10/20 passed in 277s"
+    ],
+    [
+      1798231240,
+      "Fleet · 18/29 passed in 240s"
+    ],
+    [
+      1798230958,
+      "Fleet · 18/28 passed in 257s"
+    ],
+    [
+      1798227078,
+      "Operations · Report updated"
     ]
   ],
   "missing": []
