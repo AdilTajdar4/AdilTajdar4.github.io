@@ -1,5 +1,5 @@
 {
-  "at": 1798270324,
+  "at": 1798270621,
   "workers": [
     [
       "Off-Quota Supervisor",
@@ -25,12 +25,16 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 6
+    "Fleet tasks today": 11
   },
   "events": [
     [
-      1798270316,
-      "Fleet · 6/16 passed in 235s"
+      1798270616,
+      "Fleet · 5/14 passed in 235s"
+    ],
+    [
+      1798270324,
+      "Fleet · 6/16 passed in 244s"
     ],
     [
       1798270298,
@@ -183,10 +187,6 @@
     [
       1798209512,
       "Usage optimizer · Report updated"
-    ],
-    [
-      1798207926,
-      "Codex CLI · Video · Report updated"
     ]
   ],
   "missing": []
