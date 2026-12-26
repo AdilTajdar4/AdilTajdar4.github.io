@@ -1,10 +1,10 @@
 {
-  "at": 1798259661,
+  "at": 1798259792,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242152
+      1798242153
     ],
     [
       "Fleet Daemon",
@@ -30,31 +30,6 @@
       "ctx-vault",
       "Context service",
       1798259651
-    ],
-    [
-      "ctx-vault",
-      "Context service",
-      1798259659
-    ],
-    [
-      "ctx-vault",
-      "Context service",
-      1798259659
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798259659
-    ],
-    [
-      "ctx-vault",
-      "Context service",
-      1798259659
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798259659
     ]
   ],
   "metrics": {
@@ -65,28 +40,12 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 205
+    "Fleet tasks today": 220
   },
   "events": [
     [
-      1798259659,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798259659,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798259659,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798259659,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798259659,
-      "Claude Code · Started · Coding session"
+      1798259788,
+      "Fleet · 15/25 passed in 237s"
     ],
     [
       1798259651,
@@ -165,7 +124,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242152,
+      1798242153,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -227,6 +186,22 @@
     [
       1798227078,
       "Operations · Report updated"
+    ],
+    [
+      1798227073,
+      "Fleet · 26/34 passed in 250s"
+    ],
+    [
+      1798226833,
+      "Kaggle · Santa 2026 submission · LB 123,788 → 123,784"
+    ],
+    [
+      1798226814,
+      "Kaggle · Novartis submission · LB 0.68 → 0.7"
+    ],
+    [
+      1798223403,
+      "Fleet · 19/28 passed in 241s"
     ]
   ],
   "missing": []
