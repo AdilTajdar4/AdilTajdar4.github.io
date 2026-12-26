@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T12:30:46.296601+05:00",
+  "generated_at": "2026-12-26T12:31:52.683699+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 429,
+    "tasks_completed_today": 430,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 39 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 39
+      "tasks_today": 40
     },
     {
       "id": "cybersecurity-privacy",
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T12:31:22.056782+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T12:30:39.959800+05:00",
       "title": "Generated JSON file",
@@ -4624,7 +4631,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T12:30:46+05:00",
+    "updated_at": "2026-12-26T12:31:52+05:00",
     "current_task": null,
     "published": [
       {
@@ -4643,6 +4650,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-26T12:31:38+05:00",
+        "title": "Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission",
+        "stream": "Kaggle",
+        "checks_passed": 3,
+        "url": null
+      },
       {
         "time": "2026-12-26T12:30:30+05:00",
         "title": "Command Center live 5-model usage, status & workload panel",
@@ -4743,9 +4757,9 @@
       }
     ],
     "queue": {
-      "queued": 10,
+      "queued": 9,
       "running": 0,
-      "done": 13,
+      "done": 14,
       "rejected": 1,
       "blocked": 0
     },
