@@ -1,5 +1,5 @@
 {
-  "at": 1798272277,
+  "at": 1798272483,
   "workers": [
     [
       "Fleet Daemon",
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 27
+    "Fleet tasks today": 36
   },
   "events": [
+    [
+      1798272480,
+      "Fleet · 9/18 passed in 247s"
+    ],
     [
       1798272172,
       "Fleet · 7/17 passed in 240s"
@@ -183,10 +187,6 @@
     [
       1798211155,
       "Kaggle · Santa 2026 submission · LB 144,018 → 123,790"
-    ],
-    [
-      1798211050,
-      "Kaggle · Name That LLM submission · LB 0.438 → 0.519"
     ]
   ],
   "missing": []
