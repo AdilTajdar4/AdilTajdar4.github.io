@@ -1,6 +1,11 @@
 {
-  "at": 1798297854,
+  "at": 1798297944,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798297867
+    ],
     [
       "Kaggle kernel",
       "Kernel execution",
@@ -54,8 +59,12 @@
   },
   "events": [
     [
-      1798297849,
-      "Fleet · 2/16 passed in 235s"
+      1798297867,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
+      1798297854,
+      "Fleet · 2/16 passed in 242s"
     ],
     [
       1798297766,
@@ -208,10 +217,6 @@
     [
       1798285413,
       "Fleet · 2/13 passed in 243s"
-    ],
-    [
-      1798285114,
-      "Fleet · 2/15 passed in 245s"
     ]
   ],
   "missing": [
