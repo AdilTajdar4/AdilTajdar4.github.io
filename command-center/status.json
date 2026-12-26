@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:30:56.027051+05:00",
+  "generated_at": "2026-12-26T15:31:02.286527+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -5800,7 +5800,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T15:25:53+05:00",
+    "updated_at": "2026-12-26T15:31:00+05:00",
     "current_task": "Kalyxira own native standard libraries & Universal App Integration Hub (kx.connect)",
     "published": [
       {
@@ -5934,7 +5934,7 @@
     },
     "providers": {
       "OpenRouter": "rate limited",
-      "Gemini": "rate limited",
+      "Gemini": "up",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
       "Mistral": "needs owner"
