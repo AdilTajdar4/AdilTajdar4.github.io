@@ -1,5 +1,5 @@
 {
-  "at": 1798268376,
+  "at": 1798268500,
   "workers": [
     [
       "ctx-vault",
@@ -9,12 +9,12 @@
     [
       "ctx-vault",
       "Context service",
-      1798262585
+      1798262584
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798264962
+      1798264961
     ],
     [
       "Off-Quota Supervisor",
@@ -30,9 +30,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 355
+    "Fleet tasks today": 360
   },
   "events": [
+    [
+      1798268496,
+      "Fleet · 5/14 passed in 235s"
+    ],
     [
       1798268355,
       "Local draft · NFL Big Data Bowl Kaggle Top-5 (#1-#5) push: tracking CV / entry"
@@ -90,7 +94,7 @@
       "Fleet · 8/18 passed in 245s"
     ],
     [
-      1798264962,
+      1798264961,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -122,7 +126,7 @@
       "Fleet · 2/11 passed in 242s"
     ],
     [
-      1798262585,
+      1798262584,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -188,10 +192,6 @@
     [
       1798259629,
       "Local draft · Distribution draft (reddit): not posted"
-    ],
-    [
-      1798259509,
-      "Fleet · 11/22 passed in 260s"
     ]
   ],
   "missing": []
