@@ -1,15 +1,15 @@
 {
-  "at": 1798259968,
+  "at": 1798260111,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242152
+      1798242153
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798256754
+      1798256755
     ],
     [
       "Claude Code",
@@ -19,7 +19,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798259627
+      1798259628
     ],
     [
       "ctx-vault",
@@ -35,9 +35,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 220
+    "Fleet tasks today": 227
   },
   "events": [
+    [
+      1798260106,
+      "Fleet · 7/17 passed in 255s"
+    ],
     [
       1798259792,
       "Fleet · 15/25 passed in 243s"
@@ -63,7 +67,7 @@
       "Local draft · Distribution draft (reddit): not posted"
     ],
     [
-      1798259627,
+      1798259628,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -99,7 +103,7 @@
       "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
     ],
     [
-      1798256754,
+      1798256755,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -115,7 +119,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242152,
+      1798242153,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -193,10 +197,6 @@
     [
       1798223403,
       "Fleet · 19/28 passed in 241s"
-    ],
-    [
-      1798223162,
-      "Fleet · 10/15 passed in 306s"
     ]
   ],
   "missing": []
