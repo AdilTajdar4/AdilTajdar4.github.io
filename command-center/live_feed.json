@@ -1,16 +1,6 @@
 {
-  "at": 1798310524,
+  "at": 1798310563,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798306569
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798285084
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -29,7 +19,7 @@
     [
       "Codex CLI",
       "Coding session",
-      1798310254
+      1798310255
     ]
   ],
   "metrics": {
@@ -44,7 +34,7 @@
   },
   "events": [
     [
-      1798310254,
+      1798310255,
       "Codex CLI · Started · Coding session"
     ],
     [
@@ -74,10 +64,6 @@
     [
       1798306678,
       "Fleet · 2/11 passed in 245s"
-    ],
-    [
-      1798306569,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798306014,
@@ -202,6 +188,10 @@
     [
       1798295072,
       "Fleet · 2/12 passed in 243s"
+    ],
+    [
+      1798294571,
+      "Fleet · 2/13 passed in 242s"
     ]
   ],
   "missing": [
