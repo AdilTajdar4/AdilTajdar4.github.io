@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:48:26.689907+05:00",
+  "generated_at": "2026-12-26T16:49:07.459926+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -6115,8 +6115,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T16:43:48+05:00",
-    "current_task": "Name That LLM Top-5 push: multi-family stacked CV ensemble",
+    "updated_at": "2026-12-26T16:49:07+05:00",
+    "current_task": "Kalyxira Phase 2b: kx-ai free-API router, privacy guard & website",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -6241,10 +6241,10 @@
       }
     ],
     "queue": {
-      "queued": 12,
-      "running": 2,
+      "queued": 14,
+      "running": 1,
       "done": 14,
-      "rejected": 2,
+      "rejected": 1,
       "blocked": 4
     },
     "providers": {
