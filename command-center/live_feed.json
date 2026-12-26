@@ -1,6 +1,21 @@
 {
-  "at": 1798281357,
+  "at": 1798281375,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798279659
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798279399
+    ],
+    [
+      "Kaggle kernel",
+      "Novartis",
+      1798279396
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -26,8 +41,8 @@
   },
   "events": [
     [
-      1798281356,
-      "Fleet · 2/12 passed in 235s"
+      1798281357,
+      "Fleet · 2/12 passed in 239s"
     ],
     [
       1798281059,
@@ -54,12 +69,24 @@
       "Fleet · 4/14 passed in 241s"
     ],
     [
+      1798279659,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
       1798279560,
       "Fleet · 4/15 passed in 241s"
     ],
     [
       1798279546,
       "Kaggle · Santa 2026 submission · LB 123,736 → 123,735"
+    ],
+    [
+      1798279399,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
+      1798279396,
+      "Kaggle kernel · Started · Novartis"
     ],
     [
       1798279344,
@@ -172,22 +199,9 @@
     [
       1798268355,
       "Local draft · NFL Big Data Bowl Kaggle Top-5 (#1-#5) push: tracking CV / entry"
-    ],
-    [
-      1798266566,
-      "Local draft · Distribution draft (linkedin): not posted"
-    ],
-    [
-      1798262845,
-      "Operations · Report updated"
-    ],
-    [
-      1798261751,
-      "Local draft · New tool draft: inference-invoice-reconcile"
     ]
   ],
   "missing": [
-    "Datasets",
-    "Kernels"
+    "Datasets"
   ]
 }
