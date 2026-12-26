@@ -1,31 +1,6 @@
 {
-  "at": 1798303445,
+  "at": 1798303454,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798303413
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798297867
-    ],
-    [
-      "Kaggle kernel",
-      "Name That LLM",
-      1798301478
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798285084
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798279659
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -44,7 +19,7 @@
     [
       "Codex CLI",
       "Coding session",
-      1798303360
+      1798303361
     ]
   ],
   "metrics": {
@@ -59,15 +34,11 @@
   },
   "events": [
     [
-      1798303439,
-      "Fleet · 2/12 passed in 235s"
+      1798303445,
+      "Fleet · 2/12 passed in 244s"
     ],
     [
-      1798303413,
-      "Kaggle kernel · Started · Kernel execution"
-    ],
-    [
-      1798303360,
+      1798303361,
       "Codex CLI · Started · Coding session"
     ],
     [
@@ -77,10 +48,6 @@
     [
       1798302845,
       "Fleet · 2/11 passed in 244s"
-    ],
-    [
-      1798301478,
-      "Kaggle kernel · Started · Name That LLM"
     ],
     [
       1798299958,
@@ -105,10 +72,6 @@
     [
       1798298155,
       "Fleet · 2/12 passed in 244s"
-    ],
-    [
-      1798297867,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798297854,
@@ -217,6 +180,18 @@
     [
       1798287811,
       "Fleet · 2/11 passed in 242s"
+    ],
+    [
+      1798287511,
+      "Fleet · 2/11 passed in 242s"
+    ],
+    [
+      1798287211,
+      "Fleet · 2/13 passed in 242s"
+    ],
+    [
+      1798286915,
+      "Fleet · 2/11 passed in 246s"
     ]
   ],
   "missing": [
