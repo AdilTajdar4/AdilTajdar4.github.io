@@ -1,35 +1,30 @@
 {
-  "at": 1798257143,
+  "at": 1798258469,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798240706
+      1798241738
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798255308
+      1798256339
     ],
     [
       "Claude Code",
       "Coding session",
-      1798255468
+      1798256499
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798255782
+      1798256814
     ],
     [
       "ctx-vault",
       "Context service",
-      1798256712
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798256953
+      1798257744
     ]
   ],
   "metrics": {
@@ -44,12 +39,12 @@
   },
   "events": [
     [
-      1798257140,
-      "Fleet · 16/26 passed in 235s"
+      1798257744,
+      "ctx-vault · Started · Context service"
     ],
     [
-      1798256953,
-      "Codex CLI · Started · Coding session"
+      1798257143,
+      "Fleet · 16/26 passed in 240s"
     ],
     [
       1798256902,
@@ -64,19 +59,15 @@
       "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
     ],
     [
-      1798256712,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798255782,
+      1798256814,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
-      1798255468,
+      1798256499,
       "Claude Code · Started · Coding session"
     ],
     [
-      1798255308,
+      1798256339,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -92,7 +83,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798240706,
+      1798241738,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -202,6 +193,10 @@
     [
       1798217784,
       "Operations · Report updated"
+    ],
+    [
+      1798217434,
+      "Fleet · 38/38 passed in 177s"
     ]
   ],
   "missing": []
