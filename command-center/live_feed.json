@@ -1,26 +1,6 @@
 {
-  "at": 1798299354,
+  "at": 1798299364,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798297867
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798286746
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798285084
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798279659
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -45,9 +25,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 223
+    "Fleet tasks today": 225
   },
   "events": [
+    [
+      1798299351,
+      "Fleet · 2/12 passed in 235s"
+    ],
     [
       1798298471,
       "Fleet · 2/11 passed in 259s"
@@ -55,10 +39,6 @@
     [
       1798298155,
       "Fleet · 2/12 passed in 244s"
-    ],
-    [
-      1798297867,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798297854,
@@ -185,10 +165,6 @@
       "Fleet · 2/11 passed in 246s"
     ],
     [
-      1798286746,
-      "Kaggle kernel · Started · Kernel execution"
-    ],
-    [
       1798286611,
       "Fleet · 2/17 passed in 242s"
     ],
@@ -207,6 +183,10 @@
     [
       1798285413,
       "Fleet · 2/13 passed in 243s"
+    ],
+    [
+      1798285114,
+      "Fleet · 2/15 passed in 245s"
     ]
   ],
   "missing": [
