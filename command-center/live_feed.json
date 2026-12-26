@@ -1,5 +1,5 @@
 {
-  "at": 1798274832,
+  "at": 1798274872,
   "workers": [
     [
       "Fleet Daemon",
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 73
+    "Fleet tasks today": 79
   },
   "events": [
+    [
+      1798274869,
+      "Fleet · 6/24 passed in 235s"
+    ],
     [
       1798274572,
       "Fleet · 5/16 passed in 240s"
@@ -183,10 +187,6 @@
     [
       1798226814,
       "Kaggle · Novartis submission · LB 0.68 → 0.7"
-    ],
-    [
-      1798218792,
-      "Command Center · Report updated"
     ]
   ],
   "missing": []
