@@ -1,5 +1,5 @@
 {
-  "at": 1798266903,
+  "at": 1798267000,
   "workers": [
     [
       "ctx-vault",
@@ -30,9 +30,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 331
+    "Fleet tasks today": 337
   },
   "events": [
+    [
+      1798266996,
+      "Fleet · 6/17 passed in 235s"
+    ],
     [
       1798266701,
       "Fleet · 6/16 passed in 242s"
@@ -188,10 +192,6 @@
     [
       1798256881,
       "Local draft · LinkedIn draft: Pull request (open): Show missed questions at the end of practice"
-    ],
-    [
-      1798256858,
-      "Local draft · MCP tool schema benchmark: EDA notebook (private on Kaggle)"
     ]
   ],
   "missing": []
