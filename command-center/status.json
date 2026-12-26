@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T16:13:26.223124+05:00",
+  "generated_at": "2026-12-26T16:15:56.050540+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 623,
+    "tasks_completed_today": 624,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "83 urgency audits today.",
+      "focus": "84 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 83
+      "tasks_today": 84
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 83 today.",
+      "focus": "1 verified outputs in the last wave, 84 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 89,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 83 today.",
+      "focus": "1 verified outputs in the last wave, 84 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 89
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T16:15:56.019075+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T16:12:01.395880+05:00",
       "title": "Generated JSON file",
@@ -5869,9 +5876,9 @@
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-26T16:10:56.072525+05:00",
+    "updated_at": "2026-12-26T16:15:56.023563+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 86,
+    "waves_audited": 87,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -5908,7 +5915,7 @@
         "name": "Websites Management",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 40
@@ -5918,7 +5925,7 @@
         "name": "Legal Publicity",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 48
@@ -5961,7 +5968,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 83
+        "today": 84
       },
       {
         "id": "api-auto-healer",
@@ -5971,7 +5978,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 83
+        "today": 84
       }
     ],
     "agents": {

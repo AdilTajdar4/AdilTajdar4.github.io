@@ -1,5 +1,5 @@
 {
-  "at": 1798283611,
+  "at": 1798283760,
   "workers": [
     [
       "Kaggle kernel",
@@ -13,23 +13,18 @@
     ],
     [
       "Kaggle kernel",
-      "Santa 2026",
-      1798283368
-    ],
-    [
-      "Kaggle kernel",
       "Kernel execution",
       1798279659
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798277820
+      1798277821
     ],
     [
       "ctx-vault",
       "Context service",
-      1798277820
+      1798277821
     ],
     [
       "Off-Quota Supervisor",
@@ -45,9 +40,13 @@
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 147
+    "Fleet tasks today": 149
   },
   "events": [
+    [
+      1798283756,
+      "Fleet · 2/12 passed in 235s"
+    ],
     [
       1798283460,
       "Fleet · 2/12 passed in 241s"
@@ -59,10 +58,6 @@
     [
       1798283369,
       "Kaggle kernel · Started · Novartis"
-    ],
-    [
-      1798283368,
-      "Kaggle kernel · Started · Santa 2026"
     ],
     [
       1798283161,
@@ -153,11 +148,11 @@
       "Fleet · 3/12 passed in 240s"
     ],
     [
-      1798277820,
+      1798277821,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798277820,
+      1798277821,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
