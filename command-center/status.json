@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T07:43:22.729964+05:00",
+  "generated_at": "2026-12-26T08:47:37.254031+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 169,
+    "tasks_completed_today": 174,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 17 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 18
+      "tasks_today": 19
     },
     {
       "id": "cybersecurity-privacy",
@@ -45,7 +45,7 @@
       "focus": "1 verified outputs in the last wave, 15 today.",
       "agents": 7,
       "working": 0,
-      "tasks_today": 15
+      "tasks_today": 16
     },
     {
       "id": "github-tools",
@@ -53,7 +53,7 @@
       "focus": "2 verified outputs in the last wave, 15 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 15
+      "tasks_today": 16
     },
     {
       "id": "trend-radar",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 18 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 18
+      "tasks_today": 19
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "2 verified outputs in the last wave, 17 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 17
+      "tasks_today": 18
     },
     {
       "id": "shorts-movies-studio",
@@ -1501,6 +1501,41 @@
   ],
   "activity": [
     {
+      "time": "2026-12-26T07:44:30.593450+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T07:44:13.106287+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T07:44:00.374886+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T07:43:40.951777+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T07:43:27.088392+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-26T07:43:17.644798+05:00",
       "title": "Generated JSON file",
       "department": "legal-publicity",
@@ -2804,8 +2839,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T07:43:22+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-26T08:47:37+05:00",
+    "current_task": "MCP tool schema benchmark: EDA notebook",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2839,8 +2874,8 @@
       }
     ],
     "queue": {
-      "queued": 5,
-      "running": 0,
+      "queued": 4,
+      "running": 1,
       "done": 2,
       "rejected": 0,
       "blocked": 0
@@ -2852,6 +2887,6 @@
       "Cohere": "up",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 251
+    "host_paused_minutes_24h": 312
   }
 }

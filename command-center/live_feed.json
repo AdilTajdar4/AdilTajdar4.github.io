@@ -1,41 +1,36 @@
 {
-  "at": 1798253006,
+  "at": 1798256860,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798237052
+      1798240706
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798251654
+      1798255307
     ],
     [
       "Claude Code",
       "Coding session",
-      1798251814
+      1798255467
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798252128
+      1798255782
     ],
     [
       "ctx-vault",
       "Context service",
-      1798252996
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798253004
+      1798256712
     ]
   ],
   "metrics": {
     "Datasets": 9,
     "Upvotes": 7,
-    "Downloads": 76,
+    "Downloads": 80,
     "Public repos": 11,
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
@@ -44,12 +39,20 @@
   },
   "events": [
     [
-      1798253004,
+      1798256712,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798255782,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798255467,
       "Claude Code · Started · Coding session"
     ],
     [
-      1798252996,
-      "ctx-vault · Started · Context service"
+      1798255307,
+      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798252983,
@@ -64,16 +67,8 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798252128,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
-      1798251814,
-      "Claude Code · Started · Coding session"
-    ],
-    [
-      1798251654,
-      "Fleet Daemon · Started · Five-minute analysis waves"
+      1798240706,
+      "ctx-vault · Started · Context service"
     ],
     [
       1798237179,
@@ -86,10 +81,6 @@
     [
       1798237059,
       "Local draft · LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command"
-    ],
-    [
-      1798237052,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798236890,
@@ -202,6 +193,10 @@
     [
       1798217277,
       "Kaggle · Name That LLM submission · LB 0.519 → 0.774"
+    ],
+    [
+      1798217209,
+      "Fleet · 22/38 passed in 253s"
     ]
   ],
   "missing": []
