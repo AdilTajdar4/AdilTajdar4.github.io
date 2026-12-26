@@ -1,5 +1,5 @@
 {
-  "at": 1798289293,
+  "at": 1798289311,
   "workers": [
     [
       "Kaggle kernel",
@@ -10,21 +10,6 @@
       "Kaggle kernel",
       "Kernel execution",
       1798286746
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798285084
-    ],
-    [
-      "Kaggle kernel",
-      "Name That LLM",
-      1798283371
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798279659
     ],
     [
       "Fleet Daemon",
@@ -39,7 +24,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798285476
+      1798285477
     ]
   ],
   "metrics": {
@@ -50,9 +35,13 @@
     "Santa 2026": 123731,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 183
+    "Fleet tasks today": 185
   },
   "events": [
+    [
+      1798289306,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798289011,
       "Fleet · 2/11 passed in 242s"
@@ -110,7 +99,7 @@
       "Fleet · 2/11 passed in 245s"
     ],
     [
-      1798285476,
+      1798285477,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -120,10 +109,6 @@
     [
       1798285114,
       "Fleet · 2/15 passed in 245s"
-    ],
-    [
-      1798285084,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798284814,
@@ -148,10 +133,6 @@
     [
       1798283460,
       "Fleet · 2/12 passed in 241s"
-    ],
-    [
-      1798283371,
-      "Kaggle kernel · Started · Name That LLM"
     ],
     [
       1798283161,
@@ -206,12 +187,16 @@
       "Fleet · 4/14 passed in 241s"
     ],
     [
-      1798279659,
-      "Kaggle kernel · Started · Kernel execution"
-    ],
-    [
       1798279560,
       "Fleet · 4/15 passed in 241s"
+    ],
+    [
+      1798279546,
+      "Kaggle · Santa 2026 submission · LB 123,736 → 123,735"
+    ],
+    [
+      1798279344,
+      "Kaggle · Santa 2026 submission · LB 123,784 → 123,736"
     ]
   ],
   "missing": [
