@@ -1,5 +1,5 @@
 {
-  "at": 1798294314,
+  "at": 1798294571,
   "workers": [
     [
       "Kaggle kernel",
@@ -22,11 +22,6 @@
       1798279659
     ],
     [
-      "Off-Quota Supervisor",
-      "Verified task queue",
-      1798292772
-    ],
-    [
       "Fleet Daemon",
       "Five-minute analysis waves",
       1798292772
@@ -35,6 +30,16 @@
       "ctx-vault",
       "Context service",
       1798292772
+    ],
+    [
+      "Off-Quota Supervisor",
+      "Verified task queue",
+      1798294461
+    ],
+    [
+      "Claude Code",
+      "Coding session",
+      1798294461
     ]
   ],
   "metrics": {
@@ -45,9 +50,21 @@
     "Santa 2026": 123730,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 197
+    "Fleet tasks today": 199
   },
   "events": [
+    [
+      1798294566,
+      "Fleet · 2/13 passed in 235s"
+    ],
+    [
+      1798294461,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798294461,
+      "Claude Code · Started · Coding session"
+    ],
     [
       1798293031,
       "Fleet · 2/11 passed in 254s"
@@ -55,10 +72,6 @@
     [
       1798292772,
       "ctx-vault · Started · Context service"
-    ],
-    [
-      1798292772,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798292772,
@@ -198,14 +211,6 @@
     ],
     [
       1798282560,
-      "Fleet · 2/11 passed in 241s"
-    ],
-    [
-      1798282260,
-      "Fleet · 2/11 passed in 241s"
-    ],
-    [
-      1798281960,
       "Fleet · 2/11 passed in 241s"
     ]
   ],
