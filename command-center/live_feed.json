@@ -1,5 +1,5 @@
 {
-  "at": 1798288061,
+  "at": 1798288111,
   "workers": [
     [
       "Kaggle kernel",
@@ -34,12 +34,17 @@
     [
       "ctx-vault",
       "Context service",
-      1798277972
+      1798277971
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
       1798285477
+    ],
+    [
+      "Claude Code",
+      "Coding session",
+      1798288100
     ]
   ],
   "metrics": {
@@ -50,9 +55,17 @@
     "Santa 2026": 123731,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 175
+    "Fleet tasks today": 177
   },
   "events": [
+    [
+      1798288106,
+      "Fleet · 2/14 passed in 235s"
+    ],
+    [
+      1798288100,
+      "Claude Code · Started · Coding session"
+    ],
     [
       1798287811,
       "Fleet · 2/11 passed in 242s"
@@ -204,14 +217,6 @@
     [
       1798279344,
       "Kaggle · Santa 2026 submission · LB 123,784 → 123,736"
-    ],
-    [
-      1798279259,
-      "Fleet · 3/12 passed in 240s"
-    ],
-    [
-      1798278959,
-      "Fleet · 5/17 passed in 240s"
     ]
   ],
   "missing": [
