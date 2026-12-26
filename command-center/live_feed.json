@@ -1,5 +1,5 @@
 {
-  "at": 1798273609,
+  "at": 1798273672,
   "workers": [
     [
       "Fleet Daemon",
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 55
+    "Fleet tasks today": 60
   },
   "events": [
+    [
+      1798273669,
+      "Fleet · 5/16 passed in 235s"
+    ],
     [
       1798273372,
       "Fleet · 6/17 passed in 240s"
@@ -183,10 +187,6 @@
     [
       1798217279,
       "Overnight Orchestrator · Report updated"
-    ],
-    [
-      1798217277,
-      "Kaggle · Name That LLM submission · LB 0.519 → 0.774"
     ]
   ],
   "missing": []
