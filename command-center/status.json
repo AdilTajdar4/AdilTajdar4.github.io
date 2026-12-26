@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T18:00:55.631794+05:00",
+  "generated_at": "2026-12-26T18:01:33.195014+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 680,
+    "tasks_completed_today": 682,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 102 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 108,
+      "tasks_today": 109,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 102 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 108
+      "tasks_today": 109
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T18:00:56.303868+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T18:00:56.303868+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T17:49:31.944108+05:00",
       "title": "Generated JSON file",
@@ -6381,8 +6395,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T18:00:55+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-26T18:01:33+05:00",
+    "current_task": "Novartis Datathon Top-5 push: multi-model CV & feature engineering",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -6507,8 +6521,8 @@
       }
     ],
     "queue": {
-      "queued": 9,
-      "running": 0,
+      "queued": 8,
+      "running": 1,
       "done": 14,
       "rejected": 7,
       "blocked": 4
