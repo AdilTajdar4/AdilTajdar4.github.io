@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:47:37.254031+05:00",
+  "generated_at": "2026-12-26T08:48:12.956429+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2839,8 +2839,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T08:47:37+05:00",
-    "current_task": "MCP tool schema benchmark: EDA notebook",
+    "updated_at": "2026-12-26T08:48:12+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2859,6 +2859,20 @@
     ],
     "drafts": [
       {
+        "time": "2026-12-26T08:48:01+05:00",
+        "title": "LinkedIn draft: Pull request (open): Show missed questions at the end of practice",
+        "stream": "Local drafts",
+        "checks_passed": 4,
+        "url": null
+      },
+      {
+        "time": "2026-12-26T08:47:38+05:00",
+        "title": "MCP tool schema benchmark: EDA notebook (private on Kaggle)",
+        "stream": "Kaggle",
+        "checks_passed": 1,
+        "url": null
+      },
+      {
         "time": "2026-12-26T03:17:39+05:00",
         "title": "LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command",
         "stream": "Local drafts",
@@ -2875,14 +2889,14 @@
     ],
     "queue": {
       "queued": 4,
-      "running": 1,
-      "done": 2,
+      "running": 0,
+      "done": 3,
       "rejected": 0,
       "blocked": 0
     },
     "providers": {
-      "OpenRouter": "up",
-      "Gemini": "rate limited",
+      "OpenRouter": "unreachable",
+      "Gemini": "unreachable",
       "Ollama Cloud": "needs owner",
       "Cohere": "up",
       "Mistral": "needs owner"
