@@ -1,11 +1,6 @@
 {
-  "at": 1798278741,
+  "at": 1798278959,
   "workers": [
-    [
-      "Off-Quota Supervisor",
-      "Verified task queue",
-      1798277611
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -17,9 +12,9 @@
       1798277821
     ],
     [
-      "Codex CLI",
-      "Coding session",
-      1798278697
+      "Off-Quota Supervisor",
+      "Verified task queue",
+      1798278924
     ]
   ],
   "metrics": {
@@ -30,12 +25,16 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 106
+    "Fleet tasks today": 111
   },
   "events": [
     [
-      1798278697,
-      "Codex CLI · Started · Coding session"
+      1798278956,
+      "Fleet · 5/17 passed in 235s"
+    ],
+    [
+      1798278924,
+      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798278659,
@@ -56,10 +55,6 @@
     [
       1798277821,
       "Fleet Daemon · Started · Five-minute analysis waves"
-    ],
-    [
-      1798277611,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798276060,
