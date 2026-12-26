@@ -1,5 +1,5 @@
 {
-  "at": 1798282309,
+  "at": 1798282560,
   "workers": [
     [
       "Kaggle kernel",
@@ -24,7 +24,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798281602
+      1798281603
     ]
   ],
   "metrics": {
@@ -35,9 +35,13 @@
     "Santa 2026": 123735,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 139
+    "Fleet tasks today": 141
   },
   "events": [
+    [
+      1798282556,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798282260,
       "Fleet · 2/11 passed in 241s"
@@ -51,7 +55,7 @@
       "Fleet · 2/12 passed in 241s"
     ],
     [
-      1798281602,
+      1798281603,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -193,10 +197,6 @@
     [
       1798270324,
       "Fleet · 6/16 passed in 244s"
-    ],
-    [
-      1798270298,
-      "Local draft · Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission"
     ]
   ],
   "missing": []
