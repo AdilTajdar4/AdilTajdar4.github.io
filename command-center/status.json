@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T19:39:27.058465+05:00",
+  "generated_at": "2026-12-26T19:42:27.725878+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 715,
+    "tasks_completed_today": 717,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 113 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 120,
+      "tasks_today": 121,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 113 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 120
+      "tasks_today": 121
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T19:40:32.329234+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T19:40:32.329234+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T19:39:27.026538+05:00",
       "title": "Generated JSON file",
@@ -6626,8 +6640,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T19:37:18+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-26T19:42:27+05:00",
+    "current_task": "Kalyxira Phase 2b: kx-ai free-API router, privacy guard & website",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -6752,8 +6766,8 @@
       }
     ],
     "queue": {
-      "queued": 10,
-      "running": 0,
+      "queued": 9,
+      "running": 1,
       "done": 14,
       "rejected": 6,
       "blocked": 4
