@@ -1,10 +1,10 @@
 {
-  "at": 1798261590,
+  "at": 1798261757,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242152
+      1798242153
     ],
     [
       "Fleet Daemon",
@@ -25,32 +25,12 @@
       "ctx-vault",
       "Context service",
       1798260899
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798261354
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798261427
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798261427
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798261548
     ]
   ],
   "metrics": {
     "Datasets": 9,
     "Upvotes": 7,
-    "Downloads": 80,
+    "Downloads": 81,
     "Public repos": 11,
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
@@ -59,24 +39,12 @@
   },
   "events": [
     [
-      1798261586,
-      "Fleet · 4/16 passed in 235s"
+      1798261751,
+      "Local draft · New tool draft: inference-invoice-reconcile"
     ],
     [
-      1798261548,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798261427,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798261427,
-      "Claude Code · Started · Coding session"
-    ],
-    [
-      1798261354,
-      "Codex CLI · Started · Coding session"
+      1798261591,
+      "Fleet · 4/16 passed in 241s"
     ],
     [
       1798261300,
@@ -183,7 +151,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242152,
+      1798242153,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -217,6 +185,18 @@
     [
       1798235800,
       "Fleet · 13/22 passed in 241s"
+    ],
+    [
+      1798235529,
+      "Fleet · 9/21 passed in 270s"
+    ],
+    [
+      1798235219,
+      "Fleet · 11/24 passed in 260s"
+    ],
+    [
+      1798234940,
+      "Operations · Report updated"
     ]
   ],
   "missing": []

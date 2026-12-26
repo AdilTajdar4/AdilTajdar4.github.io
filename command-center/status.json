@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T10:06:26.706239+05:00",
+  "generated_at": "2026-12-26T10:09:12.989372+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 288,
+    "tasks_completed_today": 294,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "0 verified outputs in the last wave, 30 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 30
+      "tasks_today": 31
     },
     {
       "id": "cybersecurity-privacy",
@@ -29,7 +29,7 @@
       "focus": "0 verified outputs in the last wave, 20 today.",
       "agents": 2,
       "working": 0,
-      "tasks_today": 20
+      "tasks_today": 21
     },
     {
       "id": "websites-management",
@@ -37,7 +37,7 @@
       "focus": "0 verified outputs in the last wave, 23 today.",
       "agents": 5,
       "working": 0,
-      "tasks_today": 23
+      "tasks_today": 24
     },
     {
       "id": "apps-ai-software",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 32 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 32
+      "tasks_today": 33
     },
     {
       "id": "qa-cross-verification",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 24 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 24,
+      "tasks_today": 25,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 24 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 24
+      "tasks_today": 25
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,48 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T10:09:05.614985+05:00",
+      "title": "Generated JSON file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T10:08:47.082970+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T10:08:44.306969+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T10:08:41.446968+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T10:07:31.971016+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T10:07:31.971016+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T10:06:26.675207+05:00",
       "title": "Generated JSON file",
@@ -3637,7 +3679,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T10:04:06+05:00",
+    "updated_at": "2026-12-26T10:09:12+05:00",
     "current_task": null,
     "published": [
       {
@@ -3656,6 +3698,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-26T10:09:11+05:00",
+        "title": "New tool draft: inference-invoice-reconcile",
+        "stream": "GitHub & AI software",
+        "checks_passed": 43,
+        "url": null
+      },
       {
         "time": "2026-12-26T09:58:56+05:00",
         "title": "New tool draft: llm-judge-agreement",
@@ -3728,9 +3777,9 @@
       }
     ],
     "queue": {
-      "queued": 2,
+      "queued": 1,
       "running": 0,
-      "done": 9,
+      "done": 10,
       "rejected": 0,
       "blocked": 0
     },
