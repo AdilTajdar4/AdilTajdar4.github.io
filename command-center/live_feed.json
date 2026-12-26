@@ -1,10 +1,10 @@
 {
-  "at": 1798262371,
+  "at": 1798262490,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242153
+      1798242152
     ],
     [
       "Fleet Daemon",
@@ -22,9 +22,19 @@
       1798259627
     ],
     [
+      "Codex CLI",
+      "Coding session",
+      1798262419
+    ],
+    [
       "ctx-vault",
       "Context service",
-      1798260899
+      1798262420
+    ],
+    [
+      "Claude Code",
+      "Coding session",
+      1798262449
     ]
   ],
   "metrics": {
@@ -35,9 +45,25 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 277
+    "Fleet tasks today": 279
   },
   "events": [
+    [
+      1798262486,
+      "Fleet · 2/11 passed in 235s"
+    ],
+    [
+      1798262449,
+      "Claude Code · Started · Coding session"
+    ],
+    [
+      1798262420,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798262419,
+      "Codex CLI · Started · Coding session"
+    ],
     [
       1798261896,
       "Fleet · 13/23 passed in 246s"
@@ -61,10 +87,6 @@
     [
       1798261012,
       "Fleet · 12/23 passed in 263s"
-    ],
-    [
-      1798260899,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798260719,
@@ -155,7 +177,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242153,
+      1798242152,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -185,18 +207,6 @@
     [
       1798236081,
       "Local draft · Exam question audit: conflicting keys and repeated options"
-    ],
-    [
-      1798235800,
-      "Fleet · 13/22 passed in 241s"
-    ],
-    [
-      1798235529,
-      "Fleet · 9/21 passed in 270s"
-    ],
-    [
-      1798235219,
-      "Fleet · 11/24 passed in 260s"
     ]
   ],
   "missing": []
