@@ -1,5 +1,5 @@
 {
-  "at": 1798285753,
+  "at": 1798286017,
   "workers": [
     [
       "Kaggle kernel",
@@ -45,9 +45,13 @@
     "Santa 2026": 123731,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 161
+    "Fleet tasks today": 163
   },
   "events": [
+    [
+      1798286006,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798285714,
       "Fleet · 2/11 passed in 245s"
@@ -203,13 +207,7 @@
     [
       1798275172,
       "Fleet · 7/17 passed in 240s"
-    ],
-    [
-      1798274872,
-      "Fleet · 6/24 passed in 240s"
     ]
   ],
-  "missing": [
-    "Kernels"
-  ]
+  "missing": []
 }
