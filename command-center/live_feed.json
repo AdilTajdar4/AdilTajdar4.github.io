@@ -1,5 +1,5 @@
 {
-  "at": 1798305407,
+  "at": 1798305595,
   "workers": [
     [
       "Kaggle kernel",
@@ -10,11 +10,6 @@
       "Kaggle kernel",
       "Kernel execution",
       1798304201
-    ],
-    [
-      "Kaggle kernel",
-      "Name That LLM",
-      1798301478
     ],
     [
       "Kaggle kernel",
@@ -29,17 +24,22 @@
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798296183
+      1798296184
     ],
     [
       "ctx-vault",
       "Context service",
-      1798296183
+      1798296184
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798298403
+      1798298404
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798305443
     ]
   ],
   "metrics": {
@@ -50,9 +50,17 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.774,
     "Novartis": 0.73,
-    "Fleet tasks today": 247
+    "Fleet tasks today": 249
   },
   "events": [
+    [
+      1798305586,
+      "Fleet · 2/12 passed in 282s"
+    ],
+    [
+      1798305443,
+      "Codex CLI · Started · Coding session"
+    ],
     [
       1798305245,
       "Fleet · 2/12 passed in 243s"
@@ -102,10 +110,6 @@
       "Fleet · 2/11 passed in 244s"
     ],
     [
-      1798301478,
-      "Kaggle kernel · Started · Name That LLM"
-    ],
-    [
       1798299958,
       "Fleet · 2/11 passed in 243s"
     ],
@@ -122,7 +126,7 @@
       "Fleet · 2/11 passed in 259s"
     ],
     [
-      1798298403,
+      1798298404,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -158,11 +162,11 @@
       "Fleet · 2/11 passed in 244s"
     ],
     [
-      1798296183,
+      1798296184,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798296183,
+      1798296184,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -208,10 +212,6 @@
     [
       1798290298,
       "Fleet · 2/11 passed in 245s"
-    ],
-    [
-      1798289316,
-      "Kaggle · Santa 2026 submission · LB 123,731 → 123,730"
     ]
   ],
   "missing": [
