@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T15:10:56.093074+05:00",
+  "generated_at": "2026-12-26T15:15:38.834411+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 584,
+    "tasks_completed_today": 587,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -53,7 +53,7 @@
       "focus": "0 verified outputs in the last wave, 44 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 46
+      "tasks_today": 47
     },
     {
       "id": "trend-radar",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 71 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 76,
+      "tasks_today": 77,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 71 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 76
+      "tasks_today": 77
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,27 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T15:12:44.113293+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T15:12:01.373026+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T15:12:01.373026+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T15:10:56.060622+05:00",
       "title": "Generated JSON file",
@@ -5709,7 +5730,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T15:10:14+05:00",
+    "updated_at": "2026-12-26T15:15:38+05:00",
     "current_task": null,
     "published": [
       {
@@ -5835,15 +5856,15 @@
       }
     ],
     "queue": {
-      "queued": 16,
+      "queued": 15,
       "running": 0,
       "done": 15,
       "rejected": 0,
-      "blocked": 3
+      "blocked": 4
     },
     "providers": {
       "OpenRouter": "rate limited",
-      "Gemini": "up",
+      "Gemini": "rate limited",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
       "Mistral": "needs owner"
