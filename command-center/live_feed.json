@@ -1,5 +1,5 @@
 {
-  "at": 1798267824,
+  "at": 1798267900,
   "workers": [
     [
       "ctx-vault",
@@ -30,9 +30,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 346
+    "Fleet tasks today": 351
   },
   "events": [
+    [
+      1798267896,
+      "Fleet · 5/18 passed in 235s"
+    ],
     [
       1798267600,
       "Fleet · 4/14 passed in 241s"
@@ -188,10 +192,6 @@
     [
       1798258513,
       "Fleet · 7/18 passed in 278s"
-    ],
-    [
-      1798257143,
-      "Fleet · 16/26 passed in 240s"
     ]
   ],
   "missing": []
