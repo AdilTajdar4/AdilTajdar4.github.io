@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T11:56:42.867687+05:00",
+  "generated_at": "2026-12-26T11:57:49.427868+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 411,
+    "tasks_completed_today": 413,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 45 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 46,
+      "tasks_today": 47,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 45 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 46
+      "tasks_today": 47
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T11:57:41.970669+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T11:57:41.970669+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T11:56:36.687958+05:00",
       "title": "Generated JSON file",
@@ -4498,7 +4512,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T11:56:39+05:00",
+    "updated_at": "2026-12-26T11:57:49+05:00",
     "current_task": null,
     "published": [
       {
@@ -4603,10 +4617,10 @@
       }
     ],
     "queue": {
-      "queued": 10,
+      "queued": 9,
       "running": 0,
       "done": 11,
-      "rejected": 2,
+      "rejected": 3,
       "blocked": 0
     },
     "providers": {
