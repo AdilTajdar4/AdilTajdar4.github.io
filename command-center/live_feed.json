@@ -1,5 +1,5 @@
 {
-  "at": 1798275986,
+  "at": 1798276060,
   "workers": [
     [
       "Fleet Daemon",
@@ -25,9 +25,13 @@
     "Santa 2026": 123784,
     "Name That LLM": 0.774,
     "Novartis": 0.7,
-    "Fleet tasks today": 91
+    "Fleet tasks today": 95
   },
   "events": [
+    [
+      1798276056,
+      "Fleet · 4/14 passed in 235s"
+    ],
     [
       1798275472,
       "Fleet · 5/17 passed in 240s"
@@ -182,10 +186,6 @@
     ],
     [
       1798234940,
-      "Operations · Report updated"
-    ],
-    [
-      1798227078,
       "Operations · Report updated"
     ]
   ],
