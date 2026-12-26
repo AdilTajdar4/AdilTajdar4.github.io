@@ -1,10 +1,10 @@
 {
-  "at": 1798259792,
+  "at": 1798259968,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798242153
+      1798242152
     ],
     [
       "Fleet Daemon",
@@ -20,11 +20,6 @@
       "Off-Quota Supervisor",
       "Verified task queue",
       1798259627
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798259646
     ],
     [
       "ctx-vault",
@@ -44,16 +39,12 @@
   },
   "events": [
     [
-      1798259788,
-      "Fleet · 15/25 passed in 237s"
+      1798259792,
+      "Fleet · 15/25 passed in 243s"
     ],
     [
       1798259651,
       "ctx-vault · Started · Context service"
-    ],
-    [
-      1798259646,
-      "Codex CLI · Started · Coding session"
     ],
     [
       1798259640,
@@ -124,7 +115,7 @@
       "Fleet · 8/17 passed in 275s"
     ],
     [
-      1798242153,
+      1798242152,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -202,6 +193,10 @@
     [
       1798223403,
       "Fleet · 19/28 passed in 241s"
+    ],
+    [
+      1798223162,
+      "Fleet · 10/15 passed in 306s"
     ]
   ],
   "missing": []
