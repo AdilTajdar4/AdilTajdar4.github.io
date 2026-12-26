@@ -1,5 +1,5 @@
 {
-  "at": 1798259509,
+  "at": 1798259661,
   "workers": [
     [
       "ctx-vault",
@@ -17,14 +17,44 @@
       1798256914
     ],
     [
-      "ctx-vault",
-      "Context service",
-      1798259087
-    ],
-    [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798259460
+      1798259627
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798259646
+    ],
+    [
+      "ctx-vault",
+      "Context service",
+      1798259651
+    ],
+    [
+      "ctx-vault",
+      "Context service",
+      1798259659
+    ],
+    [
+      "ctx-vault",
+      "Context service",
+      1798259659
+    ],
+    [
+      "Claude Code",
+      "Coding session",
+      1798259659
+    ],
+    [
+      "ctx-vault",
+      "Context service",
+      1798259659
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798259659
     ]
   ],
   "metrics": {
@@ -39,20 +69,60 @@
   },
   "events": [
     [
-      1798259505,
-      "Fleet · 11/22 passed in 254s"
+      1798259659,
+      "ctx-vault · Started · Context service"
     ],
     [
-      1798259460,
+      1798259659,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798259659,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798259659,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798259659,
+      "Claude Code · Started · Coding session"
+    ],
+    [
+      1798259651,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798259646,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798259640,
+      "Local draft · Distribution draft (devto): not posted"
+    ],
+    [
+      1798259635,
+      "Local draft · Distribution draft (kaggle): not posted"
+    ],
+    [
+      1798259631,
+      "Local draft · Distribution draft (linkedin): not posted"
+    ],
+    [
+      1798259629,
+      "Local draft · Distribution draft (reddit): not posted"
+    ],
+    [
+      1798259627,
       "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798259509,
+      "Fleet · 11/22 passed in 260s"
     ],
     [
       1798259204,
       "Fleet · 9/18 passed in 255s"
-    ],
-    [
-      1798259087,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798258513,
@@ -157,46 +227,6 @@
     [
       1798227078,
       "Operations · Report updated"
-    ],
-    [
-      1798227073,
-      "Fleet · 26/34 passed in 250s"
-    ],
-    [
-      1798226833,
-      "Kaggle · Santa 2026 submission · LB 123,788 → 123,784"
-    ],
-    [
-      1798226814,
-      "Kaggle · Novartis submission · LB 0.68 → 0.7"
-    ],
-    [
-      1798223403,
-      "Fleet · 19/28 passed in 241s"
-    ],
-    [
-      1798223162,
-      "Fleet · 10/15 passed in 306s"
-    ],
-    [
-      1798221601,
-      "Fleet · 10/15 passed in 221s"
-    ],
-    [
-      1798218792,
-      "Command Center · Report updated"
-    ],
-    [
-      1798218701,
-      "Fleet · 38/38 passed in 245s"
-    ],
-    [
-      1798218405,
-      "Fleet · 38/38 passed in 248s"
-    ],
-    [
-      1798218063,
-      "Fleet · 38/38 passed in 207s"
     ]
   ],
   "missing": []

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:31:45.812140+05:00",
+  "generated_at": "2026-12-26T09:34:17.202325+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 222,
+    "tasks_completed_today": 229,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -13,7 +13,7 @@
       "focus": "2 verified outputs in the last wave, 22 today.",
       "agents": 66,
       "working": 3,
-      "tasks_today": 22
+      "tasks_today": 23
     },
     {
       "id": "legal-publicity",
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 24 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 24
+      "tasks_today": 25
     },
     {
       "id": "cybersecurity-privacy",
@@ -29,7 +29,7 @@
       "focus": "0 verified outputs in the last wave, 15 today.",
       "agents": 2,
       "working": 0,
-      "tasks_today": 15
+      "tasks_today": 16
     },
     {
       "id": "websites-management",
@@ -61,7 +61,7 @@
       "focus": "2 verified outputs in the last wave, 25 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 25
+      "tasks_today": 26
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "2 verified outputs in the last wave, 25 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 25
+      "tasks_today": 26
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 17 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 17,
+      "tasks_today": 18,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 17 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 17
+      "tasks_today": 18
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,55 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-26T09:34:03.747367+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:33:53.935504+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:33:41.051736+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:33:31.551950+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:32:57.645047+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:32:31.993044+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-26T09:32:31.993044+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-26T09:31:45.771394+05:00",
       "title": "Generated JSON file",
@@ -3175,7 +3224,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-26T09:25:09+05:00",
+    "updated_at": "2026-12-26T09:34:17+05:00",
     "current_task": null,
     "published": [
       {
@@ -3194,6 +3243,34 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-26T09:34:00+05:00",
+        "title": "Distribution draft (devto): not posted",
+        "stream": "Local drafts",
+        "checks_passed": 1,
+        "url": null
+      },
+      {
+        "time": "2026-12-26T09:33:55+05:00",
+        "title": "Distribution draft (kaggle): not posted",
+        "stream": "Local drafts",
+        "checks_passed": 1,
+        "url": null
+      },
+      {
+        "time": "2026-12-26T09:33:51+05:00",
+        "title": "Distribution draft (linkedin): not posted",
+        "stream": "Local drafts",
+        "checks_passed": 1,
+        "url": null
+      },
+      {
+        "time": "2026-12-26T09:33:49+05:00",
+        "title": "Distribution draft (reddit): not posted",
+        "stream": "Local drafts",
+        "checks_passed": 1,
+        "url": null
+      },
       {
         "time": "2026-12-26T08:48:01+05:00",
         "title": "LinkedIn draft: Pull request (open): Show missed questions at the end of practice",
@@ -3226,13 +3303,13 @@
     "queue": {
       "queued": 4,
       "running": 0,
-      "done": 3,
+      "done": 7,
       "rejected": 0,
       "blocked": 0
     },
     "providers": {
       "OpenRouter": "rate limited",
-      "Gemini": "unreachable",
+      "Gemini": "rate limited",
       "Ollama Cloud": "needs owner",
       "Cohere": "up",
       "Mistral": "needs owner"
