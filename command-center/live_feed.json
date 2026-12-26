@@ -1,5 +1,5 @@
 {
-  "at": 1798260719,
+  "at": 1798260956,
   "workers": [
     [
       "ctx-vault",
@@ -22,9 +22,24 @@
       1798259627
     ],
     [
+      "Claude Code",
+      "Coding session",
+      1798260751
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798260898
+    ],
+    [
       "ctx-vault",
       "Context service",
-      1798260385
+      1798260900
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798260925
     ]
   ],
   "metrics": {
@@ -39,8 +54,24 @@
   },
   "events": [
     [
-      1798260715,
-      "Fleet · 8/18 passed in 264s"
+      1798260925,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798260900,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798260898,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798260751,
+      "Claude Code · Started · Coding session"
+    ],
+    [
+      1798260719,
+      "Fleet · 8/18 passed in 270s"
     ],
     [
       1798260623,
@@ -49,10 +80,6 @@
     [
       1798260392,
       "Fleet · 6/17 passed in 243s"
-    ],
-    [
-      1798260385,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798260111,
@@ -185,18 +212,6 @@
     [
       1798231240,
       "Fleet · 18/29 passed in 240s"
-    ],
-    [
-      1798230958,
-      "Fleet · 18/28 passed in 257s"
-    ],
-    [
-      1798227078,
-      "Operations · Report updated"
-    ],
-    [
-      1798227073,
-      "Fleet · 26/34 passed in 250s"
     ]
   ],
   "missing": []
