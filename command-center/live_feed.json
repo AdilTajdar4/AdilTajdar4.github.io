@@ -1,21 +1,6 @@
 {
-  "at": 1798308399,
+  "at": 1798308408,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798306569
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798285084
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798279659
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -29,7 +14,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798299158
+      1798299157
     ],
     [
       "Codex CLI",
@@ -49,8 +34,8 @@
   },
   "events": [
     [
-      1798308393,
-      "Fleet · 2/11 passed in 235s"
+      1798308399,
+      "Fleet · 2/11 passed in 244s"
     ],
     [
       1798308109,
@@ -75,10 +60,6 @@
     [
       1798306678,
       "Fleet · 2/11 passed in 245s"
-    ],
-    [
-      1798306569,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798306014,
@@ -141,7 +122,7 @@
       "Fleet · 2/12 passed in 250s"
     ],
     [
-      1798299158,
+      1798299157,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -207,6 +188,10 @@
     [
       1798294571,
       "Fleet · 2/13 passed in 242s"
+    ],
+    [
+      1798293031,
+      "Fleet · 2/11 passed in 254s"
     ]
   ],
   "missing": [
