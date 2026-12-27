@@ -1,5 +1,5 @@
 {
-  "at": 1798381928,
+  "at": 1798382000,
   "workers": [
     [
       "ctx-vault",
@@ -30,9 +30,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 290
+    "Fleet tasks today": 306
   },
   "events": [
+    [
+      1798381992,
+      "Fleet · 16/19 passed in 1190s"
+    ],
     [
       1798381714,
       "Codex CLI · Started · Coding session"
@@ -188,10 +192,6 @@
     [
       1798351229,
       "Local draft · Kalyxira slice 1/8: native kx.http + kx.data"
-    ],
-    [
-      1798350981,
-      "Fleet · 2/15 passed in 244s"
     ]
   ],
   "missing": [
