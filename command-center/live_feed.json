@@ -1,15 +1,15 @@
 {
-  "at": 1798342396,
+  "at": 1798342515,
   "workers": [
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798325121
+      1798325120
     ],
     [
       "ctx-vault",
       "Context service",
-      1798325121
+      1798325120
     ],
     [
       "Off-Quota Supervisor",
@@ -29,8 +29,8 @@
   },
   "events": [
     [
-      1798342389,
-      "Fleet · 2/11 passed in 235s"
+      1798342396,
+      "Fleet · 2/11 passed in 244s"
     ],
     [
       1798340225,
@@ -93,11 +93,11 @@
       "Fleet · 5/15 passed in 263s"
     ],
     [
-      1798325121,
+      1798325120,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798325121,
+      1798325120,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
