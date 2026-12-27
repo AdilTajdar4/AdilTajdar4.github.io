@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T19:51:07.379201+05:00",
+  "generated_at": "2026-12-27T20:20:14.157269+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 402,
+    "tasks_completed_today": 406,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -29,7 +29,7 @@
       "focus": "3 verified outputs in the last wave, 16 today.",
       "agents": 2,
       "working": 0,
-      "tasks_today": 19
+      "tasks_today": 20
     },
     {
       "id": "websites-management",
@@ -69,7 +69,7 @@
       "focus": "2 verified outputs in the last wave, 30 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 30
+      "tasks_today": 31
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 68 today.",
       "agents": 26,
       "working": 3,
-      "tasks_today": 69,
+      "tasks_today": 70,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 68 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 69
+      "tasks_today": 70
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T19:53:30.001113+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T19:51:20.350836+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T19:51:18.462805+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T19:51:18.462805+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T19:51:07.334625+05:00",
       "title": "Generated JSON file",
@@ -4435,7 +4463,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T19:49:45+05:00",
+    "updated_at": "2026-12-27T20:20:14+05:00",
     "current_task": "Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub",
     "published": [
       {
@@ -4602,6 +4630,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 871
+    "host_paused_minutes_24h": 897
   }
 }
