@@ -1,11 +1,6 @@
 {
-  "at": 1798379714,
+  "at": 1798379776,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Name That LLM",
-      1798370477
-    ],
     [
       "ctx-vault",
       "Context service",
@@ -30,9 +25,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 267
+    "Fleet tasks today": 290
   },
   "events": [
+    [
+      1798379769,
+      "Fleet · 23/18 passed in 865s"
+    ],
     [
       1798376297,
       "Fleet Daemon · Started · Five-minute analysis waves"
@@ -52,10 +51,6 @@
     [
       1798371498,
       "Fleet · 21/18 passed in 1006s"
-    ],
-    [
-      1798370477,
-      "Kaggle kernel · Started · Name That LLM"
     ],
     [
       1798370247,
