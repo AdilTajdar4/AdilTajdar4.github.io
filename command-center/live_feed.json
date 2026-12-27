@@ -1,5 +1,5 @@
 {
-  "at": 1798353681,
+  "at": 1798353770,
   "workers": [
     [
       "Kaggle kernel",
@@ -25,11 +25,6 @@
       "Off-Quota Supervisor",
       "Verified task queue",
       1798347240
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798353185
     ]
   ],
   "metrics": {
@@ -44,16 +39,12 @@
   },
   "events": [
     [
-      1798353674,
-      "Fleet · 2/11 passed in 235s"
+      1798353681,
+      "Fleet · 2/11 passed in 244s"
     ],
     [
       1798353381,
       "Fleet · 2/12 passed in 244s"
-    ],
-    [
-      1798353185,
-      "Codex CLI · Started · Coding session"
     ],
     [
       1798353081,
@@ -202,6 +193,10 @@
     [
       1798333045,
       "Fleet · 2/14 passed in 243s"
+    ],
+    [
+      1798332745,
+      "Fleet · 2/12 passed in 244s"
     ]
   ],
   "missing": [

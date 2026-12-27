@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T11:41:14.746918+05:00",
+  "generated_at": "2026-12-27T11:42:44.113801+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 132,
+    "tasks_completed_today": 134,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 42 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 41,
+      "tasks_today": 42,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 42 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 41
+      "tasks_today": 42
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,20 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T11:42:20.073004+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T11:42:20.069005+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T11:41:14.713332+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2545,8 +2559,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T11:38:34+05:00",
-    "current_task": "ctx-vault flagship 50% token saver: real CLI dogfood & benchmark",
+    "updated_at": "2026-12-27T11:42:44+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2686,9 +2700,9 @@
     ],
     "queue": {
       "queued": 8,
-      "running": 1,
+      "running": 0,
       "done": 16,
-      "rejected": 7,
+      "rejected": 8,
       "blocked": 7
     },
     "providers": {
