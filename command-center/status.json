@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T15:30:11.831461+05:00",
+  "generated_at": "2026-12-27T15:31:20.943666+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 229,
+    "tasks_completed_today": 231,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 59 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 58,
+      "tasks_today": 59,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 59 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 58
+      "tasks_today": 59
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T15:31:17.092799+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T15:31:17.092799+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T15:30:11.801763+05:00",
       "title": "Generated JSON file",
@@ -3224,8 +3238,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T15:26:11+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-27T15:31:20+05:00",
+    "current_task": "Kalyxira slice 2/8: native kx.db + kx.crypto",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -3365,9 +3379,9 @@
     ],
     "queue": {
       "queued": 8,
-      "running": 0,
+      "running": 1,
       "done": 16,
-      "rejected": 8,
+      "rejected": 7,
       "blocked": 7
     },
     "providers": {
