@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T15:31:20.943666+05:00",
+  "generated_at": "2026-12-27T15:49:41.444173+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 231,
+    "tasks_completed_today": 233,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 9 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 9
+      "tasks_today": 10
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "0 verified outputs in the last wave, 6 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 6
+      "tasks_today": 7
     },
     {
       "id": "shorts-movies-studio",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T15:34:38.413812+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T15:31:56.709339+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T15:31:17.092799+05:00",
       "title": "Generated JSON file",
@@ -3238,7 +3252,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T15:31:20+05:00",
+    "updated_at": "2026-12-27T15:49:41+05:00",
     "current_task": "Kalyxira slice 2/8: native kx.db + kx.crypto",
     "published": [
       {
@@ -3391,6 +3405,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 769
+    "host_paused_minutes_24h": 784
   }
 }
