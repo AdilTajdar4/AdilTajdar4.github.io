@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:45:36.452923+05:00",
+  "generated_at": "2026-12-27T16:50:46.767581+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -3756,7 +3756,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T16:45:36+05:00",
+    "updated_at": "2026-12-27T16:50:46+05:00",
     "current_task": "Kalyxira slice 3/8: native kx.web + kx.workflow",
     "published": [
       {
