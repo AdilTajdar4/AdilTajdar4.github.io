@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:37:28.500489+05:00",
+  "generated_at": "2026-12-27T20:39:39.440589+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -4596,8 +4596,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T20:37:28+05:00",
-    "current_task": "ctx-vault flagship 50% token saver: real CLI dogfood & benchmark",
+    "updated_at": "2026-12-27T20:39:39+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -4615,6 +4615,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-27T20:39:39+05:00",
+        "title": "ctx-vault flagship 50% token saver: real CLI dogfood & benchmark",
+        "stream": "GitHub & AI software",
+        "checks_passed": 49,
+        "url": null
+      },
       {
         "time": "2026-12-27T20:21:38+05:00",
         "title": "Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub",
@@ -4747,19 +4754,12 @@
         "stream": "Local drafts",
         "checks_passed": 4,
         "url": null
-      },
-      {
-        "time": "2026-12-26T03:01:21+05:00",
-        "title": "Exam question audit: conflicting keys and repeated options",
-        "stream": "Exam portal",
-        "checks_passed": 110271,
-        "url": null
       }
     ],
     "queue": {
       "queued": 5,
-      "running": 1,
-      "done": 19,
+      "running": 0,
+      "done": 20,
       "rejected": 7,
       "blocked": 7
     },

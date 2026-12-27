@@ -1,5 +1,5 @@
 {
-  "at": 1798385856,
+  "at": 1798385986,
   "workers": [
     [
       "ctx-vault",
@@ -15,11 +15,6 @@
       "Fleet Daemon",
       "Five-minute analysis waves",
       1798379113
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798385822
     ]
   ],
   "metrics": {
@@ -34,8 +29,8 @@
   },
   "events": [
     [
-      1798385822,
-      "Claude Code · Started · Coding session"
+      1798385979,
+      "Local draft · ctx-vault flagship 50% token saver: real CLI dogfood & benchmark"
     ],
     [
       1798385354,
