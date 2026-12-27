@@ -1,10 +1,15 @@
 {
-  "at": 1798352481,
+  "at": 1798352593,
   "workers": [
     [
       "Kaggle kernel",
       "Kernel execution",
       1798350831
+    ],
+    [
+      "Kaggle kernel",
+      "Name That LLM",
+      1798350324
     ],
     [
       "Fleet Daemon",
@@ -23,13 +28,8 @@
     ],
     [
       "Codex CLI",
-      "Kaggle work",
-      1798352147
-    ],
-    [
-      "Codex CLI",
-      "Kaggle work",
-      1798352243
+      "Coding session",
+      1798352589
     ]
   ],
   "metrics": {
@@ -44,20 +44,16 @@
   },
   "events": [
     [
-      1798352474,
-      "Fleet · 2/11 passed in 235s"
+      1798352589,
+      "Codex CLI · Started · Coding session"
     ],
     [
-      1798352243,
-      "Codex CLI · Started · Kaggle work"
+      1798352481,
+      "Fleet · 2/11 passed in 244s"
     ],
     [
       1798352181,
       "Fleet · 2/11 passed in 243s"
-    ],
-    [
-      1798352147,
-      "Codex CLI · Started · Kaggle work"
     ],
     [
       1798351883,
@@ -90,6 +86,10 @@
     [
       1798350382,
       "Fleet · 2/11 passed in 245s"
+    ],
+    [
+      1798350324,
+      "Kaggle kernel · Started · Name That LLM"
     ],
     [
       1798350081,

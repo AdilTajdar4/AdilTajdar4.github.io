@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T11:21:14.687957+05:00",
+  "generated_at": "2026-12-27T11:23:06.351359+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 120,
+    "tasks_completed_today": 122,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 38 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 37,
+      "tasks_today": 38,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 38 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 37
+      "tasks_today": 38
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,20 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T11:22:20.085769+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T11:22:20.085769+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T11:21:14.653917+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2461,8 +2475,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T11:20:56+05:00",
-    "current_task": "Playground S6E12 Top-5 push: Auto-FE + multi-GBDT stack",
+    "updated_at": "2026-12-27T11:23:06+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2602,9 +2616,9 @@
     ],
     "queue": {
       "queued": 9,
-      "running": 1,
+      "running": 0,
       "done": 16,
-      "rejected": 6,
+      "rejected": 7,
       "blocked": 7
     },
     "providers": {
