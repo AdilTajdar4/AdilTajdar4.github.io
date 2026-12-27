@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T09:30:22.884633+05:00",
+  "generated_at": "2026-12-27T09:34:12.226132+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 74,
+    "tasks_completed_today": 75,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "22 urgency audits today.",
+      "focus": "23 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 22
+      "tasks_today": 23
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 22 today.",
+      "focus": "1 verified outputs in the last wave, 23 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 22,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 22 today.",
+      "focus": "1 verified outputs in the last wave, 23 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 22
@@ -1501,6 +1501,13 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T09:34:12.177707+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T09:30:17.656869+05:00",
       "title": "Generated JSON file",
       "department": "agent-hunter",
@@ -2026,16 +2033,16 @@
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-27T09:29:12.206330+05:00",
+    "updated_at": "2026-12-27T09:34:12.180688+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 168,
+    "waves_audited": 169,
     "departments": [
       {
         "id": "apps-ai-software",
         "name": "Apps & AI Software",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 0
@@ -2045,7 +2052,7 @@
         "name": "GitHub & Tools",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 0
@@ -2118,7 +2125,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 22
+        "today": 23
       },
       {
         "id": "api-auto-healer",
@@ -2128,7 +2135,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 22
+        "today": 23
       }
     ],
     "agents": {
