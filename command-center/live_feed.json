@@ -1,11 +1,6 @@
 {
-  "at": 1798359196,
+  "at": 1798359262,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Name That LLM",
-      1798350324
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -30,9 +25,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 100
+    "Fleet tasks today": 102
   },
   "events": [
+    [
+      1798359254,
+      "Fleet · 2/12 passed in 235s"
+    ],
     [
       1798358293,
       "Fleet · 2/11 passed in 247s"
@@ -104,10 +103,6 @@
     [
       1798350382,
       "Fleet · 2/11 passed in 245s"
-    ],
-    [
-      1798350324,
-      "Kaggle kernel · Started · Name That LLM"
     ],
     [
       1798350081,
