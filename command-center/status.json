@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:40:16.962401+05:00",
+  "generated_at": "2026-12-28T01:40:27.991818+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -1999,7 +1999,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T01:35:09+05:00",
+    "updated_at": "2026-12-28T01:40:21+05:00",
     "current_task": "Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate",
     "published": [
       {
