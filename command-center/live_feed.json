@@ -1,5 +1,5 @@
 {
-  "at": 1798404346,
+  "at": 1798404567,
   "workers": [
     [
       "ctx-vault",
@@ -28,6 +28,10 @@
     "Fleet tasks today": 58
   },
   "events": [
+    [
+      1798404538,
+      "Local draft · Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate"
+    ],
     [
       1798404025,
       "Fleet · 13/13 passed in 968s"
@@ -183,10 +187,6 @@
     [
       1798358293,
       "Fleet · 2/11 passed in 247s"
-    ],
-    [
-      1798356789,
-      "Fleet · 2/13 passed in 246s"
     ]
   ],
   "missing": [

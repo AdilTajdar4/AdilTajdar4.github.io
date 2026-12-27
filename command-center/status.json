@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:45:38.689955+05:00",
+  "generated_at": "2026-12-28T01:49:18.967895+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2034,8 +2034,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T01:45:38+05:00",
-    "current_task": "Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate",
+    "updated_at": "2026-12-28T01:49:18+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2053,6 +2053,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T01:48:58+05:00",
+        "title": "Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate",
+        "stream": "",
+        "checks_passed": 161,
+        "url": null
+      },
       {
         "time": "2026-12-27T20:39:39+05:00",
         "title": "ctx-vault flagship 50% token saver: real CLI dogfood & benchmark",
@@ -2185,19 +2192,12 @@
         "stream": "Kaggle",
         "checks_passed": 1,
         "url": null
-      },
-      {
-        "time": "2026-12-26T03:17:39+05:00",
-        "title": "LinkedIn draft: Pull request (open): Make agent-consent-check installable with a command",
-        "stream": "Local drafts",
-        "checks_passed": 4,
-        "url": null
       }
     ],
     "queue": {
       "queued": 3,
-      "running": 1,
-      "done": 21,
+      "running": 0,
+      "done": 22,
       "rejected": 7,
       "blocked": 7
     },
