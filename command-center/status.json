@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T11:33:25.185940+05:00",
+  "generated_at": "2026-12-27T11:36:14.774849+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 128,
+    "tasks_completed_today": 129,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "40 urgency audits today.",
+      "focus": "41 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 40
+      "tasks_today": 41
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 40 today.",
+      "focus": "1 verified outputs in the last wave, 41 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 40,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 40 today.",
+      "focus": "1 verified outputs in the last wave, 41 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 40
@@ -1501,6 +1501,13 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T11:36:14.743097+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T11:32:20.124447+05:00",
       "title": "Generated JSON file",
       "department": "agent-hunter",
@@ -2398,22 +2405,22 @@
     }
   ],
   "fleet_wave": {
-    "assigned": 11,
+    "assigned": 12,
     "passed": 2,
     "providers": 0,
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-27T11:31:14.702029+05:00",
+    "updated_at": "2026-12-27T11:36:14.745097+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 186,
+    "waves_audited": 187,
     "departments": [
       {
         "id": "apps-ai-software",
         "name": "Apps & AI Software",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 0
@@ -2443,7 +2450,7 @@
         "name": "Websites Management",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 1
@@ -2473,7 +2480,7 @@
         "name": "Public-Interest Trend Radar",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 2
@@ -2496,7 +2503,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 40
+        "today": 41
       },
       {
         "id": "api-auto-healer",
@@ -2506,7 +2513,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 40
+        "today": 41
       }
     ],
     "agents": {
