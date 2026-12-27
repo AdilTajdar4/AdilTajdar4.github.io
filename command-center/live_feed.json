@@ -1,11 +1,6 @@
 {
-  "at": 1798349475,
+  "at": 1798349484,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798348811
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
@@ -24,7 +19,7 @@
     [
       "Codex CLI",
       "Coding session",
-      1798349135
+      1798349134
     ]
   ],
   "metrics": {
@@ -35,20 +30,20 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 62
+    "Fleet tasks today": 64
   },
   "events": [
+    [
+      1798349474,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798349181,
       "Fleet · 2/15 passed in 244s"
     ],
     [
-      1798349135,
+      1798349134,
       "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798348811,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798348401,
