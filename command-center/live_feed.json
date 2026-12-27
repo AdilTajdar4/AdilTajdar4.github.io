@@ -1,5 +1,5 @@
 {
-  "at": 1798402466,
+  "at": 1798402477,
   "workers": [
     [
       "ctx-vault",
@@ -25,9 +25,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 0
+    "Fleet tasks today": 20
   },
   "events": [
+    [
+      1798402469,
+      "Fleet · 20/21 passed in 873s"
+    ],
     [
       1798399660,
       "Off-Quota Supervisor · Started · Verified task queue"
@@ -183,10 +187,6 @@
     [
       1798354795,
       "Fleet · 2/11 passed in 245s"
-    ],
-    [
-      1798353681,
-      "Fleet · 2/11 passed in 244s"
     ]
   ],
   "missing": [
