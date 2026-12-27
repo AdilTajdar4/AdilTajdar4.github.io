@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T13:44:22.591407+05:00",
+  "generated_at": "2026-12-27T13:45:51.902591+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 156,
+    "tasks_completed_today": 159,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 1 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 1
+      "tasks_today": 2
     },
     {
       "id": "cybersecurity-privacy",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 48 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 47,
+      "tasks_today": 48,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 48 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 47
+      "tasks_today": 48
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,27 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T13:45:36.579701+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T13:45:11.639639+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T13:45:11.639639+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T13:44:22.558139+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2713,7 +2734,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T13:40:41+05:00",
+    "updated_at": "2026-12-27T13:45:51+05:00",
     "current_task": null,
     "published": [
       {
