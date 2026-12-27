@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:13:14.820460+05:00",
+  "generated_at": "2026-12-27T10:16:31.545567+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -2209,7 +2209,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T10:09:49+05:00",
+    "updated_at": "2026-12-27T10:16:31+05:00",
     "current_task": "Kalyxira slice 1/8: native kx.http + kx.data",
     "published": [
       {
@@ -2355,6 +2355,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 638
+    "host_paused_minutes_24h": 641
   }
 }
