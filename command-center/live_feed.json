@@ -1,26 +1,31 @@
 {
-  "at": 1798346350,
+  "at": 1798347338,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798346361
+    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798327244
+      1798327983
     ],
     [
       "ctx-vault",
       "Context service",
-      1798327244
+      1798327983
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798345656
+      1798346394
     ]
   ],
   "metrics": {
     "Datasets": 11,
     "Upvotes": 10,
-    "Downloads": 175,
+    "Downloads": 179,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -29,16 +34,20 @@
   },
   "events": [
     [
+      1798346394,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798346361,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
+    [
       1798346059,
       "Fleet · 2/11 passed in 244s"
     ],
     [
       1798345758,
       "Fleet · 2/11 passed in 244s"
-    ],
-    [
-      1798345656,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798345458,
@@ -117,11 +126,11 @@
       "Fleet · 5/15 passed in 263s"
     ],
     [
-      1798327244,
+      1798327983,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798327244,
+      1798327983,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -183,10 +192,6 @@
     [
       1798304645,
       "Fleet · 2/13 passed in 244s"
-    ],
-    [
-      1798304473,
-      "Local draft · Kalyxira Banking/Fintech precision, security & Legal/IP ownership pack"
     ]
   ],
   "missing": [
