@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T16:52:47.886980+05:00",
+  "generated_at": "2026-12-27T16:57:06.666311+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 325,
+    "tasks_completed_today": 330,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -45,7 +45,7 @@
       "focus": "0 verified outputs in the last wave, 10 today.",
       "agents": 7,
       "working": 1,
-      "tasks_today": 11
+      "tasks_today": 14
     },
     {
       "id": "github-tools",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 64 today.",
       "agents": 26,
       "working": 4,
-      "tasks_today": 65,
+      "tasks_today": 66,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 64 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 65
+      "tasks_today": 66
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,41 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T16:54:58.645118+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:53:38.548232+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:52:58.699805+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:52:57.211759+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:52:57.211759+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T16:52:47.851477+05:00",
       "title": "Generated JSON file",
@@ -3896,8 +3931,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T16:51:56+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-27T16:57:06+05:00",
+    "current_task": "Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -4050,8 +4085,8 @@
       }
     ],
     "queue": {
-      "queued": 6,
-      "running": 0,
+      "queued": 5,
+      "running": 1,
       "done": 19,
       "rejected": 7,
       "blocked": 7
