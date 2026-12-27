@@ -1,5 +1,5 @@
 {
-  "at": 1798385545,
+  "at": 1798385856,
   "workers": [
     [
       "ctx-vault",
@@ -17,9 +17,9 @@
       1798379113
     ],
     [
-      "Codex CLI",
+      "Claude Code",
       "Coding session",
-      1798385069
+      1798385822
     ]
   ],
   "metrics": {
@@ -34,12 +34,12 @@
   },
   "events": [
     [
-      1798385354,
-      "Fleet · 18/16 passed in 704s"
+      1798385822,
+      "Claude Code · Started · Coding session"
     ],
     [
-      1798385069,
-      "Codex CLI · Started · Coding session"
+      1798385354,
+      "Fleet · 18/16 passed in 704s"
     ],
     [
       1798384898,

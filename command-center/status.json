@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:32:17.064691+05:00",
+  "generated_at": "2026-12-27T20:37:28.500489+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -4596,8 +4596,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T20:32:17+05:00",
-    "current_task": "Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate",
+    "updated_at": "2026-12-27T20:37:28+05:00",
+    "current_task": "ctx-vault flagship 50% token saver: real CLI dogfood & benchmark",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -4770,6 +4770,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 897
+    "host_paused_minutes_24h": 887
   }
 }
