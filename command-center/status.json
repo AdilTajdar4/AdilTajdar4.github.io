@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T13:49:31.047283+05:00",
+  "generated_at": "2026-12-27T13:51:01.423476+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 167,
+    "tasks_completed_today": 171,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -61,7 +61,7 @@
       "focus": "0 verified outputs in the last wave, 3 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 3
+      "tasks_today": 4
     },
     {
       "id": "qa-cross-verification",
@@ -69,7 +69,7 @@
       "focus": "0 verified outputs in the last wave, 3 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 3
+      "tasks_today": 4
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 49 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 48,
+      "tasks_today": 49,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 49 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 48
+      "tasks_today": 49
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,34 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T13:51:00.782887+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T13:50:21.267099+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T13:50:11.571260+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T13:50:11.571260+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T13:49:31.016529+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2790,7 +2818,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T13:45:51+05:00",
+    "updated_at": "2026-12-27T13:51:01+05:00",
     "current_task": null,
     "published": [
       {
