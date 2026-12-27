@@ -1,11 +1,6 @@
 {
-  "at": 1798388563,
+  "at": 1798388874,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Elections",
-      1798388555
-    ],
     [
       "ctx-vault",
       "Context service",
@@ -33,10 +28,6 @@
     "Fleet tasks today": 403
   },
   "events": [
-    [
-      1798388555,
-      "Kaggle kernel · Started · Elections"
-    ],
     [
       1798388414,
       "Fleet · 17/17 passed in 731s"
@@ -192,6 +183,10 @@
     [
       1798353381,
       "Fleet · 2/12 passed in 244s"
+    ],
+    [
+      1798353081,
+      "Fleet · 2/11 passed in 244s"
     ]
   ],
   "missing": [
