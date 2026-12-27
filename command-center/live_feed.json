@@ -1,10 +1,10 @@
 {
-  "at": 1798388253,
+  "at": 1798388414,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798346815
+      1798346814
     ],
     [
       "Fleet Daemon",
@@ -25,9 +25,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 386
+    "Fleet tasks today": 403
   },
   "events": [
+    [
+      1798388406,
+      "Fleet · 17/17 passed in 721s"
+    ],
     [
       1798387684,
       "Fleet · 14/14 passed in 715s"
@@ -182,10 +186,6 @@
     ],
     [
       1798353081,
-      "Fleet · 2/11 passed in 244s"
-    ],
-    [
-      1798352781,
       "Fleet · 2/11 passed in 244s"
     ]
   ],
