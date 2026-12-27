@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T01:52:13.371212+05:00",
+  "generated_at": "2026-12-28T01:54:30.128214+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 74,
+    "tasks_completed_today": 77,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -69,7 +69,7 @@
       "focus": "1 verified outputs in the last wave, 7 today.",
       "agents": 4,
       "working": 1,
-      "tasks_today": 7
+      "tasks_today": 8
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 4 today.",
       "agents": 26,
       "working": 1,
-      "tasks_today": 3,
+      "tasks_today": 4,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 4 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 3
+      "tasks_today": 4
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,27 @@
   ],
   "activity": [
     {
+      "time": "2026-12-28T01:53:47.480698+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T01:52:24.185202+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T01:52:24.185202+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-28T01:52:13.341281+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2139,8 +2160,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T01:49:18+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-28T01:54:30+05:00",
+    "current_task": "Kalyxira slice 6/8: free n8n Community Edition bundling + Studio integration",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2301,7 +2322,7 @@
     ],
     "queue": {
       "queued": 3,
-      "running": 0,
+      "running": 1,
       "done": 22,
       "rejected": 7,
       "blocked": 7
