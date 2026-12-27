@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T11:15:47.095035+05:00",
+  "generated_at": "2026-12-27T11:16:14.776455+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 116,
+    "tasks_completed_today": 117,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "36 urgency audits today.",
+      "focus": "37 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 36
+      "tasks_today": 37
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 36 today.",
+      "focus": "1 verified outputs in the last wave, 37 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 36,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 36 today.",
+      "focus": "1 verified outputs in the last wave, 37 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 36
@@ -1501,6 +1501,13 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T11:16:14.742610+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T11:12:20.087180+05:00",
       "title": "Generated JSON file",
       "department": "agent-hunter",
@@ -2320,9 +2327,9 @@
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-27T11:11:14.690789+05:00",
+    "updated_at": "2026-12-27T11:16:14.745957+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 182,
+    "waves_audited": 183,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -2379,7 +2386,7 @@
         "name": "QA Cross-Verification",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 2
@@ -2399,7 +2406,7 @@
         "name": "Cybersecurity & Privacy",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 0
@@ -2412,7 +2419,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 36
+        "today": 37
       },
       {
         "id": "api-auto-healer",
@@ -2422,7 +2429,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 36
+        "today": 37
       }
     ],
     "agents": {
