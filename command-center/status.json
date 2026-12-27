@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T16:18:55.502154+05:00",
+  "generated_at": "2026-12-27T16:24:06.954320+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 276,
+    "tasks_completed_today": 283,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -13,7 +13,7 @@
       "focus": "6 verified outputs in the last wave, 16 today.",
       "agents": 66,
       "working": 8,
-      "tasks_today": 16
+      "tasks_today": 17
     },
     {
       "id": "legal-publicity",
@@ -21,7 +21,7 @@
       "focus": "5 verified outputs in the last wave, 11 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 13
+      "tasks_today": 14
     },
     {
       "id": "cybersecurity-privacy",
@@ -29,7 +29,7 @@
       "focus": "0 verified outputs in the last wave, 5 today.",
       "agents": 2,
       "working": 0,
-      "tasks_today": 7
+      "tasks_today": 9
     },
     {
       "id": "websites-management",
@@ -45,7 +45,7 @@
       "focus": "0 verified outputs in the last wave, 6 today.",
       "agents": 7,
       "working": 1,
-      "tasks_today": 7
+      "tasks_today": 8
     },
     {
       "id": "github-tools",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 62 today.",
       "agents": 26,
       "working": 4,
-      "tasks_today": 63,
+      "tasks_today": 64,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 62 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 63
+      "tasks_today": 64
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,55 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T16:23:36.434428+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:22:16.816953+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:21:36.740419+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:21:35.640406+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:21:35.640406+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:20:44.615983+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:19:28.560007+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T16:18:49.252400+05:00",
       "title": "Generated JSON file",
@@ -3553,7 +3602,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T16:18:55+05:00",
+    "updated_at": "2026-12-27T16:24:06+05:00",
     "current_task": "Kalyxira slice 3/8: native kx.web + kx.workflow",
     "published": [
       {
@@ -3700,9 +3749,9 @@
       }
     ],
     "queue": {
-      "queued": 7,
+      "queued": 6,
       "running": 1,
-      "done": 17,
+      "done": 18,
       "rejected": 7,
       "blocked": 7
     },
