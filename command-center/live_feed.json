@@ -1,15 +1,15 @@
 {
-  "at": 1798348197,
+  "at": 1798348401,
   "workers": [
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798328348
+      1798328349
     ],
     [
       "ctx-vault",
       "Context service",
-      1798328348
+      1798328349
     ],
     [
       "Off-Quota Supervisor",
@@ -25,9 +25,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 58
+    "Fleet tasks today": 60
   },
   "events": [
+    [
+      1798348394,
+      "Fleet · 2/12 passed in 235s"
+    ],
     [
       1798347659,
       "Fleet · 2/11 passed in 244s"
@@ -125,11 +129,11 @@
       "Fleet · 5/15 passed in 263s"
     ],
     [
-      1798328348,
+      1798328349,
       "ctx-vault · Started · Context service"
     ],
     [
-      1798328348,
+      1798328349,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -183,10 +187,6 @@
     [
       1798305245,
       "Fleet · 2/12 passed in 243s"
-    ],
-    [
-      1798304945,
-      "Fleet · 2/11 passed in 243s"
     ]
   ],
   "missing": [
