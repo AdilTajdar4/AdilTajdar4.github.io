@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T06:00:26.783575+05:00",
+  "generated_at": "2026-12-27T06:02:18.920625+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 32,
+    "tasks_completed_today": 33,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -82,15 +82,15 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "8 urgency audits today.",
+      "focus": "9 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 8
+      "tasks_today": 9
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 8 today.",
+      "focus": "1 verified outputs in the last wave, 9 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 8,
@@ -99,7 +99,7 @@
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 8 today.",
+      "focus": "1 verified outputs in the last wave, 9 today.",
       "agents": 26,
       "working": 0,
       "tasks_today": 8
@@ -1501,6 +1501,13 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T06:02:18.891423+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T05:58:24.232588+05:00",
       "title": "Generated JSON file",
       "department": "agent-hunter",
@@ -1726,15 +1733,15 @@
     }
   ],
   "fleet_wave": {
-    "assigned": 14,
+    "assigned": 13,
     "passed": 2,
     "providers": 0,
     "models": 0
   },
   "accountability": {
-    "updated_at": "2026-12-27T05:57:18.837652+05:00",
+    "updated_at": "2026-12-27T06:02:18.891959+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 154,
+    "waves_audited": 155,
     "departments": [
       {
         "id": "apps-ai-software",
@@ -1751,7 +1758,7 @@
         "name": "GitHub & Tools",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 0
@@ -1781,7 +1788,7 @@
         "name": "Legal Publicity",
         "alert": true,
         "status": "idle",
-        "assigned": 2,
+        "assigned": 1,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 0
@@ -1801,7 +1808,7 @@
         "name": "Public-Interest Trend Radar",
         "alert": true,
         "status": "idle",
-        "assigned": 4,
+        "assigned": 3,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 2
@@ -1824,7 +1831,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 8
+        "today": 9
       },
       {
         "id": "api-auto-healer",
@@ -1834,7 +1841,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 8
+        "today": 9
       }
     ],
     "agents": {
