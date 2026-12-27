@@ -1,5 +1,5 @@
 {
-  "at": 1798404567,
+  "at": 1798404741,
   "workers": [
     [
       "ctx-vault",
@@ -20,14 +20,18 @@
   "metrics": {
     "Datasets": 16,
     "Upvotes": 11,
-    "Downloads": 240,
+    "Downloads": 241,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 58
+    "Fleet tasks today": 77
   },
   "events": [
+    [
+      1798404733,
+      "Fleet · 19/17 passed in 705s"
+    ],
     [
       1798404538,
       "Local draft · Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate"
@@ -183,10 +187,6 @@
     [
       1798359042,
       "ctx-vault · Started · Context service"
-    ],
-    [
-      1798358293,
-      "Fleet · 2/11 passed in 247s"
     ]
   ],
   "missing": [
