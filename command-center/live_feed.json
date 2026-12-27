@@ -1,20 +1,20 @@
 {
-  "at": 1798359262,
+  "at": 1798360849,
   "workers": [
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798332834
+      1798334256
     ],
     [
       "ctx-vault",
       "Context service",
-      1798332834
+      1798334256
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798351245
+      1798352668
     ]
   ],
   "metrics": {
@@ -29,8 +29,8 @@
   },
   "events": [
     [
-      1798359254,
-      "Fleet · 2/12 passed in 235s"
+      1798359262,
+      "Fleet · 2/12 passed in 245s"
     ],
     [
       1798358293,
@@ -65,6 +65,10 @@
       "Fleet · 2/11 passed in 244s"
     ],
     [
+      1798352668,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
       1798352481,
       "Fleet · 2/11 passed in 244s"
     ],
@@ -83,10 +87,6 @@
     [
       1798351281,
       "Fleet · 2/13 passed in 244s"
-    ],
-    [
-      1798351245,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798351229,
@@ -177,16 +177,16 @@
       "Fleet · 2/11 passed in 244s"
     ],
     [
+      1798334256,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798334256,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
       1798334245,
       "Fleet · 2/11 passed in 243s"
-    ],
-    [
-      1798333945,
-      "Fleet · 2/11 passed in 243s"
-    ],
-    [
-      1798333645,
-      "Fleet · 2/12 passed in 243s"
     ]
   ],
   "missing": [
