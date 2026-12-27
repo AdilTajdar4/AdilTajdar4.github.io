@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T21:07:55.925527+05:00",
+  "generated_at": "2026-12-27T21:11:02.665441+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 470,
+    "tasks_completed_today": 474,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "1 verified outputs in the last wave, 34 today.",
       "agents": 6,
       "working": 1,
-      "tasks_today": 36
+      "tasks_today": 37
     },
     {
       "id": "cybersecurity-privacy",
@@ -69,7 +69,7 @@
       "focus": "1 verified outputs in the last wave, 37 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 37
+      "tasks_today": 38
     },
     {
       "id": "shorts-movies-studio",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 72 today.",
       "agents": 26,
       "working": 2,
-      "tasks_today": 73,
+      "tasks_today": 74,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 72 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 73
+      "tasks_today": 74
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T21:10:06.793631+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T21:08:49.057446+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T21:08:06.457367+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T21:08:06.457367+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T21:07:55.889350+05:00",
       "title": "Generated JSON file",
@@ -4911,8 +4939,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T21:05:52+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-27T21:11:02+05:00",
+    "current_task": "Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -5072,8 +5100,8 @@
       }
     ],
     "queue": {
-      "queued": 5,
-      "running": 0,
+      "queued": 4,
+      "running": 1,
       "done": 20,
       "rejected": 7,
       "blocked": 7
