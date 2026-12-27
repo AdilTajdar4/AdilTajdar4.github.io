@@ -1,10 +1,15 @@
 {
-  "at": 1798352181,
+  "at": 1798352463,
   "workers": [
     [
       "Kaggle kernel",
       "Kernel execution",
       1798350831
+    ],
+    [
+      "Kaggle kernel",
+      "Name That LLM",
+      1798350324
     ],
     [
       "Fleet Daemon",
@@ -19,12 +24,17 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798347241
+      1798347240
     ],
     [
       "Codex CLI",
       "Kaggle work",
-      1798352148
+      1798352147
+    ],
+    [
+      "Codex CLI",
+      "Kaggle work",
+      1798352243
     ]
   ],
   "metrics": {
@@ -39,11 +49,15 @@
   },
   "events": [
     [
-      1798352174,
-      "Fleet · 2/11 passed in 235s"
+      1798352243,
+      "Codex CLI · Started · Kaggle work"
     ],
     [
-      1798352148,
+      1798352181,
+      "Fleet · 2/11 passed in 243s"
+    ],
+    [
+      1798352147,
       "Codex CLI · Started · Kaggle work"
     ],
     [
@@ -79,6 +93,10 @@
       "Fleet · 2/11 passed in 245s"
     ],
     [
+      1798350324,
+      "Kaggle kernel · Started · Name That LLM"
+    ],
+    [
       1798350081,
       "Fleet · 2/11 passed in 244s"
     ],
@@ -107,7 +125,7 @@
       "Fleet · 2/12 passed in 243s"
     ],
     [
-      1798347241,
+      1798347240,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -189,14 +207,6 @@
     [
       1798331870,
       "Fleet · 6/15 passed in 268s"
-    ],
-    [
-      1798331564,
-      "Fleet · 5/15 passed in 263s"
-    ],
-    [
-      1798328829,
-      "ctx-vault · Started · Context service"
     ]
   ],
   "missing": [
