@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:38:09.513155+05:00",
+  "generated_at": "2026-12-27T09:09:40.345422+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -2041,7 +2041,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T08:35:09+05:00",
+    "updated_at": "2026-12-27T09:09:40+05:00",
     "current_task": "Kalyxira Phase 2b: kx-ai free-API router, privacy guard & website",
     "published": [
       {
@@ -2187,6 +2187,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 669
+    "host_paused_minutes_24h": 639
   }
 }
