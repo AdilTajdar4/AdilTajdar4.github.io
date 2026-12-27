@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T15:49:53.539880+05:00",
+  "generated_at": "2026-12-27T15:54:45.584935+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 234,
+    "tasks_completed_today": 240,
     "live_free_api_providers": 1
   },
   "departments": [
     {
       "id": "kaggle-division",
       "name": "Kaggle Division",
-      "focus": "0 verified outputs in the last wave, 9 today.",
+      "focus": "1 verified outputs in the last wave, 10 today.",
       "agents": 66,
       "working": 2,
-      "tasks_today": 9
+      "tasks_today": 10
     },
     {
       "id": "legal-publicity",
@@ -34,10 +34,10 @@
     {
       "id": "websites-management",
       "name": "Websites Management",
-      "focus": "0 verified outputs in the last wave, 6 today.",
+      "focus": "1 verified outputs in the last wave, 7 today.",
       "agents": 5,
       "working": 0,
-      "tasks_today": 6
+      "tasks_today": 7
     },
     {
       "id": "apps-ai-software",
@@ -58,15 +58,15 @@
     {
       "id": "trend-radar",
       "name": "Public-Interest Trend Radar",
-      "focus": "1 verified outputs in the last wave, 10 today.",
+      "focus": "1 verified outputs in the last wave, 11 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 10
+      "tasks_today": 11
     },
     {
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
-      "focus": "1 verified outputs in the last wave, 7 today.",
+      "focus": "0 verified outputs in the last wave, 7 today.",
       "agents": 4,
       "working": 0,
       "tasks_today": 7
@@ -82,27 +82,27 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "60 urgency audits today.",
+      "focus": "61 urgency audits today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 60
+      "tasks_today": 61
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 60 today.",
+      "focus": "1 verified outputs in the last wave, 61 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 59,
+      "tasks_today": 60,
       "target": 500
     },
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 60 today.",
+      "focus": "1 verified outputs in the last wave, 61 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 59
+      "tasks_today": 60
     },
     {
       "id": "task-dispatcher",
@@ -976,7 +976,7 @@
       "department": "kaggle-division",
       "duty": "Free agent",
       "status": "working",
-      "tasks_today": 43
+      "tasks_today": 46
     },
     {
       "name": "Agent 109",
@@ -1500,6 +1500,48 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T15:54:45.542344+05:00",
+      "title": "Generated JSON file",
+      "department": "urgency-work-auditor",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T15:53:30.793060+05:00",
+      "title": "Generated JSON file",
+      "department": "websites-management",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T15:52:51.738664+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T15:52:15.035362+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T15:50:51.018903+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T15:50:51.018903+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T15:49:45.504386+05:00",
       "title": "Generated JSON file",
@@ -3140,49 +3182,19 @@
     }
   ],
   "fleet_wave": {
-    "assigned": 13,
-    "passed": 4,
+    "assigned": 15,
+    "passed": 5,
     "providers": 1,
     "models": 1
   },
   "accountability": {
-    "updated_at": "2026-12-27T15:49:45.505497+05:00",
+    "updated_at": "2026-12-27T15:54:45.544594+05:00",
     "counting_since": "2026-12-25T22:23:52+05:00",
-    "waves_audited": 206,
+    "waves_audited": 207,
     "departments": [
       {
         "id": "apps-ai-software",
         "name": "Apps & AI Software",
-        "alert": false,
-        "status": "idle",
-        "assigned": 1,
-        "last_wave": 0,
-        "last_two_waves": 1,
-        "today": 6
-      },
-      {
-        "id": "github-tools",
-        "name": "GitHub & Tools",
-        "alert": false,
-        "status": "idle",
-        "assigned": 1,
-        "last_wave": 0,
-        "last_two_waves": 2,
-        "today": 7
-      },
-      {
-        "id": "kaggle-division",
-        "name": "Kaggle Division",
-        "alert": false,
-        "status": "idle",
-        "assigned": 1,
-        "last_wave": 0,
-        "last_two_waves": 1,
-        "today": 9
-      },
-      {
-        "id": "websites-management",
-        "name": "Websites Management",
         "alert": true,
         "status": "idle",
         "assigned": 2,
@@ -3191,11 +3203,41 @@
         "today": 6
       },
       {
+        "id": "github-tools",
+        "name": "GitHub & Tools",
+        "alert": true,
+        "status": "idle",
+        "assigned": 1,
+        "last_wave": 0,
+        "last_two_waves": 0,
+        "today": 7
+      },
+      {
+        "id": "kaggle-division",
+        "name": "Kaggle Division",
+        "alert": false,
+        "status": "active",
+        "assigned": 2,
+        "last_wave": 1,
+        "last_two_waves": 1,
+        "today": 10
+      },
+      {
+        "id": "websites-management",
+        "name": "Websites Management",
+        "alert": false,
+        "status": "active",
+        "assigned": 2,
+        "last_wave": 1,
+        "last_two_waves": 1,
+        "today": 7
+      },
+      {
         "id": "legal-publicity",
         "name": "Legal Publicity",
         "alert": true,
         "status": "idle",
-        "assigned": 1,
+        "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 0,
         "today": 6
@@ -3204,9 +3246,9 @@
         "id": "qa-cross-verification",
         "name": "QA Cross-Verification",
         "alert": false,
-        "status": "active",
-        "assigned": 2,
-        "last_wave": 1,
+        "status": "idle",
+        "assigned": 1,
+        "last_wave": 0,
         "last_two_waves": 1,
         "today": 7
       },
@@ -3218,7 +3260,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 10
+        "today": 11
       },
       {
         "id": "cybersecurity-privacy",
@@ -3238,7 +3280,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 60
+        "today": 61
       },
       {
         "id": "api-auto-healer",
@@ -3248,13 +3290,13 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 60
+        "today": 61
       }
     ],
     "agents": {
       "registered": 173,
-      "producing": 2,
-      "zero_output": 4,
+      "producing": 1,
+      "zero_output": 5,
       "no_live_route": 167
     }
   },
