@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T14:29:06.249376+05:00",
+  "generated_at": "2026-12-27T14:32:57.344274+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 216,
+    "tasks_completed_today": 220,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "0 verified outputs in the last wave, 5 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 5
+      "tasks_today": 6
     },
     {
       "id": "cybersecurity-privacy",
@@ -29,7 +29,7 @@
       "focus": "0 verified outputs in the last wave, 4 today.",
       "agents": 2,
       "working": 0,
-      "tasks_today": 4
+      "tasks_today": 5
     },
     {
       "id": "websites-management",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 57 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 56,
+      "tasks_today": 57,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 57 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 56
+      "tasks_today": 57
     },
     {
       "id": "task-dispatcher",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T14:31:31.014437+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T14:30:52.517872+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T14:30:11.529305+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T14:30:11.529305+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T14:29:06.216483+05:00",
       "title": "Generated JSON file",
@@ -3133,7 +3161,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T14:27:47+05:00",
+    "updated_at": "2026-12-27T14:32:57+05:00",
     "current_task": null,
     "published": [
       {
