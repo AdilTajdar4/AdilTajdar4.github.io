@@ -1,5 +1,5 @@
 {
-  "at": 1798352593,
+  "at": 1798352781,
   "workers": [
     [
       "Kaggle kernel",
@@ -40,9 +40,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 84
+    "Fleet tasks today": 86
   },
   "events": [
+    [
+      1798352774,
+      "Fleet · 2/11 passed in 235s"
+    ],
     [
       1798352589,
       "Codex CLI · Started · Coding session"
@@ -198,10 +202,6 @@
     [
       1798332145,
       "Fleet · 3/17 passed in 243s"
-    ],
-    [
-      1798331870,
-      "Fleet · 6/15 passed in 268s"
     ]
   ],
   "missing": [
