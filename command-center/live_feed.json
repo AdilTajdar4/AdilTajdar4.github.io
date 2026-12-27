@@ -1,5 +1,5 @@
 {
-  "at": 1798385234,
+  "at": 1798385354,
   "workers": [
     [
       "ctx-vault",
@@ -30,9 +30,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 322
+    "Fleet tasks today": 340
   },
   "events": [
+    [
+      1798385346,
+      "Fleet · 18/16 passed in 695s"
+    ],
     [
       1798385069,
       "Codex CLI · Started · Coding session"
@@ -187,10 +191,6 @@
     ],
     [
       1798351883,
-      "Fleet · 2/11 passed in 245s"
-    ],
-    [
-      1798351582,
       "Fleet · 2/11 passed in 245s"
     ]
   ],
