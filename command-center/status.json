@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T10:16:31.545567+05:00",
+  "generated_at": "2026-12-27T10:25:58.615105+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 84,
+    "tasks_completed_today": 86,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 26 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 25,
+      "tasks_today": 26,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 26 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 25
+      "tasks_today": 26
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,20 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T10:17:06.870019+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T10:17:06.870019+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T10:13:14.776006+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2209,7 +2223,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T10:16:31+05:00",
+    "updated_at": "2026-12-27T10:25:58+05:00",
     "current_task": "Kalyxira slice 1/8: native kx.http + kx.data",
     "published": [
       {
@@ -2355,6 +2369,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 641
+    "host_paused_minutes_24h": 646
   }
 }
