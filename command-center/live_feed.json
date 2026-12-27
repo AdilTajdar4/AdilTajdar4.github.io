@@ -1,5 +1,5 @@
 {
-  "at": 1798372253,
+  "at": 1798372324,
   "workers": [
     [
       "Kaggle kernel",
@@ -12,11 +12,6 @@
       1798370161
     ],
     [
-      "Kaggle kernel",
-      "Name That LLM",
-      1798370477
-    ],
-    [
       "ctx-vault",
       "Context service",
       1798338280
@@ -24,18 +19,18 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798356691
+      1798356692
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798370578
+      1798370579
     ]
   ],
   "metrics": {
     "Datasets": 12,
     "Upvotes": 10,
-    "Downloads": 208,
+    "Downloads": 209,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -44,16 +39,16 @@
   },
   "events": [
     [
+      1798372304,
+      "Local draft · Kalyxira slice 3/8: native kx.web + kx.workflow"
+    ],
+    [
       1798371498,
       "Fleet · 21/18 passed in 1006s"
     ],
     [
-      1798370578,
+      1798370579,
       "Fleet Daemon · Started · Five-minute analysis waves"
-    ],
-    [
-      1798370477,
-      "Kaggle kernel · Started · Name That LLM"
     ],
     [
       1798370247,
@@ -140,7 +135,7 @@
       "Fleet · 2/13 passed in 246s"
     ],
     [
-      1798356691,
+      1798356692,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [

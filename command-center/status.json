@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:50:46.767581+05:00",
+  "generated_at": "2026-12-27T16:51:56.163169+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -3756,8 +3756,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T16:50:46+05:00",
-    "current_task": "Kalyxira slice 3/8: native kx.web + kx.workflow",
+    "updated_at": "2026-12-27T16:51:56+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -3775,6 +3775,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-27T16:51:44+05:00",
+        "title": "Kalyxira slice 3/8: native kx.web + kx.workflow",
+        "stream": "",
+        "checks_passed": 144,
+        "url": null
+      },
       {
         "time": "2026-12-27T16:03:18+05:00",
         "title": "Kalyxira slice 2/8: native kx.db + kx.crypto",
@@ -3904,8 +3911,8 @@
     ],
     "queue": {
       "queued": 6,
-      "running": 1,
-      "done": 18,
+      "running": 0,
+      "done": 19,
       "rejected": 7,
       "blocked": 7
     },
