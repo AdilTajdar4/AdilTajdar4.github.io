@@ -1,10 +1,15 @@
 {
-  "at": 1798370032,
+  "at": 1798370247,
   "workers": [
     [
       "Kaggle kernel",
       "Santa 2026",
       1798364029
+    ],
+    [
+      "Kaggle kernel",
+      "Kernel execution",
+      1798370161
     ],
     [
       "ctx-vault",
@@ -30,9 +35,17 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 181
+    "Fleet tasks today": 204
   },
   "events": [
+    [
+      1798370238,
+      "Fleet · 23/13 passed in 1030s"
+    ],
+    [
+      1798370161,
+      "Kaggle kernel · Started · Kernel execution"
+    ],
     [
       1798369398,
       "Local draft · Kalyxira slice 2/8: native kx.db + kx.crypto"
@@ -184,14 +197,6 @@
     [
       1798349781,
       "Fleet · 2/11 passed in 244s"
-    ],
-    [
-      1798349484,
-      "Fleet · 2/11 passed in 247s"
-    ],
-    [
-      1798349181,
-      "Fleet · 2/15 passed in 244s"
     ]
   ],
   "missing": [
