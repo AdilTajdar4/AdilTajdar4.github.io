@@ -1,41 +1,31 @@
 {
-  "at": 1798313719,
+  "at": 1798331341,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798306569
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798285084
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798300984
+      1798318469
     ],
     [
       "ctx-vault",
       "Context service",
-      1798300984
+      1798318469
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798303204
+      1798320689
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798313689
+      1798331174
     ]
   ],
   "metrics": {
     "Datasets": 11,
     "Upvotes": 10,
-    "Downloads": 128,
+    "Downloads": 168,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -44,12 +34,24 @@
   },
   "events": [
     [
-      1798313712,
-      "Fleet · 2/11 passed in 235s"
+      1798331174,
+      "Codex CLI · Started · Coding session"
     ],
     [
-      1798313689,
-      "Codex CLI · Started · Coding session"
+      1798320689,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798318469,
+      "ctx-vault · Started · Context service"
+    ],
+    [
+      1798318469,
+      "Fleet Daemon · Started · Five-minute analysis waves"
+    ],
+    [
+      1798313719,
+      "Fleet · 2/11 passed in 244s"
     ],
     [
       1798313419,
@@ -86,10 +88,6 @@
     [
       1798306678,
       "Fleet · 2/11 passed in 245s"
-    ],
-    [
-      1798306569,
-      "Kaggle kernel · Started · Kernel execution"
     ],
     [
       1798306014,
@@ -132,24 +130,12 @@
       "Fleet · 2/12 passed in 244s"
     ],
     [
-      1798303204,
-      "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
       1798303150,
       "Fleet · 2/12 passed in 248s"
     ],
     [
       1798302845,
       "Fleet · 2/11 passed in 244s"
-    ],
-    [
-      1798300984,
-      "ctx-vault · Started · Context service"
-    ],
-    [
-      1798300984,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798299958,
@@ -201,6 +187,10 @@
     ],
     [
       1798295972,
+      "Fleet · 2/11 passed in 243s"
+    ],
+    [
+      1798295672,
       "Fleet · 2/11 passed in 243s"
     ]
   ],

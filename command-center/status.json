@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T00:35:12.714516+05:00",
+  "generated_at": "2026-12-27T05:28:53.824335+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 4,
+    "tasks_completed_today": 6,
     "live_free_api_providers": 0
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 2 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 1,
+      "tasks_today": 2,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 2 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 1
+      "tasks_today": 2
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,20 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T00:36:59.523324+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T00:36:59.519324+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T00:35:12.680885+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -1649,8 +1663,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T00:32:58+05:00",
-    "current_task": "Kalyxira continuous multi-agent stdlib expansion, data packs & stress fuzzing",
+    "updated_at": "2026-12-27T05:28:53+05:00",
+    "current_task": "Kalyxira Phase 2b: kx-ai free-API router, privacy guard & website",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -1795,6 +1809,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 518
+    "host_paused_minutes_24h": 742
   }
 }
