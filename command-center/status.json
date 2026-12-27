@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:54:45.584935+05:00",
+  "generated_at": "2026-12-27T15:54:57.411164+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -3301,7 +3301,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T15:49:41+05:00",
+    "updated_at": "2026-12-27T15:54:53+05:00",
     "current_task": "Kalyxira slice 2/8: native kx.db + kx.crypto",
     "published": [
       {

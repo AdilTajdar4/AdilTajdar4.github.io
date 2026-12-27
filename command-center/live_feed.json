@@ -1,35 +1,20 @@
 {
-  "at": 1798368894,
+  "at": 1798368906,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798368860
-    ],
-    [
-      "Kaggle kernel",
-      "Santa 2026",
-      1798364029
-    ],
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798368879
-    ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798338196
+      1798338197
     ],
     [
       "ctx-vault",
       "Context service",
-      1798338196
+      1798338197
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798356607
+      1798356608
     ]
   ],
   "metrics": {
@@ -44,16 +29,8 @@
   },
   "events": [
     [
-      1798368885,
-      "Fleet · 5/15 passed in 235s"
-    ],
-    [
-      1798368879,
-      "Kaggle kernel · Started · Kernel execution"
-    ],
-    [
-      1798368860,
-      "Kaggle kernel · Started · Kernel execution"
+      1798368894,
+      "Fleet · 5/15 passed in 246s"
     ],
     [
       1798368602,
@@ -66,10 +43,6 @@
     [
       1798364083,
       "Fleet · 4/15 passed in 274s"
-    ],
-    [
-      1798364029,
-      "Kaggle kernel · Started · Santa 2026"
     ],
     [
       1798363753,
@@ -124,7 +97,7 @@
       "Fleet · 2/13 passed in 246s"
     ],
     [
-      1798356607,
+      1798356608,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -202,6 +175,18 @@
     [
       1798349181,
       "Fleet · 2/15 passed in 244s"
+    ],
+    [
+      1798348401,
+      "Fleet · 2/12 passed in 244s"
+    ],
+    [
+      1798347659,
+      "Fleet · 2/11 passed in 244s"
+    ],
+    [
+      1798347359,
+      "Fleet · 2/12 passed in 243s"
     ]
   ],
   "missing": [
