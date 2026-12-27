@@ -1,26 +1,31 @@
 {
-  "at": 1798380644,
+  "at": 1798381928,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798343999
+      1798345023
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798362410
+      1798363434
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798376297
+      1798377322
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798381714
     ]
   ],
   "metrics": {
     "Datasets": 13,
     "Upvotes": 11,
-    "Downloads": 210,
+    "Downloads": 211,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -29,11 +34,15 @@
   },
   "events": [
     [
+      1798381714,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
       1798379776,
       "Fleet · 23/18 passed in 874s"
     ],
     [
-      1798376297,
+      1798377322,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -85,6 +94,10 @@
       "Fleet · 4/16 passed in 244s"
     ],
     [
+      1798363434,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
       1798363154,
       "Fleet · 5/15 passed in 245s"
     ],
@@ -95,10 +108,6 @@
     [
       1798362553,
       "Fleet · 4/16 passed in 244s"
-    ],
-    [
-      1798362410,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798362253,
@@ -183,10 +192,6 @@
     [
       1798350981,
       "Fleet · 2/15 passed in 244s"
-    ],
-    [
-      1798350681,
-      "Fleet · 2/11 passed in 243s"
     ]
   ],
   "missing": [
