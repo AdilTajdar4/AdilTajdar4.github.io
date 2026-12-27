@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T16:03:20.728046+05:00",
+  "generated_at": "2026-12-27T16:08:32.583001+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 250,
+    "tasks_completed_today": 251,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "0 verified outputs in the last wave, 6 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 8
+      "tasks_today": 9
     },
     {
       "id": "cybersecurity-privacy",
@@ -1500,6 +1500,13 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T16:03:28.990958+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T16:00:09.713830+05:00",
       "title": "Generated JSON file",
@@ -3371,8 +3378,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T16:03:20+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-27T16:08:32+05:00",
+    "current_task": "Kalyxira slice 3/8: native kx.web + kx.workflow",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -3518,8 +3525,8 @@
       }
     ],
     "queue": {
-      "queued": 8,
-      "running": 0,
+      "queued": 7,
+      "running": 1,
       "done": 17,
       "rejected": 7,
       "blocked": 7
