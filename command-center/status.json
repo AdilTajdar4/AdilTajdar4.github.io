@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T16:39:44.165576+05:00",
+  "generated_at": "2026-12-27T16:45:36.452923+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 303,
+    "tasks_completed_today": 305,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -29,7 +29,7 @@
       "focus": "5 verified outputs in the last wave, 10 today.",
       "agents": 2,
       "working": 1,
-      "tasks_today": 13
+      "tasks_today": 14
     },
     {
       "id": "websites-management",
@@ -53,7 +53,7 @@
       "focus": "4 verified outputs in the last wave, 11 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 13
+      "tasks_today": 14
     },
     {
       "id": "trend-radar",
@@ -1500,6 +1500,20 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-27T16:41:01.585711+05:00",
+      "title": "Generated JSON file",
+      "department": "github-tools",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T16:40:21.649836+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-27T16:39:40.354070+05:00",
       "title": "Generated JSON file",
@@ -3742,7 +3756,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T16:39:44+05:00",
+    "updated_at": "2026-12-27T16:45:36+05:00",
     "current_task": "Kalyxira slice 3/8: native kx.web + kx.workflow",
     "published": [
       {
@@ -3902,6 +3916,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 782
+    "host_paused_minutes_24h": 783
   }
 }
