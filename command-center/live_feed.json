@@ -1,5 +1,5 @@
 {
-  "at": 1798331341,
+  "at": 1798331564,
   "workers": [
     [
       "Fleet Daemon",
@@ -30,9 +30,13 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 4
+    "Fleet tasks today": 9
   },
   "events": [
+    [
+      1798331558,
+      "Fleet · 5/15 passed in 255s"
+    ],
     [
       1798331174,
       "Codex CLI · Started · Coding session"
@@ -187,10 +191,6 @@
     ],
     [
       1798295972,
-      "Fleet · 2/11 passed in 243s"
-    ],
-    [
-      1798295672,
       "Fleet · 2/11 passed in 243s"
     ]
   ],
