@@ -1,15 +1,10 @@
 {
-  "at": 1798384924,
+  "at": 1798385234,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798384911
-    ],
     [
       "ctx-vault",
       "Context service",
-      1798346815
+      1798346814
     ],
     [
       "Off-Quota Supervisor",
@@ -20,6 +15,11 @@
       "Fleet Daemon",
       "Five-minute analysis waves",
       1798379113
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798385069
     ]
   ],
   "metrics": {
@@ -34,8 +34,8 @@
   },
   "events": [
     [
-      1798384911,
-      "Kaggle kernel · Started · Kernel execution"
+      1798385069,
+      "Codex CLI · Started · Coding session"
     ],
     [
       1798384898,
