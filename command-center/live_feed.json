@@ -1,25 +1,25 @@
 {
-  "at": 1798382239,
+  "at": 1798382683,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798345023
+      1798345240
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798363434
+      1798363652
     ],
     [
       "Fleet Daemon",
       "Five-minute analysis waves",
-      1798377322
+      1798377539
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798381715
+      1798381932
     ]
   ],
   "metrics": {
@@ -38,7 +38,7 @@
       "Fleet · 16/19 passed in 1199s"
     ],
     [
-      1798381715,
+      1798381932,
       "Codex CLI · Started · Coding session"
     ],
     [
@@ -46,7 +46,7 @@
       "Fleet · 23/18 passed in 874s"
     ],
     [
-      1798377322,
+      1798377539,
       "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
@@ -94,12 +94,12 @@
       "Fleet · 5/15 passed in 244s"
     ],
     [
-      1798363453,
-      "Fleet · 4/16 passed in 244s"
+      1798363652,
+      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
-      1798363434,
-      "Off-Quota Supervisor · Started · Verified task queue"
+      1798363453,
+      "Fleet · 4/16 passed in 244s"
     ],
     [
       1798363154,
