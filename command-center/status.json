@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T05:32:38.614006+05:00",
+  "generated_at": "2026-12-27T05:34:04.096424+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
-    "tasks_completed_today": 10,
+    "tasks_completed_today": 13,
     "live_free_api_providers": 1
   },
   "departments": [
@@ -13,7 +13,7 @@
       "focus": "1 verified outputs in the last wave, 1 today.",
       "agents": 66,
       "working": 2,
-      "tasks_today": 1
+      "tasks_today": 2
     },
     {
       "id": "legal-publicity",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 3 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 2,
+      "tasks_today": 3,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 3 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 2
+      "tasks_today": 3
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,27 @@
   ],
   "activity": [
     {
+      "time": "2026-12-27T05:33:43.152876+05:00",
+      "title": "Generated JSON file",
+      "department": "kaggle-division",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T05:33:24.272873+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-27T05:33:24.272873+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-27T05:32:38.587573+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -1691,7 +1712,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-27T05:28:53+05:00",
+    "updated_at": "2026-12-27T05:34:04+05:00",
     "current_task": "Kalyxira Phase 2b: kx-ai free-API router, privacy guard & website",
     "published": [
       {
@@ -1831,7 +1852,7 @@
       "blocked": 7
     },
     "providers": {
-      "OpenRouter": "rate limited",
+      "OpenRouter": "unreachable",
       "Gemini": "rate limited",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
