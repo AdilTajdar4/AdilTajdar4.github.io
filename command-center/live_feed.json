@@ -1,5 +1,5 @@
 {
-  "at": 1798380024,
+  "at": 1798380334,
   "workers": [
     [
       "ctx-vault",
@@ -15,6 +15,11 @@
       "Fleet Daemon",
       "Five-minute analysis waves",
       1798376297
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798380037
     ]
   ],
   "metrics": {
@@ -28,6 +33,10 @@
     "Fleet tasks today": 290
   },
   "events": [
+    [
+      1798380037,
+      "Codex CLI · Started · Coding session"
+    ],
     [
       1798379776,
       "Fleet · 23/18 passed in 874s"
@@ -183,10 +192,6 @@
     [
       1798350981,
       "Fleet · 2/15 passed in 244s"
-    ],
-    [
-      1798350681,
-      "Fleet · 2/11 passed in 243s"
     ]
   ],
   "missing": [
