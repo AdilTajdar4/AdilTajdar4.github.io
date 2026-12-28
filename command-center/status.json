@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T18:47:16.994722+05:00",
+  "generated_at": "2026-12-28T18:49:28.628897+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 129,
+    "tasks_completed_today": 133,
     "live_free_api_providers": 3
   },
   "departments": [
@@ -21,7 +21,7 @@
       "focus": "0 verified outputs in the last wave, 8 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 7
+      "tasks_today": 9
     },
     {
       "id": "cybersecurity-privacy",
@@ -45,7 +45,7 @@
       "focus": "0 verified outputs in the last wave, 10 today.",
       "agents": 7,
       "working": 1,
-      "tasks_today": 9
+      "tasks_today": 10
     },
     {
       "id": "github-tools",
@@ -61,7 +61,7 @@
       "focus": "1 verified outputs in the last wave, 7 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 6
+      "tasks_today": 7
     },
     {
       "id": "qa-cross-verification",
@@ -1500,6 +1500,34 @@
     }
   ],
   "activity": [
+    {
+      "time": "2026-12-28T18:48:40.247629+05:00",
+      "title": "Generated JSON file",
+      "department": "trend-radar",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T18:48:27.395551+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T18:48:13.359470+05:00",
+      "title": "Generated JSON file",
+      "department": "legal-publicity",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T18:47:54.915369+05:00",
+      "title": "Generated JSON file",
+      "department": "apps-ai-software",
+      "agent": "",
+      "url": null
+    },
     {
       "time": "2026-12-28T18:47:14.959177+05:00",
       "title": "Generated JSON file",
