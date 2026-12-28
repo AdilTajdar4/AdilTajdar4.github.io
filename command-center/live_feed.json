@@ -1,21 +1,21 @@
 {
-  "at": 1798459445,
+  "at": 1798460726,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798385792
+      1798386877
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798458058
+      1798459144
     ]
   ],
   "metrics": {
     "Datasets": 25,
     "Upvotes": 11,
-    "Downloads": 308,
+    "Downloads": 312,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -24,7 +24,7 @@
   },
   "events": [
     [
-      1798458058,
+      1798459144,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -104,16 +104,16 @@
       "Fleet · 17/15 passed in 746s"
     ],
     [
+      1798386877,
+      "ctx-vault · Started · Context service"
+    ],
+    [
       1798386222,
       "Fleet · 15/13 passed in 868s"
     ],
     [
       1798385979,
       "Local draft · ctx-vault flagship 50% token saver: real CLI dogfood & benchmark"
-    ],
-    [
-      1798385792,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798385354,
