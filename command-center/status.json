@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T18:49:28.628897+05:00",
+  "generated_at": "2026-12-28T18:52:31.819227+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 133,
+    "tasks_completed_today": 134,
     "live_free_api_providers": 3
   },
   "departments": [
@@ -69,7 +69,7 @@
       "focus": "1 verified outputs in the last wave, 15 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 15
+      "tasks_today": 16
     },
     {
       "id": "shorts-movies-studio",
@@ -1501,6 +1501,13 @@
   ],
   "activity": [
     {
+      "time": "2026-12-28T18:49:46.132073+05:00",
+      "title": "Generated JSON file",
+      "department": "qa-cross-verification",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-28T18:48:40.247629+05:00",
       "title": "Generated JSON file",
       "department": "trend-radar",
@@ -2552,8 +2559,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T18:47:16+05:00",
-    "current_task": "Tokvio v3 Deep Upgrade: 35-55% Real Token Savings Across All 5 CLIs & Free-API Fleet",
+    "updated_at": "2026-12-28T18:52:31+05:00",
+    "current_task": "Kalyxira AI flagship Phase 2b: bootstrap CI, Bayesian inference, group holdout & CV splits",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2721,8 +2728,8 @@
     ],
     "queue": {
       "queued": 22,
-      "running": 4,
-      "done": 29,
+      "running": 3,
+      "done": 30,
       "rejected": 6,
       "blocked": 3
     },
