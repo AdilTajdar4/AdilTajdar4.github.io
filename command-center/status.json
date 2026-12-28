@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:02:04.986275+05:00",
+  "generated_at": "2026-12-28T19:03:01.037166+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2664,7 +2664,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T18:57:47+05:00",
+    "updated_at": "2026-12-28T19:03:01+05:00",
     "current_task": "Kalyxira AI flagship Phase 2b: bootstrap CI, Bayesian inference, group holdout & CV splits",
     "published": [
       {
@@ -2832,9 +2832,9 @@
       }
     ],
     "queue": {
-      "queued": 22,
-      "running": 2,
-      "done": 32,
+      "queued": 20,
+      "running": 1,
+      "done": 35,
       "rejected": 6,
       "blocked": 3
     },
