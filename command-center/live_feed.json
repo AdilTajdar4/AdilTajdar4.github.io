@@ -1,5 +1,5 @@
 {
-  "at": 1798439744,
+  "at": 1798439878,
   "workers": [
     [
       "ctx-vault",
@@ -9,12 +9,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798437970
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798439711
+      1798437971
     ]
   ],
   "metrics": {
@@ -29,10 +24,6 @@
   },
   "events": [
     [
-      1798439711,
-      "Claude Code · Started · Coding session"
-    ],
-    [
       1798439651,
       "Local draft · Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission"
     ],
@@ -41,7 +32,7 @@
       "Published · Kaggle LIVE submit: Name That LLM Top-5 push: multi-family stacked CV ensemble"
     ],
     [
-      1798437970,
+      1798437971,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -187,6 +178,10 @@
     [
       1798363154,
       "Fleet · 5/15 passed in 245s"
+    ],
+    [
+      1798362853,
+      "Fleet · 3/13 passed in 245s"
     ]
   ],
   "missing": [
