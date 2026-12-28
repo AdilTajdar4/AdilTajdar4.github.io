@@ -1,15 +1,15 @@
 {
-  "at": 1798484799,
+  "at": 1798485140,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798389447
+      1798389446
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798474955
+      1798485006
     ]
   ],
   "metrics": {
@@ -23,6 +23,10 @@
     "Fleet tasks today": 0
   },
   "events": [
+    [
+      1798485006,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
     [
       1798481285,
       "Local draft · Kalyxira AI flagship Phase 5c: 1,000+ tests gate, multi-domain benchmark suite vs Python, CLI/Studio polish"
@@ -42,10 +46,6 @@
     [
       1798476357,
       "Local draft · Kalyxira AI flagship Phase 4a: multi-dimensional tensor + reverse-mode autograd"
-    ],
-    [
-      1798474955,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798467885,
@@ -128,7 +128,7 @@
       "Fleet · 20/21 passed in 883s"
     ],
     [
-      1798389447,
+      1798389446,
       "ctx-vault · Started · Context service"
     ],
     [
