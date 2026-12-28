@@ -1,15 +1,15 @@
 {
-  "at": 1798443704,
+  "at": 1798443851,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798383838
+      1798383916
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798438015
+      1798438093
     ]
   ],
   "metrics": {
@@ -36,7 +36,7 @@
       "Published · Kaggle LIVE submit: Name That LLM Top-5 push: multi-family stacked CV ensemble"
     ],
     [
-      1798438015,
+      1798438093,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -116,7 +116,7 @@
       "Local draft · Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub"
     ],
     [
-      1798383838,
+      1798383916,
       "ctx-vault · Started · Context service"
     ],
     [
