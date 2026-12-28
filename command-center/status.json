@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:40:31.098585+05:00",
+  "generated_at": "2026-12-28T19:45:47.229700+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2664,7 +2664,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T19:40:31+05:00",
+    "updated_at": "2026-12-28T19:45:47+05:00",
     "current_task": "Kalyxira AI flagship Phase 3b: feature scaling/encoding, CART, gradient boosting, k-means/PCA + benchmarks",
     "published": [
       {
@@ -2845,6 +2845,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 621
+    "host_paused_minutes_24h": 617
   }
 }
