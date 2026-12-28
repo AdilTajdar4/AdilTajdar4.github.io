@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:23:39.454447+05:00",
+  "generated_at": "2026-12-28T16:28:14.170031+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T16:22:59+05:00",
+    "updated_at": "2026-12-28T16:28:14+05:00",
     "current_task": "Kalyxira AI flagship Phase 1a: 5-model council + math/linalg core (matrix ops, LU/QR/Cholesky, linear_solve)",
     "published": [
       {
