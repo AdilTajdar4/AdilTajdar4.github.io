@@ -1,10 +1,10 @@
 {
-  "at": 1798481276,
+  "at": 1798481321,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798389446
+      1798389447
     ],
     [
       "Off-Quota Supervisor",
@@ -23,6 +23,10 @@
     "Fleet tasks today": 146
   },
   "events": [
+    [
+      1798481285,
+      "Local draft · Kalyxira AI flagship Phase 5c: 1,000+ tests gate, multi-domain benchmark suite vs Python, CLI/Studio polish"
+    ],
     [
       1798479986,
       "Local draft · Kalyxira AI flagship Phase 5b: large flagship Mini-Transformer / GPT language model in pure .kx"
@@ -124,7 +128,7 @@
       "Fleet · 20/21 passed in 883s"
     ],
     [
-      1798389446,
+      1798389447,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -178,10 +182,6 @@
     [
       1798372374,
       "Fleet · 24/17 passed in 792s"
-    ],
-    [
-      1798372304,
-      "Local draft · Kalyxira slice 3/8: native kx.web + kx.workflow"
     ]
   ],
   "missing": [
