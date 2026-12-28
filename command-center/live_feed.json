@@ -1,5 +1,5 @@
 {
-  "at": 1798500288,
+  "at": 1798500605,
   "workers": [
     [
       "ctx-vault",
@@ -13,13 +13,10 @@
     ]
   ],
   "metrics": {
-    "Datasets": 38,
-    "Upvotes": 16,
-    "Downloads": 363,
     "Public repos": 13,
-    "Santa 2026": 123728,
-    "Name That LLM": 0.776,
-    "Novartis": 0.73,
+    "Santa 2026": null,
+    "Name That LLM": null,
+    "Novartis": null,
     "Fleet tasks today": 0
   },
   "events": [
@@ -185,6 +182,10 @@
     ]
   ],
   "missing": [
-    "Kernels"
+    "Datasets",
+    "Kernels",
+    "Name That LLM",
+    "Novartis",
+    "Santa 2026"
   ]
 }
