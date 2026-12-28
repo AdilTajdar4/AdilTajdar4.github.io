@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:26:51.396800+05:00",
+  "generated_at": "2026-12-28T17:28:29.784564+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,8 +2503,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T17:25:14+05:00",
-    "current_task": "Kalyxira AI flagship Phase 1b: SVD/eigen, FFT/IFFT, numerical integration & differentiation",
+    "updated_at": "2026-12-28T17:28:29+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2529,6 +2529,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T17:28:06+05:00",
+        "title": "Kalyxira AI flagship Phase 1b: SVD/eigen, FFT/IFFT, numerical integration & differentiation",
+        "stream": "",
+        "checks_passed": 150,
+        "url": null
+      },
       {
         "time": "2026-12-28T16:36:09+05:00",
         "title": "Kalyxira AI flagship Phase 1a: 5-model council + math/linalg core (matrix ops, LU/QR/Cholesky, linear_solve)",
@@ -2661,19 +2668,12 @@
         "stream": "GitHub & AI software",
         "checks_passed": 31,
         "url": null
-      },
-      {
-        "time": "2026-12-26T09:50:23+05:00",
-        "title": "New tool draft: n8n-fixture-runner",
-        "stream": "GitHub & AI software",
-        "checks_passed": 61,
-        "url": null
       }
     ],
     "queue": {
       "queued": 17,
-      "running": 1,
-      "done": 27,
+      "running": 0,
+      "done": 28,
       "rejected": 9,
       "blocked": 3
     },
