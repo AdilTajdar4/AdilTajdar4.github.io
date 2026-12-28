@@ -1,15 +1,15 @@
 {
-  "at": 1798450678,
+  "at": 1798451020,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798385791
+      1798385792
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798448825
+      1798448826
     ]
   ],
   "metrics": {
@@ -24,7 +24,7 @@
   },
   "events": [
     [
-      1798448825,
+      1798448826,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -108,7 +108,7 @@
       "Local draft · ctx-vault flagship 50% token saver: real CLI dogfood & benchmark"
     ],
     [
-      1798385791,
+      1798385792,
       "ctx-vault · Started · Context service"
     ],
     [
