@@ -1,5 +1,5 @@
 {
-  "at": 1798466592,
+  "at": 1798466666,
   "workers": [
     [
       "ctx-vault",
@@ -23,6 +23,10 @@
     "Fleet tasks today": 146
   },
   "events": [
+    [
+      1798466648,
+      "Local draft · Kalyxira AI flagship Phase 2b: bootstrap CI, Bayesian inference, group holdout & CV splits"
+    ],
     [
       1798466536,
       "Fleet · 22/20 passed in 949s"
@@ -178,10 +182,6 @@
     [
       1798368602,
       "Fleet · 4/13 passed in 254s"
-    ],
-    [
-      1798367419,
-      "Fleet · 7/16 passed in 244s"
     ]
   ],
   "missing": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:03:01.037166+05:00",
+  "generated_at": "2026-12-28T19:04:15.649698+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2664,8 +2664,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T19:03:01+05:00",
-    "current_task": "Kalyxira AI flagship Phase 2b: bootstrap CI, Bayesian inference, group holdout & CV splits",
+    "updated_at": "2026-12-28T19:04:15+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2690,6 +2690,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T19:04:08+05:00",
+        "title": "Kalyxira AI flagship Phase 2b: bootstrap CI, Bayesian inference, group holdout & CV splits",
+        "stream": "",
+        "checks_passed": 169,
+        "url": null
+      },
       {
         "time": "2026-12-28T18:36:33+05:00",
         "title": "Kalyxira AI flagship Phase 2a: stats distributions, hypothesis tests, correlation/regression",
@@ -2822,19 +2829,12 @@
         "stream": "Local drafts",
         "checks_passed": 1,
         "url": null
-      },
-      {
-        "time": "2026-12-26T10:09:11+05:00",
-        "title": "New tool draft: inference-invoice-reconcile",
-        "stream": "GitHub & AI software",
-        "checks_passed": 43,
-        "url": null
       }
     ],
     "queue": {
       "queued": 20,
-      "running": 1,
-      "done": 35,
+      "running": 0,
+      "done": 36,
       "rejected": 6,
       "blocked": 3
     },
