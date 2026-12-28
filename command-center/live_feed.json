@@ -1,26 +1,21 @@
 {
-  "at": 1798468528,
+  "at": 1798468843,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798389129
+      1798389128
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
       1798461395
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798468143
     ]
   ],
   "metrics": {
     "Datasets": 30,
     "Upvotes": 11,
-    "Downloads": 315,
+    "Downloads": 321,
     "Public repos": 13,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -28,10 +23,6 @@
     "Fleet tasks today": 146
   },
   "events": [
-    [
-      1798468143,
-      "Claude Code · Started · Coding session"
-    ],
     [
       1798467885,
       "Local draft · Kalyxira AI flagship Phase 3a: DataFrame engine (columns, merge/joins, pivot/groupby, missing values, IO)"
@@ -121,7 +112,7 @@
       "Fleet · 12/13 passed in 949s"
     ],
     [
-      1798389129,
+      1798389128,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -187,6 +178,10 @@
     [
       1798369398,
       "Local draft · Kalyxira slice 2/8: native kx.db + kx.crypto"
+    ],
+    [
+      1798368894,
+      "Fleet · 5/15 passed in 246s"
     ]
   ],
   "missing": [
