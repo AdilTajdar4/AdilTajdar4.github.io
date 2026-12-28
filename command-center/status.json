@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:19:33.751429+05:00",
+  "generated_at": "2026-12-28T14:32:34.058239+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,8 +2503,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T14:19:33+05:00",
-    "current_task": "High-demand Kaggle dataset: Agriculture",
+    "updated_at": "2026-12-28T14:32:34+05:00",
+    "current_task": "High-demand Kaggle dataset: Finance",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2684,6 +2684,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 734
+    "host_paused_minutes_24h": 745
   }
 }
