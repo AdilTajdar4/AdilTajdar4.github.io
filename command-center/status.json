@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:53:40.397446+05:00",
+  "generated_at": "2026-12-28T10:27:46.771626+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T07:45:13+05:00",
+    "updated_at": "2026-12-28T10:27:46+05:00",
     "current_task": null,
     "published": [
       {
@@ -2664,11 +2664,11 @@
       }
     ],
     "queue": {
-      "queued": 4,
+      "queued": 12,
       "running": 0,
       "done": 23,
-      "rejected": 7,
-      "blocked": 7
+      "rejected": 5,
+      "blocked": 3
     },
     "providers": {
       "OpenRouter": "unreachable",
@@ -2677,6 +2677,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 974
+    "host_paused_minutes_24h": 801
   }
 }

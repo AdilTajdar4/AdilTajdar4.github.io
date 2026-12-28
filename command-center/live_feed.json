@@ -1,21 +1,26 @@
 {
-  "at": 1798425925,
+  "at": 1798435677,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798376918
+      1798383722
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798421245
+      1798435666
+    ],
+    [
+      "Codex CLI",
+      "Novartis",
+      1798435666
     ]
   ],
   "metrics": {
-    "Datasets": 17,
+    "Datasets": 19,
     "Upvotes": 11,
-    "Downloads": 251,
+    "Downloads": 256,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -23,6 +28,14 @@
     "Fleet tasks today": 124
   },
   "events": [
+    [
+      1798435666,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
+      1798435666,
+      "Codex CLI · Started · Novartis"
+    ],
     [
       1798422906,
       "Fleet · 16/16 passed in 1277s"
@@ -34,10 +47,6 @@
     [
       1798421629,
       "Fleet · 14/18 passed in 1012s"
-    ],
-    [
-      1798421245,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798405576,
@@ -96,6 +105,10 @@
       "Local draft · Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub"
     ],
     [
+      1798383722,
+      "ctx-vault · Started · Context service"
+    ],
+    [
       1798383075,
       "Fleet · 16/18 passed in 859s"
     ],
@@ -106,10 +119,6 @@
     [
       1798379776,
       "Fleet · 23/18 passed in 874s"
-    ],
-    [
-      1798376918,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798373183,
@@ -178,10 +187,6 @@
     [
       1798361968,
       "Fleet · 3/13 passed in 259s"
-    ],
-    [
-      1798361653,
-      "Fleet · 9/25 passed in 244s"
     ]
   ],
   "missing": [
