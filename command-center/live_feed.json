@@ -1,5 +1,5 @@
 {
-  "at": 1798466278,
+  "at": 1798466536,
   "workers": [
     [
       "ctx-vault",
@@ -9,12 +9,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798461394
-    ],
-    [
-      "Claude Code",
-      "Coding session",
-      1798465653
+      1798461395
     ]
   ],
   "metrics": {
@@ -25,19 +20,19 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 124
+    "Fleet tasks today": 146
   },
   "events": [
     [
-      1798465653,
-      "Claude Code · Started · Coding session"
+      1798466524,
+      "Fleet · 22/20 passed in 935s"
     ],
     [
       1798464993,
       "Local draft · Kalyxira AI flagship Phase 2a: stats distributions, hypothesis tests, correlation/regression"
     ],
     [
-      1798461394,
+      1798461395,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
