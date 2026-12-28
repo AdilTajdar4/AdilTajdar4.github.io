@@ -1,6 +1,11 @@
 {
-  "at": 1798437407,
+  "at": 1798437720,
   "workers": [
+    [
+      "Kaggle kernel",
+      "Name That LLM",
+      1798437438
+    ],
     [
       "ctx-vault",
       "Context service",
@@ -9,17 +14,12 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798435667
+      1798435666
     ],
     [
       "Codex CLI",
       "Name That LLM",
-      1798437179
-    ],
-    [
-      "Codex CLI",
-      "Name That LLM",
-      1798437327
+      1798437178
     ]
   ],
   "metrics": {
@@ -34,11 +34,11 @@
   },
   "events": [
     [
-      1798437327,
-      "Codex CLI · Started · Name That LLM"
+      1798437438,
+      "Kaggle kernel · Started · Name That LLM"
     ],
     [
-      1798437179,
+      1798437178,
       "Codex CLI · Started · Name That LLM"
     ],
     [
@@ -50,7 +50,7 @@
       "Local draft · Flagship GitHub repo: runnable AI/data tool inspired by mcp-probe"
     ],
     [
-      1798435667,
+      1798435666,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [

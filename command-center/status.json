@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:56:35.859643+05:00",
+  "generated_at": "2026-12-28T11:01:50.223563+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T10:56:35+05:00",
+    "updated_at": "2026-12-28T11:01:50+05:00",
     "current_task": "Name That LLM Top-5 push: multi-family stacked CV ensemble",
     "published": [
       {
@@ -2671,7 +2671,7 @@
       "blocked": 3
     },
     "providers": {
-      "OpenRouter": "unreachable",
+      "OpenRouter": "rate limited",
       "Gemini": "rate limited",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
