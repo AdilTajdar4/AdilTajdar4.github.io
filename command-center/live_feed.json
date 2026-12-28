@@ -1,5 +1,5 @@
 {
-  "at": 1798422421,
+  "at": 1798422642,
   "workers": [
     [
       "ctx-vault",
@@ -28,6 +28,10 @@
     "Fleet tasks today": 108
   },
   "events": [
+    [
+      1798422608,
+      "Local draft · Kalyxira slice 6/8: n8n Community Edition core"
+    ],
     [
       1798421629,
       "Fleet · 14/18 passed in 1012s"
@@ -183,10 +187,6 @@
     [
       1798361653,
       "Fleet · 9/25 passed in 244s"
-    ],
-    [
-      1798361377,
-      "Fleet · 10/23 passed in 269s"
     ]
   ],
   "missing": [

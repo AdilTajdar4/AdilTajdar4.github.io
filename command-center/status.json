@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:46:53.743801+05:00",
+  "generated_at": "2026-12-28T06:50:34.299496+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2398,8 +2398,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T06:46:53+05:00",
-    "current_task": "Kalyxira slice 6/8: n8n Community Edition core",
+    "updated_at": "2026-12-28T06:50:34+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2417,6 +2417,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T06:50:08+05:00",
+        "title": "Kalyxira slice 6/8: n8n Community Edition core",
+        "stream": "",
+        "checks_passed": 165,
+        "url": null
+      },
       {
         "time": "2026-12-28T01:48:58+05:00",
         "title": "Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate",
@@ -2549,19 +2556,12 @@
         "stream": "Local drafts",
         "checks_passed": 4,
         "url": null
-      },
-      {
-        "time": "2026-12-26T08:47:38+05:00",
-        "title": "MCP tool schema benchmark: EDA notebook (private on Kaggle)",
-        "stream": "Kaggle",
-        "checks_passed": 1,
-        "url": null
       }
     ],
     "queue": {
       "queued": 4,
-      "running": 1,
-      "done": 22,
+      "running": 0,
+      "done": 23,
       "rejected": 7,
       "blocked": 7
     },
