@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:00:23.553115+05:00",
+  "generated_at": "2026-12-29T03:07:31.431391+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,7 +1620,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T03:00:23+05:00",
+    "updated_at": "2026-12-29T03:07:31+05:00",
     "current_task": "Playground S6E12 Top-5 push: Auto-FE + multi-GBDT stack",
     "published": [
       {
@@ -1801,6 +1801,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 406
+    "host_paused_minutes_24h": 409
   }
 }
