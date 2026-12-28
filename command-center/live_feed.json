@@ -1,5 +1,5 @@
 {
-  "at": 1798436779,
+  "at": 1798437092,
   "workers": [
     [
       "ctx-vault",
@@ -13,8 +13,8 @@
     ],
     [
       "Codex CLI",
-      "Kaggle work",
-      1798436769
+      "Name That LLM",
+      1798437083
     ]
   ],
   "metrics": {
@@ -29,8 +29,12 @@
   },
   "events": [
     [
-      1798436769,
-      "Codex CLI · Started · Kaggle work"
+      1798437083,
+      "Codex CLI · Started · Name That LLM"
+    ],
+    [
+      1798437058,
+      "Local draft · Kaggle Prize (150,000 Usd): google-verifiable-quantum-circuit-compilation Top-5 push"
     ],
     [
       1798436217,
@@ -183,10 +187,6 @@
     [
       1798362553,
       "Fleet · 4/16 passed in 244s"
-    ],
-    [
-      1798362253,
-      "Fleet · 8/18 passed in 244s"
     ]
   ],
   "missing": [

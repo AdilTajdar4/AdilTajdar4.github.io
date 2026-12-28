@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:48:14.553808+05:00",
+  "generated_at": "2026-12-28T10:51:22.736674+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T10:46:09+05:00",
+    "updated_at": "2026-12-28T10:51:22+05:00",
     "current_task": null,
     "published": [
       {
@@ -2522,6 +2522,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T10:50:58+05:00",
+        "title": "Kaggle Prize (150,000 Usd): google-verifiable-quantum-circuit-compilation Top-5 push",
+        "stream": "Kaggle",
+        "checks_passed": 6,
+        "url": null
+      },
       {
         "time": "2026-12-28T10:36:57+05:00",
         "title": "Flagship GitHub repo: runnable AI/data tool inspired by mcp-probe",
@@ -2654,19 +2661,12 @@
         "stream": "Local drafts",
         "checks_passed": 1,
         "url": null
-      },
-      {
-        "time": "2026-12-26T09:33:49+05:00",
-        "title": "Distribution draft (reddit): not posted",
-        "stream": "Local drafts",
-        "checks_passed": 1,
-        "url": null
       }
     ],
     "queue": {
-      "queued": 11,
+      "queued": 10,
       "running": 0,
-      "done": 24,
+      "done": 25,
       "rejected": 5,
       "blocked": 3
     },
