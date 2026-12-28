@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:27:46.771626+05:00",
+  "generated_at": "2026-12-28T10:33:00.450068+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,8 +2503,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T10:27:46+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-28T10:33:00+05:00",
+    "current_task": "Flagship GitHub repo: runnable AI/data tool inspired by mcp-probe",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2664,8 +2664,8 @@
       }
     ],
     "queue": {
-      "queued": 12,
-      "running": 0,
+      "queued": 11,
+      "running": 1,
       "done": 23,
       "rejected": 5,
       "blocked": 3
