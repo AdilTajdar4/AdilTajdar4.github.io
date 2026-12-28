@@ -1,5 +1,5 @@
 {
-  "at": 1798497637,
+  "at": 1798497709,
   "workers": [
     [
       "ctx-vault",
@@ -10,16 +10,6 @@
       "Off-Quota Supervisor",
       "Verified task queue",
       1798492251
-    ],
-    [
-      "Codex CLI",
-      "Novartis",
-      1798496352
-    ],
-    [
-      "Codex CLI",
-      "Novartis",
-      1798497422
     ]
   ],
   "metrics": {
@@ -34,12 +24,8 @@
   },
   "events": [
     [
-      1798497422,
-      "Codex CLI · Started · Novartis"
-    ],
-    [
-      1798496352,
-      "Codex CLI · Started · Novartis"
+      1798497675,
+      "Local draft · Novartis Datathon Top-5 push: multi-model CV & feature engineering"
     ],
     [
       1798492251,
@@ -192,6 +178,10 @@
     [
       1798379776,
       "Fleet · 23/18 passed in 874s"
+    ],
+    [
+      1798373183,
+      "Fleet · 18/20 passed in 809s"
     ]
   ],
   "missing": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:40:28.284302+05:00",
+  "generated_at": "2026-12-29T03:41:40.175984+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T03:40:28+05:00",
-    "current_task": "Novartis Datathon Top-5 push: multi-model CV & feature engineering",
+    "updated_at": "2026-12-29T03:41:40+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1646,6 +1646,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-29T03:41:15+05:00",
+        "title": "Novartis Datathon Top-5 push: multi-model CV & feature engineering",
+        "stream": "Kaggle",
+        "checks_passed": 7,
+        "url": null
+      },
       {
         "time": "2026-12-28T23:08:05+05:00",
         "title": "Kalyxira AI flagship Phase 5c: 1,000+ tests gate, multi-domain benchmark suite vs Python, CLI/Studio polish",
@@ -1778,19 +1785,12 @@
         "stream": "",
         "checks_passed": 144,
         "url": null
-      },
-      {
-        "time": "2026-12-27T16:03:18+05:00",
-        "title": "Kalyxira slice 2/8: native kx.db + kx.crypto",
-        "stream": "",
-        "checks_passed": 134,
-        "url": null
       }
     ],
     "queue": {
       "queued": 12,
-      "running": 1,
-      "done": 47,
+      "running": 0,
+      "done": 48,
       "rejected": 7,
       "blocked": 3
     },
