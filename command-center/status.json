@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T06:33:41.495534+05:00",
+  "generated_at": "2026-12-28T06:34:22.750294+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 107,
+    "tasks_completed_today": 109,
     "live_free_api_providers": 2
   },
   "departments": [
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 6 today.",
       "agents": 26,
       "working": 1,
-      "tasks_today": 5,
+      "tasks_today": 6,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 6 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 5
+      "tasks_today": 6
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,20 @@
   ],
   "activity": [
     {
+      "time": "2026-12-28T06:33:51.723814+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T06:33:51.723814+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-28T06:33:41.459831+05:00",
       "title": "Generated JSON file",
       "department": "urgency-work-auditor",
@@ -2370,8 +2384,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T06:29:11+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-28T06:34:22+05:00",
+    "current_task": "Kalyxira slice 6/8: free n8n Community Edition bundling + Studio integration",
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2531,14 +2545,14 @@
       }
     ],
     "queue": {
-      "queued": 4,
-      "running": 0,
+      "queued": 3,
+      "running": 1,
       "done": 22,
       "rejected": 7,
       "blocked": 7
     },
     "providers": {
-      "OpenRouter": "rate limited",
+      "OpenRouter": "up",
       "Gemini": "up",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
