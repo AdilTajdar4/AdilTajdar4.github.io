@@ -1,26 +1,21 @@
 {
-  "at": 1798422953,
+  "at": 1798425925,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798374083
-    ],
-    [
-      "Fleet Daemon",
-      "Five-minute analysis waves",
-      1798406382
+      1798376918
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798418410
+      1798421245
     ]
   ],
   "metrics": {
     "Datasets": 17,
     "Upvotes": 11,
-    "Downloads": 249,
+    "Downloads": 251,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -41,12 +36,8 @@
       "Fleet · 14/18 passed in 1012s"
     ],
     [
-      1798418410,
+      1798421245,
       "Off-Quota Supervisor · Started · Verified task queue"
-    ],
-    [
-      1798406382,
-      "Fleet Daemon · Started · Five-minute analysis waves"
     ],
     [
       1798405576,
@@ -117,7 +108,7 @@
       "Fleet · 23/18 passed in 874s"
     ],
     [
-      1798374083,
+      1798376918,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -187,6 +178,10 @@
     [
       1798361968,
       "Fleet · 3/13 passed in 259s"
+    ],
+    [
+      1798361653,
+      "Fleet · 9/25 passed in 244s"
     ]
   ],
   "missing": [

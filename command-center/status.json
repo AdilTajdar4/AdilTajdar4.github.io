@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:55:45.448759+05:00",
+  "generated_at": "2026-12-28T07:45:13.663327+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,8 +2503,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T06:55:45+05:00",
-    "current_task": "Kalyxira slice 6c: n8n in Kalyxira Studio",
+    "updated_at": "2026-12-28T07:45:13+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2664,8 +2664,8 @@
       }
     ],
     "queue": {
-      "queued": 3,
-      "running": 1,
+      "queued": 4,
+      "running": 0,
       "done": 23,
       "rejected": 7,
       "blocked": 7
@@ -2677,6 +2677,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 927
+    "host_paused_minutes_24h": 974
   }
 }
