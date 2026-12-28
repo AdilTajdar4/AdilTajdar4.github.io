@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:13:29.096790+05:00",
+  "generated_at": "2026-12-29T02:18:57.707369+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T02:13:29+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-29T02:18:57+05:00",
+    "current_task": "Name That LLM rank push: improve own solver with held-out balanced accuracy",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1788,8 +1788,8 @@
       }
     ],
     "queue": {
-      "queued": 14,
-      "running": 0,
+      "queued": 13,
+      "running": 1,
       "done": 47,
       "rejected": 6,
       "blocked": 3
