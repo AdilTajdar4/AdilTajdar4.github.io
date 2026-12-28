@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:15:26.293369+05:00",
+  "generated_at": "2026-12-28T21:20:39.929048+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2664,7 +2664,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T21:15:26+05:00",
+    "updated_at": "2026-12-28T21:20:39+05:00",
     "current_task": "Playground S6E12 Top-5 push: Auto-FE + multi-GBDT stack",
     "published": [
       {
@@ -2832,9 +2832,9 @@
       }
     ],
     "queue": {
-      "queued": 14,
+      "queued": 15,
       "running": 1,
-      "done": 41,
+      "done": 40,
       "rejected": 6,
       "blocked": 3
     },
