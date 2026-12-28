@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:31:07.114179+05:00",
+  "generated_at": "2026-12-28T11:34:20.718765+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T11:31:07+05:00",
+    "updated_at": "2026-12-28T11:34:20+05:00",
     "current_task": null,
     "published": [
       {
@@ -2529,6 +2529,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T11:34:11+05:00",
+        "title": "Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission",
+        "stream": "Kaggle",
+        "checks_passed": 18,
+        "url": null
+      },
       {
         "time": "2026-12-28T10:50:58+05:00",
         "title": "Kaggle Prize (150,000 Usd): google-verifiable-quantum-circuit-compilation Top-5 push",
@@ -2661,19 +2668,12 @@
         "stream": "Local drafts",
         "checks_passed": 1,
         "url": null
-      },
-      {
-        "time": "2026-12-26T09:33:51+05:00",
-        "title": "Distribution draft (linkedin): not posted",
-        "stream": "Local drafts",
-        "checks_passed": 1,
-        "url": null
       }
     ],
     "queue": {
-      "queued": 8,
+      "queued": 7,
       "running": 0,
-      "done": 26,
+      "done": 27,
       "rejected": 6,
       "blocked": 3
     },
