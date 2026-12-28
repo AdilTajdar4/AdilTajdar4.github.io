@@ -1,5 +1,5 @@
 {
-  "at": 1798464823,
+  "at": 1798465019,
   "workers": [
     [
       "ctx-vault",
@@ -15,7 +15,7 @@
   "metrics": {
     "Datasets": 26,
     "Upvotes": 11,
-    "Downloads": 313,
+    "Downloads": 314,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -23,6 +23,10 @@
     "Fleet tasks today": 124
   },
   "events": [
+    [
+      1798464993,
+      "Local draft · Kalyxira AI flagship Phase 2a: stats distributions, hypothesis tests, correlation/regression"
+    ],
     [
       1798461395,
       "Off-Quota Supervisor · Started · Verified task queue"
@@ -178,10 +182,6 @@
     [
       1798364083,
       "Fleet · 4/15 passed in 274s"
-    ],
-    [
-      1798363753,
-      "Fleet · 5/15 passed in 244s"
     ]
   ],
   "missing": [

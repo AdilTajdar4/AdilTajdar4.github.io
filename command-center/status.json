@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:34:26.157396+05:00",
+  "generated_at": "2026-12-28T18:36:47.932864+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,8 +2503,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T18:33:32+05:00",
-    "current_task": "Kalyxira AI flagship Phase 2a: stats distributions, hypothesis tests, correlation/regression",
+    "updated_at": "2026-12-28T18:36:47+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2529,6 +2529,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T18:36:33+05:00",
+        "title": "Kalyxira AI flagship Phase 2a: stats distributions, hypothesis tests, correlation/regression",
+        "stream": "",
+        "checks_passed": 154,
+        "url": null
+      },
       {
         "time": "2026-12-28T17:28:06+05:00",
         "title": "Kalyxira AI flagship Phase 1b: SVD/eigen, FFT/IFFT, numerical integration & differentiation",
@@ -2661,19 +2668,12 @@
         "stream": "GitHub & AI software",
         "checks_passed": 43,
         "url": null
-      },
-      {
-        "time": "2026-12-26T09:58:56+05:00",
-        "title": "New tool draft: llm-judge-agreement",
-        "stream": "GitHub & AI software",
-        "checks_passed": 31,
-        "url": null
       }
     ],
     "queue": {
       "queued": 25,
-      "running": 1,
-      "done": 28,
+      "running": 0,
+      "done": 29,
       "rejected": 6,
       "blocked": 3
     },
