@@ -1,10 +1,10 @@
 {
-  "at": 1798484163,
+  "at": 1798484482,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798389446
+      1798389447
     ],
     [
       "Off-Quota Supervisor",
@@ -20,7 +20,7 @@
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
     "Novartis": 0.73,
-    "Fleet tasks today": 146
+    "Fleet tasks today": 0
   },
   "events": [
     [
@@ -128,7 +128,7 @@
       "Fleet · 20/21 passed in 883s"
     ],
     [
-      1798389446,
+      1798389447,
       "ctx-vault · Started · Context service"
     ],
     [

@@ -1,75 +1,75 @@
 {
-  "generated_at": "2026-12-28T23:59:20.621677+05:00",
+  "generated_at": "2026-12-29T00:01:07.003967+05:00",
   "kpis": {
     "total_active_agents": 173,
-    "active_departments": 12,
-    "tasks_completed_today": 149,
+    "active_departments": 11,
+    "tasks_completed_today": 0,
     "live_free_api_providers": 2
   },
   "departments": [
     {
       "id": "kaggle-division",
       "name": "Kaggle Division",
-      "focus": "0 verified outputs in the last wave, 35 today.",
+      "focus": "0 verified outputs in the last wave, 0 today.",
       "agents": 66,
       "working": 7,
-      "tasks_today": 35
+      "tasks_today": 0
     },
     {
       "id": "legal-publicity",
       "name": "Legal Publicity",
-      "focus": "10 verified outputs in the last wave, 18 today.",
+      "focus": "10 verified outputs in the last wave, 0 today.",
       "agents": 6,
       "working": 0,
-      "tasks_today": 17
+      "tasks_today": 0
     },
     {
       "id": "cybersecurity-privacy",
       "name": "Cybersecurity & Privacy",
-      "focus": "1 verified outputs in the last wave, 10 today.",
+      "focus": "1 verified outputs in the last wave, 0 today.",
       "agents": 2,
       "working": 1,
-      "tasks_today": 10
+      "tasks_today": 0
     },
     {
       "id": "websites-management",
       "name": "Websites Management",
-      "focus": "0 verified outputs in the last wave, 9 today.",
+      "focus": "0 verified outputs in the last wave, 0 today.",
       "agents": 5,
       "working": 1,
-      "tasks_today": 8
+      "tasks_today": 0
     },
     {
       "id": "apps-ai-software",
       "name": "Apps & AI Software",
-      "focus": "2 verified outputs in the last wave, 12 today.",
+      "focus": "2 verified outputs in the last wave, 0 today.",
       "agents": 7,
       "working": 1,
-      "tasks_today": 11
+      "tasks_today": 0
     },
     {
       "id": "github-tools",
       "name": "GitHub & Tools",
-      "focus": "3 verified outputs in the last wave, 20 today.",
+      "focus": "3 verified outputs in the last wave, 0 today.",
       "agents": 0,
       "working": 0,
-      "tasks_today": 19
+      "tasks_today": 0
     },
     {
       "id": "trend-radar",
       "name": "Public-Interest Trend Radar",
-      "focus": "1 verified outputs in the last wave, 8 today.",
+      "focus": "1 verified outputs in the last wave, 0 today.",
       "agents": 3,
       "working": 0,
-      "tasks_today": 7
+      "tasks_today": 0
     },
     {
       "id": "qa-cross-verification",
       "name": "QA Cross-Verification",
-      "focus": "3 verified outputs in the last wave, 18 today.",
+      "focus": "3 verified outputs in the last wave, 0 today.",
       "agents": 4,
       "working": 0,
-      "tasks_today": 18
+      "tasks_today": 0
     },
     {
       "id": "shorts-movies-studio",
@@ -82,27 +82,27 @@
     {
       "id": "urgency-work-auditor",
       "name": "Urgency & Work Auditor",
-      "focus": "8 urgency audits today.",
+      "focus": "0 urgency audits today.",
       "agents": 3,
       "working": 1,
-      "tasks_today": 8
+      "tasks_today": 0
     },
     {
       "id": "agent-hunter",
       "name": "Agent Hunter",
-      "focus": "1 verified outputs in the last wave, 8 today.",
+      "focus": "1 verified outputs in the last wave, 0 today.",
       "agents": 26,
       "working": 4,
-      "tasks_today": 8,
+      "tasks_today": 0,
       "target": 500
     },
     {
       "id": "api-auto-healer",
       "name": "API Auto-Healer",
-      "focus": "1 verified outputs in the last wave, 8 today.",
+      "focus": "1 verified outputs in the last wave, 0 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 8
+      "tasks_today": 0
     },
     {
       "id": "task-dispatcher",
@@ -1499,1051 +1499,7 @@
       "tasks_today": 2
     }
   ],
-  "activity": [
-    {
-      "time": "2026-12-28T19:02:04.956108+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.928108+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.928108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.924108+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.924108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.924108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.920108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.920108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.916108+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.916108+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.916108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.912108+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.912108+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.912108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T19:02:04.912108+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:49:46.132073+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:48:40.247629+05:00",
-      "title": "Generated JSON file",
-      "department": "trend-radar",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:48:27.395551+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:48:13.359470+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:47:54.915369+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:47:14.959177+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:46:31.175014+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T18:46:31.175014+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:55:09.142134+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:55:09.142134+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.090027+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.086027+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.086027+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.086027+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.086027+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.086027+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.082027+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.082027+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.082027+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.082027+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.082027+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.082027+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:54:59.078027+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:35:53.724281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:35:07.099723+05:00",
-      "title": "Generated JSON file",
-      "department": "trend-radar",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:51.723814+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:51.723814+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.459831+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.455831+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.455831+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.455831+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.451831+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.451831+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.451831+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.451831+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T06:33:41.451831+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:08:59.898127+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:08:18.977913+05:00",
-      "title": "Generated JSON file",
-      "department": "trend-radar",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:07:40.549718+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:20.513335+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:18.853328+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:18.853328+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.589282+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.585281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.585281+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.585281+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.585281+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.581281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.581281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.581281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.581281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.581281+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.581281+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.581281+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.577281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T02:06:08.577281+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:55:45.180267+05:00",
-      "title": "Generated JSON file",
-      "department": "trend-radar",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:53:47.480698+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:24.185202+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:24.185202+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.341281+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.333281+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.333281+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.333281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.333281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.333281+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.333281+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.329281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.329281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.329281+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.329281+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.325281+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.325281+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.325281+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:52:13.325281+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:43:49.738147+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:42:29.973467+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:41:08.748834+05:00",
-      "title": "Generated JSON file",
-      "department": "trend-radar",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:29.332555+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:29.332555+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.928472+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.924472+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.920471+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.920471+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.920471+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.920471+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.916471+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.916471+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.916471+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.912472+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:40:16.912472+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:25:02.039219+05:00",
-      "title": "Generated JSON file",
-      "department": "trend-radar",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:20.155296+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:20.155296+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.851354+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.843354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.843354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.843354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.843354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.843354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.843354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.839354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.839354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.839354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.839354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.839354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.839354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.835354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.835354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.835354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.835354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.835354+05:00",
-      "title": "Generated JSON file",
-      "department": "kaggle-division",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:24:09.835354+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:18:03.273211+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:17:24.068480+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:16:01.752283+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:15:20.660040+05:00",
-      "title": "Generated JSON file",
-      "department": "trend-radar",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:41.445926+05:00",
-      "title": "Generated JSON file",
-      "department": "apps-ai-software",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:39.837759+05:00",
-      "title": "Generated JSON file",
-      "department": "agent-hunter",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:39.837759+05:00",
-      "title": "Generated JSON file",
-      "department": "api-auto-healer",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.184299+05:00",
-      "title": "Generated JSON file",
-      "department": "urgency-work-auditor",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.180299+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.176298+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.176298+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.176298+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.172297+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.172297+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.168296+05:00",
-      "title": "Generated JSON file",
-      "department": "github-tools",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.168296+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.168296+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.168296+05:00",
-      "title": "Generated JSON file",
-      "department": "cybersecurity-privacy",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.164296+05:00",
-      "title": "Generated JSON file",
-      "department": "legal-publicity",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.160295+05:00",
-      "title": "Generated JSON file",
-      "department": "websites-management",
-      "agent": "",
-      "url": null
-    },
-    {
-      "time": "2026-12-28T01:14:29.160295+05:00",
-      "title": "Generated JSON file",
-      "department": "qa-cross-verification",
-      "agent": "",
-      "url": null
-    }
-  ],
+  "activity": [],
   "fleet_wave": {
     "assigned": 20,
     "passed": 22,
@@ -2563,7 +1519,7 @@
         "assigned": 2,
         "last_wave": 2,
         "last_two_waves": 2,
-        "today": 12
+        "today": 0
       },
       {
         "id": "github-tools",
@@ -2573,7 +1529,7 @@
         "assigned": 3,
         "last_wave": 3,
         "last_two_waves": 3,
-        "today": 20
+        "today": 0
       },
       {
         "id": "kaggle-division",
@@ -2583,7 +1539,7 @@
         "assigned": 3,
         "last_wave": 0,
         "last_two_waves": 7,
-        "today": 35
+        "today": 0
       },
       {
         "id": "websites-management",
@@ -2593,7 +1549,7 @@
         "assigned": 2,
         "last_wave": 0,
         "last_two_waves": 2,
-        "today": 9
+        "today": 0
       },
       {
         "id": "legal-publicity",
@@ -2603,7 +1559,7 @@
         "assigned": 3,
         "last_wave": 10,
         "last_two_waves": 10,
-        "today": 18
+        "today": 0
       },
       {
         "id": "qa-cross-verification",
@@ -2613,7 +1569,7 @@
         "assigned": 2,
         "last_wave": 3,
         "last_two_waves": 4,
-        "today": 18
+        "today": 0
       },
       {
         "id": "trend-radar",
@@ -2623,7 +1579,7 @@
         "assigned": 2,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 8
+        "today": 0
       },
       {
         "id": "cybersecurity-privacy",
@@ -2633,7 +1589,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 4,
-        "today": 10
+        "today": 0
       },
       {
         "id": "agent-hunter",
@@ -2643,7 +1599,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 8
+        "today": 0
       },
       {
         "id": "api-auto-healer",
@@ -2653,7 +1609,7 @@
         "assigned": 1,
         "last_wave": 1,
         "last_two_waves": 2,
-        "today": 8
+        "today": 0
       }
     ],
     "agents": {
@@ -2664,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T23:55:51+05:00",
-    "current_task": "Playground S6E12 Top-5 push: Auto-FE + multi-GBDT stack",
+    "updated_at": "2026-12-29T00:01:06+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2832,8 +1788,8 @@
       }
     ],
     "queue": {
-      "queued": 14,
-      "running": 1,
+      "queued": 15,
+      "running": 0,
       "done": 46,
       "rejected": 6,
       "blocked": 3
