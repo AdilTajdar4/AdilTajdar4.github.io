@@ -1,5 +1,5 @@
 {
-  "at": 1798494587,
+  "at": 1798494906,
   "workers": [
     [
       "ctx-vault",
@@ -10,6 +10,21 @@
       "Off-Quota Supervisor",
       "Verified task queue",
       1798491753
+    ],
+    [
+      "Codex CLI",
+      "Kaggle work",
+      1798494771
+    ],
+    [
+      "Codex CLI",
+      "Kaggle work",
+      1798494817
+    ],
+    [
+      "Codex CLI",
+      "Kaggle work",
+      1798494871
     ]
   ],
   "metrics": {
@@ -23,6 +38,18 @@
     "Fleet tasks today": 0
   },
   "events": [
+    [
+      1798494871,
+      "Codex CLI · Started · Kaggle work"
+    ],
+    [
+      1798494817,
+      "Codex CLI · Started · Kaggle work"
+    ],
+    [
+      1798494771,
+      "Codex CLI · Started · Kaggle work"
+    ],
     [
       1798491753,
       "Off-Quota Supervisor · Started · Verified task queue"
@@ -170,18 +197,6 @@
     [
       1798382000,
       "Fleet · 16/19 passed in 1199s"
-    ],
-    [
-      1798379776,
-      "Fleet · 23/18 passed in 874s"
-    ],
-    [
-      1798373183,
-      "Fleet · 18/20 passed in 809s"
-    ],
-    [
-      1798372374,
-      "Fleet · 24/17 passed in 792s"
     ]
   ],
   "missing": [
