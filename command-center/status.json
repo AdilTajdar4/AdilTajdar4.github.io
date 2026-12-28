@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:39:33.120250+05:00",
+  "generated_at": "2026-12-28T06:41:43.158851+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2398,8 +2398,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T06:39:33+05:00",
-    "current_task": "Kalyxira slice 6/8: free n8n Community Edition bundling + Studio integration",
+    "updated_at": "2026-12-28T06:41:43+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-26T07:43:03+05:00",
@@ -2560,9 +2560,9 @@
     ],
     "queue": {
       "queued": 3,
-      "running": 1,
+      "running": 0,
       "done": 22,
-      "rejected": 7,
+      "rejected": 8,
       "blocked": 7
     },
     "providers": {
