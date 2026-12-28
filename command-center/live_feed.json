@@ -1,26 +1,26 @@
 {
-  "at": 1798461243,
+  "at": 1798462824,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798386878
+      1798388386
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798459144
+      1798460653
     ],
     [
       "Codex CLI",
       "Coding session",
-      1798461083
+      1798462592
     ]
   ],
   "metrics": {
     "Datasets": 25,
     "Upvotes": 11,
-    "Downloads": 312,
+    "Downloads": 313,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -29,7 +29,7 @@
   },
   "events": [
     [
-      1798461083,
+      1798462592,
       "Codex CLI · Started · Coding session"
     ],
     [
@@ -37,7 +37,7 @@
       "Local draft · Kalyxira AI flagship Phase 1b: SVD/eigen, FFT/IFFT, numerical integration & differentiation"
     ],
     [
-      1798459144,
+      1798460653,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -109,16 +109,16 @@
       "Fleet · 17/17 passed in 731s"
     ],
     [
+      1798388386,
+      "ctx-vault · Started · Context service"
+    ],
+    [
       1798387684,
       "Fleet · 14/14 passed in 715s"
     ],
     [
       1798386968,
       "Fleet · 17/15 passed in 746s"
-    ],
-    [
-      1798386878,
-      "ctx-vault · Started · Context service"
     ],
     [
       1798386222,
