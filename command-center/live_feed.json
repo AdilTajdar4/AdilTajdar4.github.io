@@ -1,5 +1,5 @@
 {
-  "at": 1798438059,
+  "at": 1798438410,
   "workers": [
     [
       "ctx-vault",
@@ -14,7 +14,17 @@
     [
       "Codex CLI",
       "Novartis",
-      1798437989
+      1798437988
+    ],
+    [
+      "Codex CLI",
+      "Novartis",
+      1798438161
+    ],
+    [
+      "Codex CLI",
+      "Novartis",
+      1798438399
     ]
   ],
   "metrics": {
@@ -29,7 +39,15 @@
   },
   "events": [
     [
-      1798437989,
+      1798438399,
+      "Codex CLI · Started · Novartis"
+    ],
+    [
+      1798438161,
+      "Codex CLI · Started · Novartis"
+    ],
+    [
+      1798437988,
       "Codex CLI · Started · Novartis"
     ],
     [
@@ -179,14 +197,6 @@
     [
       1798363154,
       "Fleet · 5/15 passed in 245s"
-    ],
-    [
-      1798362853,
-      "Fleet · 3/13 passed in 245s"
-    ],
-    [
-      1798362553,
-      "Fleet · 4/16 passed in 244s"
     ]
   ],
   "missing": [
