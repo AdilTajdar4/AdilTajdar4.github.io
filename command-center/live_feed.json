@@ -1,5 +1,5 @@
 {
-  "at": 1798446228,
+  "at": 1798446563,
   "workers": [
     [
       "ctx-vault",
@@ -9,7 +9,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798439340
+      1798446492
     ]
   ],
   "metrics": {
@@ -24,6 +24,10 @@
   },
   "events": [
     [
+      1798446492,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
       1798440473,
       "Local draft · LinkedIn draft: Kaggle LIVE submit: Name That LLM Top-5 push: multi-family stacked CV ensemble"
     ],
@@ -34,10 +38,6 @@
     [
       1798439443,
       "Published · Kaggle LIVE submit: Name That LLM Top-5 push: multi-family stacked CV ensemble"
-    ],
-    [
-      1798439340,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798437058,
