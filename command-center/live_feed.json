@@ -1,5 +1,5 @@
 {
-  "at": 1798436243,
+  "at": 1798436556,
   "workers": [
     [
       "ctx-vault",
@@ -9,12 +9,17 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798435667
+      1798435666
     ],
     [
       "Codex CLI",
       "Kaggle work",
-      1798436233
+      1798436312
+    ],
+    [
+      "Codex CLI",
+      "Kaggle work",
+      1798436550
     ]
   ],
   "metrics": {
@@ -29,7 +34,11 @@
   },
   "events": [
     [
-      1798436233,
+      1798436550,
+      "Codex CLI · Started · Kaggle work"
+    ],
+    [
+      1798436312,
       "Codex CLI · Started · Kaggle work"
     ],
     [
@@ -37,7 +46,7 @@
       "Local draft · Flagship GitHub repo: runnable AI/data tool inspired by mcp-probe"
     ],
     [
-      1798435667,
+      1798435666,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -183,10 +192,6 @@
     [
       1798362553,
       "Fleet · 4/16 passed in 244s"
-    ],
-    [
-      1798362253,
-      "Fleet · 8/18 passed in 244s"
     ]
   ],
   "missing": [
