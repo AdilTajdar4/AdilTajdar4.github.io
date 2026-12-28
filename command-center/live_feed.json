@@ -1,15 +1,15 @@
 {
-  "at": 1798438525,
+  "at": 1798438567,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798383794
+      1798383793
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798437971
+      1798437970
     ],
     [
       "Codex CLI",
@@ -33,7 +33,7 @@
       "Codex CLI · Started · Novartis"
     ],
     [
-      1798437971,
+      1798437970,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -113,7 +113,7 @@
       "Local draft · Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub"
     ],
     [
-      1798383794,
+      1798383793,
       "ctx-vault · Started · Context service"
     ],
     [
