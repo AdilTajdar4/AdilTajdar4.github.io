@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:28:29.784564+05:00",
+  "generated_at": "2026-12-28T17:33:51.741990+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,8 +2503,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T17:28:29+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-28T17:33:51+05:00",
+    "current_task": "Kalyxira AI flagship Phase 2a: stats distributions, hypothesis tests, correlation/regression",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2671,8 +2671,8 @@
       }
     ],
     "queue": {
-      "queued": 17,
-      "running": 0,
+      "queued": 16,
+      "running": 1,
       "done": 28,
       "rejected": 9,
       "blocked": 3
