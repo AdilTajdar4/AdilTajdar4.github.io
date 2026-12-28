@@ -1,26 +1,21 @@
 {
-  "at": 1798453217,
+  "at": 1798453533,
   "workers": [
-    [
-      "Kaggle kernel",
-      "Kernel execution",
-      1798452270
-    ],
     [
       "ctx-vault",
       "Context service",
-      1798385792
+      1798385791
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798448826
+      1798448825
     ]
   ],
   "metrics": {
     "Datasets": 23,
     "Upvotes": 11,
-    "Downloads": 306,
+    "Downloads": 307,
     "Public repos": 12,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -29,11 +24,7 @@
   },
   "events": [
     [
-      1798452270,
-      "Kaggle kernel · Started · Kernel execution"
-    ],
-    [
-      1798448826,
+      1798448825,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -117,7 +108,7 @@
       "Local draft · ctx-vault flagship 50% token saver: real CLI dogfood & benchmark"
     ],
     [
-      1798385792,
+      1798385791,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -187,6 +178,10 @@
     [
       1798363453,
       "Fleet · 4/16 passed in 244s"
+    ],
+    [
+      1798363154,
+      "Fleet · 5/15 passed in 245s"
     ]
   ],
   "missing": [
