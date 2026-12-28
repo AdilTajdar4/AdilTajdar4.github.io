@@ -1,30 +1,20 @@
 {
-  "at": 1798438410,
+  "at": 1798438525,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798383722
+      1798383794
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798437899
+      1798437971
     ],
     [
       "Codex CLI",
       "Novartis",
-      1798437988
-    ],
-    [
-      "Codex CLI",
-      "Novartis",
-      1798438161
-    ],
-    [
-      "Codex CLI",
-      "Novartis",
-      1798438399
+      1798438060
     ]
   ],
   "metrics": {
@@ -39,19 +29,11 @@
   },
   "events": [
     [
-      1798438399,
+      1798438060,
       "Codex CLI · Started · Novartis"
     ],
     [
-      1798438161,
-      "Codex CLI · Started · Novartis"
-    ],
-    [
-      1798437988,
-      "Codex CLI · Started · Novartis"
-    ],
-    [
-      1798437899,
+      1798437971,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -131,7 +113,7 @@
       "Local draft · Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub"
     ],
     [
-      1798383722,
+      1798383794,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -197,6 +179,14 @@
     [
       1798363154,
       "Fleet · 5/15 passed in 245s"
+    ],
+    [
+      1798362853,
+      "Fleet · 3/13 passed in 245s"
+    ],
+    [
+      1798362553,
+      "Fleet · 4/16 passed in 244s"
     ]
   ],
   "missing": [
