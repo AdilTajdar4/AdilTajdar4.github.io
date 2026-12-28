@@ -1,22 +1,25 @@
 {
-  "at": 1798500605,
+  "at": 1798501088,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798391299
+      1798391502
     ],
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798492722
+      1798492925
     ]
   ],
   "metrics": {
+    "Datasets": 38,
+    "Upvotes": 16,
+    "Downloads": 363,
     "Public repos": 13,
-    "Santa 2026": null,
-    "Name That LLM": null,
-    "Novartis": null,
+    "Santa 2026": 123728,
+    "Name That LLM": 0.776,
+    "Novartis": 0.73,
     "Fleet tasks today": 0
   },
   "events": [
@@ -25,7 +28,7 @@
       "Local draft · Novartis Datathon Top-5 push: multi-model CV & feature engineering"
     ],
     [
-      1798492722,
+      1798492925,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -129,7 +132,7 @@
       "Fleet · 20/21 passed in 883s"
     ],
     [
-      1798391299,
+      1798391502,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -182,10 +185,6 @@
     ]
   ],
   "missing": [
-    "Datasets",
-    "Kernels",
-    "Name That LLM",
-    "Novartis",
-    "Santa 2026"
+    "Kernels"
   ]
 }
