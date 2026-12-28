@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:13:55.961480+05:00",
+  "generated_at": "2026-12-29T03:18:03.871429+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T03:13:55+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-29T03:18:03+05:00",
+    "current_task": "Novartis Datathon Top-5 push: multi-model CV & feature engineering",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1788,8 +1788,8 @@
       }
     ],
     "queue": {
-      "queued": 13,
-      "running": 0,
+      "queued": 12,
+      "running": 1,
       "done": 47,
       "rejected": 7,
       "blocked": 3
@@ -1801,6 +1801,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 409
+    "host_paused_minutes_24h": 411
   }
 }
