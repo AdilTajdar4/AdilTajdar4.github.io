@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:28:52.714566+05:00",
+  "generated_at": "2026-12-28T22:30:30.047411+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2664,8 +2664,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T22:25:17+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-28T22:30:30+05:00",
+    "current_task": "Kalyxira AI flagship Phase 5b: large flagship Mini-Transformer / GPT language model in pure .kx",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2832,8 +2832,8 @@
       }
     ],
     "queue": {
-      "queued": 12,
-      "running": 0,
+      "queued": 11,
+      "running": 1,
       "done": 44,
       "rejected": 6,
       "blocked": 3
