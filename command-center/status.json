@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:20:02.869209+05:00",
+  "generated_at": "2026-12-28T19:24:47.856224+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2664,8 +2664,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T19:20:02+05:00",
-    "current_task": "Kalyxira AI flagship Phase 3a: DataFrame engine (columns, merge/joins, pivot/groupby, missing values, IO)",
+    "updated_at": "2026-12-28T19:24:47+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2690,6 +2690,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T19:24:45+05:00",
+        "title": "Kalyxira AI flagship Phase 3a: DataFrame engine (columns, merge/joins, pivot/groupby, missing values, IO)",
+        "stream": "",
+        "checks_passed": 175,
+        "url": null
+      },
       {
         "time": "2026-12-28T19:04:08+05:00",
         "title": "Kalyxira AI flagship Phase 2b: bootstrap CI, Bayesian inference, group holdout & CV splits",
@@ -2822,19 +2829,12 @@
         "stream": "Kaggle",
         "checks_passed": 3,
         "url": null
-      },
-      {
-        "time": "2026-12-26T11:29:26+05:00",
-        "title": "Distribution draft (linkedin): not posted",
-        "stream": "Local drafts",
-        "checks_passed": 1,
-        "url": null
       }
     ],
     "queue": {
       "queued": 16,
-      "running": 1,
-      "done": 39,
+      "running": 0,
+      "done": 40,
       "rejected": 6,
       "blocked": 3
     },
