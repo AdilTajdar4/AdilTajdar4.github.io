@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T18:42:02.405745+05:00",
+  "generated_at": "2026-12-28T18:47:16.994722+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
-    "tasks_completed_today": 126,
+    "tasks_completed_today": 129,
     "live_free_api_providers": 3
   },
   "departments": [
@@ -29,7 +29,7 @@
       "focus": "3 verified outputs in the last wave, 9 today.",
       "agents": 2,
       "working": 1,
-      "tasks_today": 9
+      "tasks_today": 10
     },
     {
       "id": "websites-management",
@@ -93,7 +93,7 @@
       "focus": "1 verified outputs in the last wave, 7 today.",
       "agents": 26,
       "working": 1,
-      "tasks_today": 7,
+      "tasks_today": 8,
       "target": 500
     },
     {
@@ -102,7 +102,7 @@
       "focus": "1 verified outputs in the last wave, 7 today.",
       "agents": 26,
       "working": 0,
-      "tasks_today": 7
+      "tasks_today": 8
     },
     {
       "id": "task-dispatcher",
@@ -1501,6 +1501,27 @@
   ],
   "activity": [
     {
+      "time": "2026-12-28T18:47:14.959177+05:00",
+      "title": "Generated JSON file",
+      "department": "cybersecurity-privacy",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T18:46:31.175014+05:00",
+      "title": "Generated JSON file",
+      "department": "agent-hunter",
+      "agent": "",
+      "url": null
+    },
+    {
+      "time": "2026-12-28T18:46:31.175014+05:00",
+      "title": "Generated JSON file",
+      "department": "api-auto-healer",
+      "agent": "",
+      "url": null
+    },
+    {
       "time": "2026-12-28T06:55:09.142134+05:00",
       "title": "Generated JSON file",
       "department": "agent-hunter",
@@ -2503,8 +2524,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T18:42:02+05:00",
-    "current_task": "Kalyxira AI flagship Phase 2b: bootstrap CI, Bayesian inference, group holdout & CV splits",
+    "updated_at": "2026-12-28T18:47:16+05:00",
+    "current_task": "Tokvio v3 Deep Upgrade: 35-55% Real Token Savings Across All 5 CLIs & Free-API Fleet",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2671,8 +2692,8 @@
       }
     ],
     "queue": {
-      "queued": 24,
-      "running": 1,
+      "queued": 22,
+      "running": 4,
       "done": 29,
       "rejected": 6,
       "blocked": 3
