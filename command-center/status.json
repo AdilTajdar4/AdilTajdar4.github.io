@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:43:01.607330+05:00",
+  "generated_at": "2026-12-28T11:48:06.816509+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T11:43:01+05:00",
+    "updated_at": "2026-12-28T11:48:06+05:00",
     "current_task": "High-demand Kaggle dataset: Tech",
     "published": [
       {
@@ -2529,6 +2529,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T11:47:53+05:00",
+        "title": "LinkedIn draft: Kaggle LIVE submit: Name That LLM Top-5 push: multi-family stacked CV ensemble",
+        "stream": "Local drafts",
+        "checks_passed": 4,
+        "url": null
+      },
       {
         "time": "2026-12-28T11:34:11+05:00",
         "title": "Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission",
@@ -2658,13 +2665,6 @@
       {
         "time": "2026-12-26T09:34:00+05:00",
         "title": "Distribution draft (devto): not posted",
-        "stream": "Local drafts",
-        "checks_passed": 1,
-        "url": null
-      },
-      {
-        "time": "2026-12-26T09:33:55+05:00",
-        "title": "Distribution draft (kaggle): not posted",
         "stream": "Local drafts",
         "checks_passed": 1,
         "url": null
