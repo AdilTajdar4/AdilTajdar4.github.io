@@ -1,10 +1,10 @@
 {
-  "at": 1798496866,
+  "at": 1798497297,
   "workers": [
     [
       "ctx-vault",
       "Context service",
-      1798390828
+      1798390829
     ],
     [
       "Off-Quota Supervisor",
@@ -14,7 +14,12 @@
     [
       "Codex CLI",
       "Novartis",
-      1798496352
+      1798496353
+    ],
+    [
+      "Codex CLI",
+      "Novartis",
+      1798497256
     ]
   ],
   "metrics": {
@@ -29,7 +34,11 @@
   },
   "events": [
     [
-      1798496352,
+      1798497256,
+      "Codex CLI · Started · Novartis"
+    ],
+    [
+      1798496353,
       "Codex CLI · Started · Novartis"
     ],
     [
@@ -137,7 +146,7 @@
       "Fleet · 20/21 passed in 883s"
     ],
     [
-      1798390828,
+      1798390829,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -183,10 +192,6 @@
     [
       1798379776,
       "Fleet · 23/18 passed in 874s"
-    ],
-    [
-      1798373183,
-      "Fleet · 18/20 passed in 809s"
     ]
   ],
   "missing": [
