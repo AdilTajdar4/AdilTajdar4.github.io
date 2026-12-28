@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:06:15.132883+05:00",
+  "generated_at": "2026-12-28T13:22:52.549795+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T13:06:15+05:00",
+    "updated_at": "2026-12-28T13:22:52+05:00",
     "current_task": "High-demand Kaggle dataset: Agriculture",
     "published": [
       {
@@ -2684,6 +2684,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 757
+    "host_paused_minutes_24h": 758
   }
 }
