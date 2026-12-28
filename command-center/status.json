@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:35:24.692043+05:00",
+  "generated_at": "2026-12-28T12:41:31.117686+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,7 +2503,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T12:35:14+05:00",
+    "updated_at": "2026-12-28T12:41:30+05:00",
     "current_task": null,
     "published": [
       {
@@ -2684,6 +2684,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 767
+    "host_paused_minutes_24h": 761
   }
 }
