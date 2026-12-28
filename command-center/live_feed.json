@@ -1,5 +1,5 @@
 {
-  "at": 1798479352,
+  "at": 1798479674,
   "workers": [
     [
       "ctx-vault",
@@ -9,12 +9,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798474956
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798478927
+      1798474955
     ]
   ],
   "metrics": {
@@ -29,10 +24,6 @@
   },
   "events": [
     [
-      1798478927,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
       1798478696,
       "Local draft · Kalyxira AI flagship Phase 5a: small & medium end-to-end .kx projects"
     ],
@@ -45,7 +36,7 @@
       "Local draft · Kalyxira AI flagship Phase 4a: multi-dimensional tensor + reverse-mode autograd"
     ],
     [
-      1798474956,
+      1798474955,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -187,6 +178,10 @@
     [
       1798372304,
       "Local draft · Kalyxira slice 3/8: native kx.web + kx.workflow"
+    ],
+    [
+      1798371498,
+      "Fleet · 21/18 passed in 1006s"
     ]
   ],
   "missing": [
