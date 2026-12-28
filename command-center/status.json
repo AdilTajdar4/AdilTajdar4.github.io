@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:22:04.302047+05:00",
+  "generated_at": "2026-12-28T22:25:17.125661+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2664,8 +2664,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T22:22:04+05:00",
-    "current_task": "Kalyxira AI flagship Phase 5a: small & medium end-to-end .kx projects",
+    "updated_at": "2026-12-28T22:25:17+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -2690,6 +2690,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-28T22:24:56+05:00",
+        "title": "Kalyxira AI flagship Phase 5a: small & medium end-to-end .kx projects",
+        "stream": "",
+        "checks_passed": 203,
+        "url": null
+      },
       {
         "time": "2026-12-28T22:10:43+05:00",
         "title": "Kalyxira AI flagship Phase 4b: neural layers, optimizers, training loop & checkpointing",
@@ -2822,19 +2829,12 @@
         "stream": "",
         "checks_passed": 101,
         "url": null
-      },
-      {
-        "time": "2026-12-26T12:31:38+05:00",
-        "title": "Generalist Gaming Agent Kaggle Top-5 (#1-#5) push: agent & submission",
-        "stream": "Kaggle",
-        "checks_passed": 3,
-        "url": null
       }
     ],
     "queue": {
       "queued": 12,
-      "running": 1,
-      "done": 43,
+      "running": 0,
+      "done": 44,
       "rejected": 6,
       "blocked": 3
     },
