@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:26:23.860140+05:00",
+  "generated_at": "2026-12-28T11:31:07.114179+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 12,
@@ -2503,9 +2503,16 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-28T11:26:23+05:00",
+    "updated_at": "2026-12-28T11:31:07+05:00",
     "current_task": null,
     "published": [
+      {
+        "time": "2026-12-28T11:30:43+05:00",
+        "title": "Kaggle LIVE submit: Name That LLM Top-5 push: multi-family stacked CV ensemble",
+        "stream": "Kaggle",
+        "checks_passed": 8,
+        "url": "https://www.kaggle.com/competitions/name-that-llm"
+      },
       {
         "time": "2026-12-26T07:43:03+05:00",
         "title": "Pull request (open): Show missed questions at the end of practice",
@@ -2664,15 +2671,15 @@
       }
     ],
     "queue": {
-      "queued": 9,
+      "queued": 8,
       "running": 0,
-      "done": 25,
+      "done": 26,
       "rejected": 6,
       "blocked": 3
     },
     "providers": {
       "OpenRouter": "rate limited",
-      "Gemini": "up",
+      "Gemini": "rate limited",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
       "Mistral": "needs owner"
