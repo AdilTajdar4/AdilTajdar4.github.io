@@ -1,5 +1,5 @@
 {
-  "at": 1798438567,
+  "at": 1798438880,
   "workers": [
     [
       "ctx-vault",
@@ -10,11 +10,6 @@
       "Off-Quota Supervisor",
       "Verified task queue",
       1798437970
-    ],
-    [
-      "Codex CLI",
-      "Novartis",
-      1798438060
     ]
   ],
   "metrics": {
@@ -28,10 +23,6 @@
     "Fleet tasks today": 124
   },
   "events": [
-    [
-      1798438060,
-      "Codex CLI · Started · Novartis"
-    ],
     [
       1798437970,
       "Off-Quota Supervisor · Started · Verified task queue"
@@ -187,6 +178,10 @@
     [
       1798362553,
       "Fleet · 4/16 passed in 244s"
+    ],
+    [
+      1798362253,
+      "Fleet · 8/18 passed in 244s"
     ]
   ],
   "missing": [
