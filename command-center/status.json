@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:45:28.046368+05:00",
+  "generated_at": "2026-12-29T10:50:41.881245+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T10:45:27+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-29T10:50:41+05:00",
+    "current_task": "Google Quantum Circuit Compilation rank push: improve verified portfolio",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1788,8 +1788,8 @@
       }
     ],
     "queue": {
-      "queued": 17,
-      "running": 0,
+      "queued": 16,
+      "running": 1,
       "done": 53,
       "rejected": 10,
       "blocked": 0
