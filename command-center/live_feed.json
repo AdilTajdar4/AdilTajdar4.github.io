@@ -1,15 +1,10 @@
 {
-  "at": 1798519066,
+  "at": 1798519289,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798514619
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798518332
+      1798514618
     ],
     [
       "ctx-vault",
@@ -29,8 +24,8 @@
   },
   "events": [
     [
-      1798518332,
-      "Codex CLI · Started · Coding session"
+      1798519269,
+      "Local draft · Kalyxira Fusion Coder: Qwen Coder + DeepSeek Coder combined coding model on Ollama"
     ],
     [
       1798517955,
@@ -41,7 +36,7 @@
       "Local draft · Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)"
     ],
     [
-      1798514619,
+      1798514618,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -125,10 +120,6 @@
       "Fleet · 16/16 passed in 1277s"
     ],
     [
-      1798422608,
-      "Local draft · Kalyxira slice 6/8: n8n Community Edition core"
-    ],
-    [
       1798421629,
       "Fleet · 14/18 passed in 1012s"
     ],
@@ -187,6 +178,10 @@
     [
       1798382000,
       "Fleet · 16/19 passed in 1199s"
+    ],
+    [
+      1798379776,
+      "Fleet · 23/18 passed in 874s"
     ]
   ],
   "missing": [
