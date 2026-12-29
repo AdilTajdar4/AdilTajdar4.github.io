@@ -1,10 +1,10 @@
 {
-  "at": 1798514821,
+  "at": 1798514862,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798512436
+      1798512435
     ],
     [
       "ctx-vault",
@@ -24,6 +24,10 @@
   },
   "events": [
     [
+      1798514845,
+      "Local draft · Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)"
+    ],
+    [
       1798514054,
       "Local draft · Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine"
     ],
@@ -32,7 +36,7 @@
       "Local draft · Kalyxira Phase 5d: Real Multi-Domain Datasets, Offline Competition Pipelines & Language Gap Audit in .kx"
     ],
     [
-      1798512436,
+      1798512435,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -162,10 +166,6 @@
     [
       1798386222,
       "Fleet · 15/13 passed in 868s"
-    ],
-    [
-      1798385979,
-      "Local draft · ctx-vault flagship 50% token saver: real CLI dogfood & benchmark"
     ],
     [
       1798385354,

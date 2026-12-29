@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:26:52.452430+05:00",
+  "generated_at": "2026-12-29T08:27:33.852783+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T08:26:52+05:00",
-    "current_task": "Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)",
+    "updated_at": "2026-12-29T08:27:33+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1646,6 +1646,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-29T08:27:25+05:00",
+        "title": "Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)",
+        "stream": "",
+        "checks_passed": 114,
+        "url": null
+      },
       {
         "time": "2026-12-29T08:14:14+05:00",
         "title": "Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine",
@@ -1778,19 +1785,12 @@
         "stream": "",
         "checks_passed": 161,
         "url": null
-      },
-      {
-        "time": "2026-12-27T20:39:39+05:00",
-        "title": "ctx-vault flagship 50% token saver: real CLI dogfood & benchmark",
-        "stream": "GitHub & AI software",
-        "checks_passed": 49,
-        "url": null
       }
     ],
     "queue": {
       "queued": 10,
-      "running": 1,
-      "done": 49,
+      "running": 0,
+      "done": 50,
       "rejected": 7,
       "blocked": 3
     },
