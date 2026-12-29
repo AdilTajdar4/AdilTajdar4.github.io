@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:02:23.445802+05:00",
+  "generated_at": "2026-12-29T11:05:07.161213+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T11:02:23+05:00",
-    "current_task": "Kaggle Prize (100,000 Usd): nfl-big-data-bowl-2027 Top-5 push",
+    "updated_at": "2026-12-29T11:05:07+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1646,6 +1646,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-29T11:04:52+05:00",
+        "title": "Kaggle Prize (100,000 Usd): nfl-big-data-bowl-2027 Top-5 push",
+        "stream": "Kaggle",
+        "checks_passed": 2,
+        "url": null
+      },
       {
         "time": "2026-12-29T10:12:37+05:00",
         "title": "High-demand Kaggle dataset: Healthcare global indicators (retry, local draft)",
@@ -1778,19 +1785,12 @@
         "stream": "Kaggle",
         "checks_passed": 18,
         "url": null
-      },
-      {
-        "time": "2026-12-28T10:50:58+05:00",
-        "title": "Kaggle Prize (150,000 Usd): google-verifiable-quantum-circuit-compilation Top-5 push",
-        "stream": "Kaggle",
-        "checks_passed": 6,
-        "url": null
       }
     ],
     "queue": {
       "queued": 14,
-      "running": 1,
-      "done": 53,
+      "running": 0,
+      "done": 54,
       "rejected": 12,
       "blocked": 0
     },
