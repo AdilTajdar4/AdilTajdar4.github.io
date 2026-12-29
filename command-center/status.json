@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:16:05.056389+05:00",
+  "generated_at": "2026-12-29T09:19:20.966372+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T09:16:05+05:00",
-    "current_task": "Kalyxira Vision & Motion Offline Image/Video Models (16GB RTX 5000)",
+    "updated_at": "2026-12-29T09:19:20+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1646,6 +1646,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-29T09:19:15+05:00",
+        "title": "Kalyxira Vision & Motion Offline Image/Video Models (16GB RTX 5000)",
+        "stream": "",
+        "checks_passed": 126,
+        "url": null
+      },
       {
         "time": "2026-12-29T08:27:25+05:00",
         "title": "Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)",
@@ -1778,19 +1785,12 @@
         "stream": "",
         "checks_passed": 165,
         "url": null
-      },
-      {
-        "time": "2026-12-28T01:48:58+05:00",
-        "title": "Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate",
-        "stream": "",
-        "checks_passed": 161,
-        "url": null
       }
     ],
     "queue": {
-      "queued": 13,
-      "running": 1,
-      "done": 50,
+      "queued": 20,
+      "running": 0,
+      "done": 51,
       "rejected": 7,
       "blocked": 0
     },

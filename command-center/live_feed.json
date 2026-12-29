@@ -1,15 +1,10 @@
 {
-  "at": 1798517777,
+  "at": 1798517973,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
       1798514520
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798516992
     ],
     [
       "ctx-vault",
@@ -29,8 +24,8 @@
   },
   "events": [
     [
-      1798516992,
-      "Codex CLI · Started · Coding session"
+      1798517955,
+      "Local draft · Kalyxira Vision & Motion Offline Image/Video Models (16GB RTX 5000)"
     ],
     [
       1798514845,
@@ -137,10 +132,6 @@
       "Fleet · 19/17 passed in 715s"
     ],
     [
-      1798404538,
-      "Local draft · Kalyxira slice 5/8: kx-ai free-API router, privacy guard, output quality gate"
-    ],
-    [
       1798404025,
       "Fleet · 13/13 passed in 968s"
     ],
@@ -187,6 +178,10 @@
     [
       1798382000,
       "Fleet · 16/19 passed in 1199s"
+    ],
+    [
+      1798379776,
+      "Fleet · 23/18 passed in 874s"
     ]
   ],
   "missing": [
