@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:07:00.595883+05:00",
+  "generated_at": "2026-12-29T11:10:20.959119+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,7 +1620,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T11:05:07+05:00",
+    "updated_at": "2026-12-29T11:10:20+05:00",
     "current_task": null,
     "published": [
       {
@@ -1795,7 +1795,7 @@
       "blocked": 0
     },
     "providers": {
-      "OpenRouter": "unreachable",
+      "OpenRouter": "rate limited",
       "Gemini": "up",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
