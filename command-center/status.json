@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:00:25.272659+05:00",
+  "generated_at": "2026-12-29T08:05:38.915835+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T08:00:25+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-29T08:05:38+05:00",
+    "current_task": "Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1788,8 +1788,8 @@
       }
     ],
     "queue": {
-      "queued": 12,
-      "running": 0,
+      "queued": 11,
+      "running": 1,
       "done": 48,
       "rejected": 7,
       "blocked": 3
