@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:10:20.959119+05:00",
+  "generated_at": "2026-12-29T11:15:34.237021+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T11:10:20+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-29T11:15:34+05:00",
+    "current_task": "Kalyxira Fusion Media Suite: mixed image, video and audio models with training",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1788,8 +1788,8 @@
       }
     ],
     "queue": {
-      "queued": 14,
-      "running": 0,
+      "queued": 13,
+      "running": 1,
       "done": 54,
       "rejected": 12,
       "blocked": 0
@@ -1801,6 +1801,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 247
+    "host_paused_minutes_24h": 245
   }
 }
