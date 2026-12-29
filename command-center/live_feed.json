@@ -1,15 +1,10 @@
 {
-  "at": 1798514689,
+  "at": 1798514821,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
       1798512436
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798514519
     ],
     [
       "ctx-vault",
@@ -20,7 +15,7 @@
   "metrics": {
     "Datasets": 41,
     "Upvotes": 16,
-    "Downloads": 390,
+    "Downloads": 402,
     "Public repos": 13,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -28,10 +23,6 @@
     "Fleet tasks today": 0
   },
   "events": [
-    [
-      1798514519,
-      "Codex CLI · Started · Coding session"
-    ],
     [
       1798514054,
       "Local draft · Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine"
@@ -187,6 +178,10 @@
     [
       1798382000,
       "Fleet · 16/19 passed in 1199s"
+    ],
+    [
+      1798379776,
+      "Fleet · 23/18 passed in 874s"
     ]
   ],
   "missing": [
