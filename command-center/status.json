@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:55:56.023107+05:00",
+  "generated_at": "2026-12-29T10:57:10.045292+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,7 +1620,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T10:55:55+05:00",
+    "updated_at": "2026-12-29T10:57:10+05:00",
     "current_task": null,
     "published": [
       {
@@ -1788,10 +1788,10 @@
       }
     ],
     "queue": {
-      "queued": 16,
+      "queued": 15,
       "running": 0,
       "done": 53,
-      "rejected": 11,
+      "rejected": 12,
       "blocked": 0
     },
     "providers": {
