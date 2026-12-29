@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:21:54.850604+05:00",
+  "generated_at": "2026-12-29T10:23:18.251150+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T10:18:04+05:00",
-    "current_task": null,
+    "updated_at": "2026-12-29T10:23:18+05:00",
+    "current_task": "Playground S6E12 Top-5 push retry (local, incremental)",
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1788,8 +1788,8 @@
       }
     ],
     "queue": {
-      "queued": 20,
-      "running": 0,
+      "queued": 19,
+      "running": 1,
       "done": 53,
       "rejected": 7,
       "blocked": 0
