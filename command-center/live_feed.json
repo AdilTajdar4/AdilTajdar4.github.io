@@ -1,10 +1,10 @@
 {
-  "at": 1798519289,
+  "at": 1798519603,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798514618
+      1798514619
     ],
     [
       "ctx-vault",
@@ -36,7 +36,7 @@
       "Local draft · Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)"
     ],
     [
-      1798514618,
+      1798514619,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
