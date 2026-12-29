@@ -1,10 +1,10 @@
 {
-  "at": 1798519603,
+  "at": 1798519910,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798514619
+      1798519690
     ],
     [
       "ctx-vault",
@@ -24,6 +24,10 @@
   },
   "events": [
     [
+      1798519690,
+      "Off-Quota Supervisor · Started · Verified task queue"
+    ],
+    [
       1798519269,
       "Local draft · Kalyxira Fusion Coder: Qwen Coder + DeepSeek Coder combined coding model on Ollama"
     ],
@@ -34,10 +38,6 @@
     [
       1798514845,
       "Local draft · Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)"
-    ],
-    [
-      1798514619,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798514054,
