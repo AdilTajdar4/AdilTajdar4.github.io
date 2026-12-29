@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:29:58.928961+05:00",
+  "generated_at": "2026-12-29T09:32:21.917678+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,7 +1620,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T09:29:58+05:00",
+    "updated_at": "2026-12-29T09:32:21+05:00",
     "current_task": "Kalyxira Fusion Coder: Qwen Coder + DeepSeek Coder combined coding model on Ollama",
     "published": [
       {
@@ -1801,6 +1801,6 @@
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 245
+    "host_paused_minutes_24h": 247
   }
 }
