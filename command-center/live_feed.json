@@ -1,15 +1,10 @@
 {
-  "at": 1798512759,
+  "at": 1798513072,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
       1798512436
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798512553
     ],
     [
       "ctx-vault",
@@ -28,10 +23,6 @@
     "Fleet tasks today": 0
   },
   "events": [
-    [
-      1798512553,
-      "Codex CLI · Started · Coding session"
-    ],
     [
       1798512436,
       "Off-Quota Supervisor · Started · Verified task queue"
@@ -187,6 +178,10 @@
     [
       1798379776,
       "Fleet · 23/18 passed in 874s"
+    ],
+    [
+      1798373183,
+      "Fleet · 18/20 passed in 809s"
     ]
   ],
   "missing": [
