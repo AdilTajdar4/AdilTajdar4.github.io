@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:00:25.060236+05:00",
+  "generated_at": "2026-12-29T05:08:36.267665+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,7 +1620,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T05:00:24+05:00",
+    "updated_at": "2026-12-29T05:08:36+05:00",
     "current_task": "Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine",
     "published": [
       {
@@ -1795,12 +1795,12 @@
       "blocked": 3
     },
     "providers": {
-      "OpenRouter": "rate limited",
+      "OpenRouter": "up",
       "Gemini": "up",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
       "Mistral": "needs owner"
     },
-    "host_paused_minutes_24h": 429
+    "host_paused_minutes_24h": 433
   }
 }
