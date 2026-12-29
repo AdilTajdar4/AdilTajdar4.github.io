@@ -1,10 +1,10 @@
 {
-  "at": 1798517462,
+  "at": 1798517777,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798514521
+      1798514520
     ],
     [
       "Codex CLI",
@@ -14,7 +14,7 @@
     [
       "ctx-vault",
       "Context service",
-      1798398574
+      1798398573
     ]
   ],
   "metrics": {
@@ -37,7 +37,7 @@
       "Local draft · Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)"
     ],
     [
-      1798514521,
+      1798514520,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
@@ -153,7 +153,7 @@
       "Fleet · 20/21 passed in 883s"
     ],
     [
-      1798398574,
+      1798398573,
       "ctx-vault · Started · Context service"
     ],
     [
