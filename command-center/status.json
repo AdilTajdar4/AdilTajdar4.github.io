@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:19:03.225687+05:00",
+  "generated_at": "2026-12-29T05:24:17.343491+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,7 +1620,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T05:19:03+05:00",
+    "updated_at": "2026-12-29T05:24:17+05:00",
     "current_task": "Kalyxira Phase 5d: Real Multi-Domain Datasets, Offline Competition Pipelines & Language Gap Audit in .kx",
     "published": [
       {
