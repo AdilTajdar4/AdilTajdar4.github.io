@@ -1,21 +1,31 @@
 {
-  "at": 1798514862,
+  "at": 1798517148,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798512435
+      1798514521
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798516993
+    ],
+    [
+      "Codex CLI",
+      "Coding session",
+      1798517015
     ],
     [
       "ctx-vault",
       "Context service",
-      1798396489
+      1798398574
     ]
   ],
   "metrics": {
-    "Datasets": 41,
+    "Datasets": 42,
     "Upvotes": 16,
-    "Downloads": 402,
+    "Downloads": 448,
     "Public repos": 13,
     "Santa 2026": 123728,
     "Name That LLM": 0.776,
@@ -24,8 +34,20 @@
   },
   "events": [
     [
+      1798517015,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
+      1798516993,
+      "Codex CLI · Started · Coding session"
+    ],
+    [
       1798514845,
       "Local draft · Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)"
+    ],
+    [
+      1798514521,
+      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798514054,
@@ -34,10 +56,6 @@
     [
       1798513199,
       "Local draft · Kalyxira Phase 5d: Real Multi-Domain Datasets, Offline Competition Pipelines & Language Gap Audit in .kx"
-    ],
-    [
-      1798512435,
-      "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
       1798497675,
@@ -144,7 +162,7 @@
       "Fleet · 20/21 passed in 883s"
     ],
     [
-      1798396489,
+      1798398574,
       "ctx-vault · Started · Context service"
     ],
     [
@@ -174,14 +192,6 @@
     [
       1798383075,
       "Fleet · 16/18 passed in 859s"
-    ],
-    [
-      1798382000,
-      "Fleet · 16/19 passed in 1199s"
-    ],
-    [
-      1798379776,
-      "Fleet · 23/18 passed in 874s"
     ]
   ],
   "missing": [
