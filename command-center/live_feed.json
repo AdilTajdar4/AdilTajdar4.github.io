@@ -1,6 +1,11 @@
 {
-  "at": 1798512072,
+  "at": 1798512385,
   "workers": [
+    [
+      "Codex CLI",
+      "Coding session",
+      1798512264
+    ],
     [
       "ctx-vault",
       "Context service",
@@ -9,12 +14,7 @@
     [
       "Off-Quota Supervisor",
       "Verified task queue",
-      1798497912
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798511305
+      1798497913
     ]
   ],
   "metrics": {
@@ -29,11 +29,11 @@
   },
   "events": [
     [
-      1798511305,
+      1798512264,
       "Codex CLI · Started · Coding session"
     ],
     [
-      1798497912,
+      1798497913,
       "Off-Quota Supervisor · Started · Verified task queue"
     ],
     [
