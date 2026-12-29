@@ -1,5 +1,5 @@
 {
-  "at": 1798520924,
+  "at": 1798521181,
   "workers": [
     [
       "Off-Quota Supervisor",
@@ -23,6 +23,10 @@
     "Fleet tasks today": 0
   },
   "events": [
+    [
+      1798521157,
+      "Local draft · High-demand Kaggle dataset: Healthcare global indicators (retry, local draft)"
+    ],
     [
       1798519689,
       "Off-Quota Supervisor · Started · Verified task queue"
@@ -110,10 +114,6 @@
     [
       1798437058,
       "Local draft · Kaggle Prize (150,000 Usd): google-verifiable-quantum-circuit-compilation Top-5 push"
-    ],
-    [
-      1798436217,
-      "Local draft · Flagship GitHub repo: runnable AI/data tool inspired by mcp-probe"
     ],
     [
       1798422906,

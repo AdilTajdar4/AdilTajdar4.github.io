@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:08:33.713688+05:00",
+  "generated_at": "2026-12-29T10:12:47.166677+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T10:08:33+05:00",
-    "current_task": "High-demand Kaggle dataset: Healthcare global indicators (retry, local draft)",
+    "updated_at": "2026-12-29T10:12:47+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1646,6 +1646,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-29T10:12:37+05:00",
+        "title": "High-demand Kaggle dataset: Healthcare global indicators (retry, local draft)",
+        "stream": "Kaggle",
+        "checks_passed": 6,
+        "url": null
+      },
       {
         "time": "2026-12-29T09:41:09+05:00",
         "title": "Kalyxira Fusion Coder: Qwen Coder + DeepSeek Coder combined coding model on Ollama",
@@ -1778,19 +1785,12 @@
         "stream": "Kaggle",
         "checks_passed": 6,
         "url": null
-      },
-      {
-        "time": "2026-12-28T10:36:57+05:00",
-        "title": "Flagship GitHub repo: runnable AI/data tool inspired by mcp-probe",
-        "stream": "GitHub & AI software",
-        "checks_passed": 6,
-        "url": null
       }
     ],
     "queue": {
       "queued": 20,
-      "running": 1,
-      "done": 52,
+      "running": 0,
+      "done": 53,
       "rejected": 7,
       "blocked": 0
     },
