@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:31:36.180476+05:00",
+  "generated_at": "2026-12-29T05:38:31.790364+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,7 +1620,7 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T05:31:36+05:00",
+    "updated_at": "2026-12-29T05:38:31+05:00",
     "current_task": "Kalyxira Offline AI Models 10/10 Suite (DeepSeek/Qwen + Pilot + Whisper/Voice + SFT/DPO)",
     "published": [
       {
@@ -1795,7 +1795,7 @@
       "blocked": 3
     },
     "providers": {
-      "OpenRouter": "unreachable",
+      "OpenRouter": "up",
       "Gemini": "up",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
