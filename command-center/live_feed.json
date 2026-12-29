@@ -1,20 +1,10 @@
 {
-  "at": 1798513548,
+  "at": 1798513870,
   "workers": [
     [
       "Off-Quota Supervisor",
       "Verified task queue",
       1798512436
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798513342
-    ],
-    [
-      "Codex CLI",
-      "Coding session",
-      1798513546
     ],
     [
       "ctx-vault",
@@ -33,14 +23,6 @@
     "Fleet tasks today": 0
   },
   "events": [
-    [
-      1798513546,
-      "Codex CLI · Started · Coding session"
-    ],
-    [
-      1798513342,
-      "Codex CLI · Started · Coding session"
-    ],
     [
       1798513199,
       "Local draft · Kalyxira Phase 5d: Real Multi-Domain Datasets, Offline Competition Pipelines & Language Gap Audit in .kx"
@@ -192,6 +174,14 @@
     [
       1798383075,
       "Fleet · 16/18 passed in 859s"
+    ],
+    [
+      1798382000,
+      "Fleet · 16/19 passed in 1199s"
+    ],
+    [
+      1798379776,
+      "Fleet · 23/18 passed in 874s"
     ]
   ],
   "missing": [
