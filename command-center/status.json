@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:14:10.609262+05:00",
+  "generated_at": "2026-12-29T08:14:14.661165+05:00",
   "kpis": {
     "total_active_agents": 173,
     "active_departments": 11,
@@ -1620,8 +1620,8 @@
     }
   },
   "supervisor": {
-    "updated_at": "2026-12-29T08:11:00+05:00",
-    "current_task": "Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine",
+    "updated_at": "2026-12-29T08:14:14+05:00",
+    "current_task": null,
     "published": [
       {
         "time": "2026-12-28T11:30:43+05:00",
@@ -1646,6 +1646,13 @@
       }
     ],
     "drafts": [
+      {
+        "time": "2026-12-29T08:14:14+05:00",
+        "title": "Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine",
+        "stream": "",
+        "checks_passed": 223,
+        "url": null
+      },
       {
         "time": "2026-12-29T07:59:59+05:00",
         "title": "Kalyxira Phase 5d: Real Multi-Domain Datasets, Offline Competition Pipelines & Language Gap Audit in .kx",
@@ -1778,25 +1785,18 @@
         "stream": "GitHub & AI software",
         "checks_passed": 49,
         "url": null
-      },
-      {
-        "time": "2026-12-27T20:21:38+05:00",
-        "title": "Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub",
-        "stream": "",
-        "checks_passed": 159,
-        "url": null
       }
     ],
     "queue": {
       "queued": 11,
-      "running": 1,
-      "done": 48,
+      "running": 0,
+      "done": 49,
       "rejected": 7,
       "blocked": 3
     },
     "providers": {
-      "OpenRouter": "unreachable",
-      "Gemini": "up",
+      "OpenRouter": "up",
+      "Gemini": "unreachable",
       "Ollama Cloud": "needs owner",
       "Cohere": "rate limited",
       "Mistral": "needs owner"

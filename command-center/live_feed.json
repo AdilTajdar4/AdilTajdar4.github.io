@@ -1,5 +1,5 @@
 {
-  "at": 1798513870,
+  "at": 1798514064,
   "workers": [
     [
       "Off-Quota Supervisor",
@@ -23,6 +23,10 @@
     "Fleet tasks today": 0
   },
   "events": [
+    [
+      1798514054,
+      "Local draft · Tokvio v4 Native Kalyxira (.kx) Token-Compression Engine"
+    ],
     [
       1798513199,
       "Local draft · Kalyxira Phase 5d: Real Multi-Domain Datasets, Offline Competition Pipelines & Language Gap Audit in .kx"
@@ -166,10 +170,6 @@
     [
       1798385354,
       "Fleet · 18/16 passed in 704s"
-    ],
-    [
-      1798384898,
-      "Local draft · Kalyxira slice 4/8: kx.ai + kx.finance modules + kx.connect Universal Integration Hub"
     ],
     [
       1798383075,
